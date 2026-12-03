@@ -6,6 +6,7 @@ byte-identical; original header icons are translated, not reconstructed.
 from native_utils import *
 import hashlib
 from PIL import Image
+from cartoon_icons import cartoon_icon
 
 ROOT=Path(__file__).resolve().parents[1]
 for name in ['analysis','validation','build','exports','latex','delivery','assets']:
@@ -94,6 +95,7 @@ def mascot(asset,y,w=None,h=None,x=None,cx=None,role='decoration'):
 mascot('whale_girl_phone.png',x=796,y=92,w=94)
 mascot('whale_girl_reader.png',x=49,y=344,h=97)
 mascot('whale_girl_sleep.png',x=455,y=822,w=140)
+mascot('whale_girl_insight.png',x=817,y=808,h=78,role='insight')
 for center,asset in [(449,'questionnaire'),(616,'data'),(783,'analysis')]:
     mascot('whale_girl_'+asset+'.png',cx=center,y=227,h=54,role='methods')
 
@@ -101,7 +103,7 @@ section('intro','Motivation',180,179)
 section('methods','Methods',615,179)
 section('results','Results',454,434)
 section('discussion','Discussion',308,900)
-section('conclusion','Key insight',748,900)
+section('conclusion','Key Insight',748,900)
 
 bullets('Motivation body',[
     '**Background.** Bedtime phone use has been linked to poorer sleep [1].',
@@ -109,69 +111,45 @@ bullets('Motivation body',[
     '**Approach.** We surveyed 62 students, examining before-bed and in-bed use separately.'
 ],42,221,282,110,size=30,gap=14)
 
-# The character actions lead into diagrams of the actual sample, transformations
-# and analysis questions. No synthetic data are used in the method pictograms.
-for x,title in [(374,'Questionnaire & sample'),(541,'Prepare the data'),(708,'Four exploratory analyses')]:
+# Three research steps; the icons below depict measured variables, not data.
+for x,title in [(374,'Questionnaire & sample'),(541,'Prepare the data'),(708,'Exploratory analyses')]:
     item('Method step '+title,title,x,208,150,30,True,NAVY,'ctr',manual=True)
 line('Methods workflow arrow 1',503,254,556,254,BLUE,1,True)
 line('Methods workflow arrow 2',671,254,724,254,BLUE,1,True)
 
-def phone_icon(name,cx,cy,scale=1):
-    geom(name+' phone','roundRect',cx-4*scale,cy-6*scale,8*scale,12*scale,None,BLUE,.45)
-    line(name+' speaker',cx-1.5*scale,cy-4.3*scale,cx+1.5*scale,cy-4.3*scale,BLUE,.35)
-    geom(name+' home','ellipse',cx-.7*scale,cy+3.6*scale,1.4*scale,1.4*scale,BLUE,None,0)
+def cartoon(name,kind,cx,cy,scale=1):
+    cartoon_icon(geom,line,'Method cartoon '+name,kind,cx,cy,scale)
 
-def bed_icon(name,cx,cy):
-    geom(name+' pillow','roundRect',cx-8,cy-3,5,3,None,BLUE,.45)
-    geom(name+' mattress','roundRect',cx-8,cy,16,3,None,BLUE,.45)
-    line(name+' head',cx-9,cy-5,cx-9,cy+6,BLUE,.55)
-    line(name+' foot',cx+9,cy-1,cx+9,cy+6,BLUE,.55)
+item('Method sample size','62 students',374,282,150,27,True,NAVY,'ctr',manual=True)
+# Eight observed questionnaire dimensions replace the demographic count tree.
+for cx,cy,kind,label in [
+ (393,305,'phone','Phone use'),(431,305,'activity','Activities'),
+ (469,305,'bed','Sleep timing'),(507,305,'quality','Quality'),
+ (393,334,'stress','Stress'),(431,334,'caffeine','Caffeine'),
+ (469,334,'latework','Late work'),(507,334,'sleepiness','Sleepiness')]:
+    cartoon(label,kind,cx,cy,.72)
+    item('Method measure '+label,label,cx-20,cy+8,40,19.5,False,INK,'ctr',manual=True)
 
-def eye_icon(name,cx,cy):
-    geom(name+' eye','ellipse',cx-8,cy-3.5,16,7,None,BLUE,.45)
-    geom(name+' pupil','ellipse',cx-2,cy-2,4,4,BLUE,None,0)
-
-# Sample tree uses the observed study-stage counts, not decorative values.
-item('Method sample size','62 students',374,284,150,27,True,NAVY,'ctr',manual=True)
-line('Method sample trunk',449,298,449,301,LINE,.4)
-line('Method sample branches',398,301,500,301,LINE,.4)
-for cx,count,label in [(398,12,'Undergraduate'),(449,13,'Master’s'),(500,37,'Doctoral')]:
-    line('Method sample branch '+label,cx,301,cx,304,LINE,.4)
-    item('Method sample '+label,'**'+str(count)+'**\n'+label,cx-24,305,48,20.5,False,INK,'ctr',manual=True)
-phone_icon('Method measured phone',398,334,.85)
-bed_icon('Method measured sleep',449,334)
-eye_icon('Method measured alertness',500,334)
-for cx,label in [(398,'Phone use'),(449,'Sleep'),(500,'Daytime')]:
-    item('Method measure '+label,label,cx-24,342,48,20.5,False,INK,'ctr',manual=True)
-
-# Unit conversion, ordinal coding, and the actual derived-variable formula.
-item('Method unit hours','h',552,285,23,28,True,NAVY,'ctr',manual=True)
-item('Method unit multiplier','× 60',589,282,54,20,False,INK,'ctr',manual=True)
-line('Method unit conversion',579,295,651,295,BLUE,.55,True)
-item('Method unit minutes','min',657,285,32,28,True,NAVY,'ctr',manual=True)
+# Visual checking, an ordinal coding scale and the exact derived difference.
+cartoon('time report check','clipboard',557,292,.85)
+item('Method report check','Check time reports',572,285,117,24,True,NAVY,'ctr',manual=True)
 for j,color in enumerate(['#355C7D','#537F99','#C29B87','#9C5A4D']):
     x=552+j*33
-    geom('Method quality code '+str(j),'rect',x,304,29,10,color,None,0)
-    item('Method quality score '+str(j),str(j),x,304,29,21.5,True,'#FFFFFF','ctr',manual=True,h=10,vcenter=True)
-item('Method quality direction','Quality: Very good → Very poor',541,317,150,19.5,False,INK,'ctr',manual=True)
-item('Method difference sum','Sleep + Latency + In-bed phone',541,331,150,21.5,False,INK,'ctr',manual=True)
-item('Method difference result','− Time in bed = D',541,341,150,23,True,NAVY,'ctr',manual=True)
+    geom('Method quality code '+str(j),'roundRect',x,308,29,10,color,None,0)
+    item('Method quality score '+str(j),str(j),x,308,29,21.5,True,'#FFFFFF','ctr',manual=True,h=10,vcenter=True)
+item('Method quality direction','Quality: Very good → Very poor',541,320,150,19.5,False,INK,'ctr',manual=True)
+item('Method difference sum','Sleep + Latency + In-bed phone',541,333,150,21.5,False,INK,'ctr',manual=True)
+item('Method difference result','− Time in bed = D',541,343,150,23,True,NAVY,'ctr',manual=True)
 
-# Four branches are conceptual pictograms, not additional result plots.
-line('Method analyses trunk',783,283,783,332,LINE,.4)
+# These are examples of the broader exploration, not an exhaustive analysis list.
+line('Method analyses trunk',783,283,783,333,LINE,.4)
 for yy in [294,332]:
-    line('Method analyses left '+str(yy),754,yy,783,yy,LINE,.4)
-    line('Method analyses right '+str(yy),783,yy,812,yy,LINE,.4)
-geom('Method time-budget clock','ellipse',734,288,12,12,None,BLUE,.5)
-line('Method clock vertical hand',740,290,740,294,BLUE,.5)
-line('Method clock horizontal hand',740,294,744,294,BLUE,.5)
-phone_icon('Method activity phone',826,294,1.05)
-for cx in [733,740,747]:
-    geom('Method stage head '+str(cx),'ellipse',cx-1.7,326,3.4,3.4,BLUE,None,0)
-    geom('Method stage body '+str(cx),'roundRect',cx-2.3,330.5,4.6,6.5,None,BLUE,.4)
-eye_icon('Method sleepiness eye',826,332)
-for cx,yy,label in [(740,304,'Time budget'),(826,304,'Activities'),(740,341,'Study stage'),(826,341,'Sleepiness')]:
-    item('Method analysis '+label,label,cx-35,yy,70,22.5,False,INK,'ctr',manual=True)
+    line('Method analyses left '+str(yy),752,yy,783,yy,LINE,.4)
+    line('Method analyses right '+str(yy),783,yy,814,yy,LINE,.4)
+for cx,cy,kind,label in [(740,294,'clock','Time budget'),(826,294,'activity','Activities'),
+                        (740,332,'context','Study context'),(826,332,'sleepiness','Sleepiness')]:
+    cartoon('analysis '+label,kind,cx,cy,.85)
+    item('Method analysis '+label,label,cx-35,cy+11,70,22.5,False,INK,'ctr',manual=True)
 item('Method statistics','Cross-sectional survey · Spearman ρ · Cliff’s δ · 95% CIs · BH-FDR [3] · Stage interaction adjusted for stress, caffeine and late work; no PSQI total.',377,357,478,20,False,INK,'ctr',manual=True)
 
 # Four unnumbered figure + caption units within the original phone.
@@ -197,25 +175,32 @@ for top,bottom in [(456,625),(641,817)]:
     line('Results vertical highlight '+str(top),453,top,453,bottom,'#EFF6FC',.9)
     line('Results vertical rule '+str(top),453.6,top,453.6,bottom,LINE,.35)
 
+# Discussion supplied by the team member, with words preserved verbatim.
 for x,y,title,body in [
- (43,934,'Interpreting the time mismatch',
-  'Recall, overlapping reports and shared duration terms can contribute to the mismatch. Sleep-duration adjustment weakened the quality association.'),
- (318,934,'Duration captures engagement',
-  'Video and more activities accompanied longer phone use. Video itself showed little association with perceived sleep quality.'),
- (43,1018,'Stage patterns remain exploratory',
-  'Small, unequal groups produced different directions. The interaction did not establish a clear stage effect.'),
- (318,1018,'Alertness needs separate attention',
-  'Stress correlated with sleepiness, but the adjusted result did not pass FDR. This does not explain why the highlighted subgroup felt sleepy.')]:
+ (43,934,'Phone use in context',
+  'Overall associations with sleep quality were weak.\nThe differing subgroup patterns motivate a closer\nlook at how study routines shape the context of\nbedtime phone use.'),
+ (318,934,'What students did on their phones',
+  'Video viewers reported longer phone use in bed.\nRecording what students do on their phones can\nhelp distinguish patterns that total screen time\nalone combines.'),
+ (43,1018,'Reconstructing the night',
+  'Reported sleep, phone use and sleep latency often exceeded time in bed. Diaries linking these activities to a nightly timeline could clarify how students describe their routines.'),
+ (318,1018,'Daytime alertness adds a dimension',
+  'Weekly sleepiness occurred even among students reporting good quality and at least seven hours of sleep. Daytime alertness therefore adds useful information to the assessment of sleep [2].')]:
     item('Discussion heading '+title,title,x+7,y+7,245,31,True,NAVY,maxh=15)
     line('Discussion rule '+title,x+7,y+22,x+252,y+22,LINE,.25)
-    item('Discussion text '+title,body,x+7,y+27,245,30,False,INK,maxh=46)
+    item('Discussion text '+title,body,x+7,y+27,245,30,False,INK,maxh=61)
 
-for y,title,body in [
- (934,'Validate reported time','Pair recall with sleep diaries\nor device logs.'),
- (990,'Go beyond total minutes','Record activity type\nand study context.'),
- (1046,'Include daytime function','Assess alertness alongside\nduration and quality [2].')]:
-    item('Insight heading '+title,title,645,y+6,202,31,True,BLUE,manual=True)
-    item('Insight text '+title,body,646,y+21,200,29,False,INK,manual=True,maxh=25)
+insight_y=934
+for title,body in [
+ ('Phone duration alone gives\nan incomplete picture.',
+  'Activity and timing add context to its relationship with sleep quality.'),
+ ('Consistent time reports support\nclearer interpretation.',
+  'Distinguish time in bed, actual sleep\nand phone use.'),
+ ('Sleep health extends into the day.',
+  'Daytime alertness deserves attention alongside sleep duration and perceived quality [2].')]:
+    head=item('Insight heading '+title,title,645,insight_y,202,29,True,BLUE)
+    para=item('Insight text '+title,body,645,insight_y+head['h']+1,202,29,False,INK)
+    insight_y=para['y']+para['h']+6
+assert insight_y<=1114,insight_y
 
 references=[
  '[1] Christensen MA et al. Direct Measurements of Smartphone Screen-Time: Relationships with Demographics and Sleep. PLoS ONE. 2016;11:e0165331.',
@@ -298,10 +283,10 @@ for v in items:
 for f in figures:svg_native(tree,ROOT/f"figures/{f['stem']}_transparent.svg",f['x'],f['y'],f['w'])
 svg_native(tree,ROOT/'assets/tsinghua_official_transparent.svg',LOGO['x'],LOGO['y'],LOGO['w'],is_figure=False)
 
-# Six independent transparent illustrations; three carry the Methods workflow.
+# Seven independent transparent illustrations; three carry the Methods workflow.
 rels=E.fromstring(files['ppt/slides/_rels/slide1.xml.rels'])
 for index,art in enumerate(MASCOTS):
-    rid='rIdWhale19_'+str(index)
+    rid='rIdWhale21_'+str(index)
     pic=el('p:pic',tree);nv=el('p:nvPicPr',pic)
     el('p:cNvPr',nv,id=nid(),name='Illustration::'+art['asset'])
     locks=el('p:cNvPicPr',nv);el('a:picLocks',locks,noChangeAspect=1);el('p:nvPr',nv)
@@ -394,7 +379,7 @@ tex.extend([r'\end{tikzpicture}',r'\end{document}'])
 visible='\n'.join(n.text or '' for n in slide.findall('.//a:t',NS))
 for forbidden in ['limitation','figshare','mendeley','course project','key message','references','introduction']:
     assert forbidden not in visible.lower(),forbidden
-assert AUTHORS in visible and TITLE in visible and 'Group 1' in visible and 'Motivation' in visible
+assert AUTHORS in visible and TITLE in visible and 'Group 1' in visible and 'Motivation' in visible and 'Key Insight' in visible
 assert COUNT['figure_groups']==4
 ids=[c.get('id') for c in slide.findall('.//p:cNvPr',NS)];assert len(ids)==len(set(ids))
 (ROOT/'validation/poster_text.txt').write_text(visible)
@@ -403,7 +388,7 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
  native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets'),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Six generated whale-girl transparent cutouts: three workflow actions and three larger frame decorations',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Thirteen native editable colored cartoon pictograms; eight measured dimensions, a check and four exploration prompts',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))
 print(out)
 print('Editable elements:',COUNT)

@@ -42,6 +42,8 @@ with fitz.open(ROOT / "delivery/Sleep_Poster_Print.pdf") as document:
     for name, bounds, width in [
         ("Methods_Detail", (365, 206, 864, 370), 2000),
         ("Footer_Detail", (30, 1139, 875, 1180), 2200),
+        ("Discussion_Insight_Detail", (30, 880, 875, 1120), 2400),
+        ("Insight_Detail", (630, 802, 895, 1120), 1400),
     ]:
         clip = fitz.Rect(*(value * 72 / 25.4 for value in bounds))
         scale = width / clip.width

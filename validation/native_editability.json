@@ -47,7 +47,7 @@
       "prefix": "conclusion",
       "shapes": 9,
       "translation_mm": [
-        -143.23452222222227,
+        -144.0960055555555,
         -2.1499999999999773
       ]
     }
@@ -66,7 +66,8 @@
   },
   "chart_font": "Arial",
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
-  "optional_illustration": "Six generated whale-girl transparent cutouts: three workflow actions and three larger frame decorations",
+  "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
+  "methods_cartoon_icons": "Thirteen native editable colored cartoon pictograms; eight measured dimensions, a check and four exploration prompts",
   "references_heading_removed": true,
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
@@ -133,10 +134,10 @@
       "height_mm": 28
     },
     {
-      "name": "Key insight heading",
+      "name": "Key Insight heading",
       "size_pt": 44.0,
-      "max_width_mm": 75.46904444444444,
-      "box_width_mm": 77.46904444444444,
+      "max_width_mm": 77.1920111111111,
+      "box_width_mm": 79.1920111111111,
       "height_mm": 28
     },
     {
@@ -161,9 +162,9 @@
       "height_mm": 13.853333333333335
     },
     {
-      "name": "Method step Four exploratory analyses",
+      "name": "Method step Exploratory analyses",
       "size_pt": 30.0,
-      "max_width_mm": 118.1705234375,
+      "max_width_mm": 95.54633333333334,
       "box_width_mm": 150,
       "height_mm": 13.853333333333335
     },
@@ -175,67 +176,67 @@
       "height_mm": 12.668
     },
     {
-      "name": "Method sample Undergraduate",
-      "size_pt": 20.5,
-      "max_width_mm": 42.970179904513884,
-      "box_width_mm": 48,
-      "height_mm": 18.199555555555555
-    },
-    {
-      "name": "Method sample Master\u2019s",
-      "size_pt": 20.5,
-      "max_width_mm": 25.30253962673611,
-      "box_width_mm": 48,
-      "height_mm": 18.199555555555555
-    },
-    {
-      "name": "Method sample Doctoral",
-      "size_pt": 20.5,
-      "max_width_mm": 25.30457361111111,
-      "box_width_mm": 48,
-      "height_mm": 18.199555555555555
-    },
-    {
       "name": "Method measure Phone use",
-      "size_pt": 20.5,
-      "max_width_mm": 29.52802916666667,
-      "box_width_mm": 48,
-      "height_mm": 10.099777777777778
+      "size_pt": 19.5,
+      "max_width_mm": 28.087637499999996,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
     },
     {
-      "name": "Method measure Sleep",
-      "size_pt": 20.5,
-      "max_width_mm": 16.069380555555554,
-      "box_width_mm": 48,
-      "height_mm": 10.099777777777778
+      "name": "Method measure Activities",
+      "size_pt": 19.5,
+      "max_width_mm": 26.753079166666666,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
     },
     {
-      "name": "Method measure Daytime",
-      "size_pt": 20.5,
-      "max_width_mm": 24.906816666666668,
-      "box_width_mm": 48,
-      "height_mm": 10.099777777777778
+      "name": "Method measure Sleep timing",
+      "size_pt": 19.5,
+      "max_width_mm": 34.97368333333333,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
     },
     {
-      "name": "Method unit hours",
-      "size_pt": 28.0,
-      "max_width_mm": 5.492044444444445,
-      "box_width_mm": 23,
-      "height_mm": 13.06311111111111
+      "name": "Method measure Quality",
+      "size_pt": 19.5,
+      "max_width_mm": 20.6375,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
     },
     {
-      "name": "Method unit multiplier",
-      "size_pt": 20.0,
-      "max_width_mm": 12.798777777777778,
-      "box_width_mm": 54,
-      "height_mm": 9.902222222222223
+      "name": "Method measure Stress",
+      "size_pt": 19.5,
+      "max_width_mm": 16.434329166666664,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
     },
     {
-      "name": "Method unit minutes",
-      "size_pt": 28.0,
-      "max_width_mm": 16.466255555555556,
-      "box_width_mm": 32,
-      "height_mm": 13.06311111111111
+      "name": "Method measure Caffeine",
+      "size_pt": 19.5,
+      "max_width_mm": 23.68303606770833,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
+    },
+    {
+      "name": "Method measure Late work",
+      "size_pt": 19.5,
+      "max_width_mm": 28.080758333333332,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
+    },
+    {
+      "name": "Method measure Sleepiness",
+      "size_pt": 19.5,
+      "max_width_mm": 29.04384166666667,
+      "box_width_mm": 40,
+      "height_mm": 9.704666666666668
+    },
+    {
+      "name": "Method report check",
+      "size_pt": 24.0,
+      "max_width_mm": 69.59361875,
+      "box_width_mm": 117,
+      "height_mm": 11.482666666666665
     },
     {
       "name": "Method quality score 0",
@@ -301,9 +302,9 @@
       "height_mm": 10.89
     },
     {
-      "name": "Method analysis Study stage",
+      "name": "Method analysis Study context",
       "size_pt": 22.5,
-      "max_width_mm": 36.8220625,
+      "max_width_mm": 43.878499999999995,
       "box_width_mm": 70,
       "height_mm": 10.89
     },
@@ -350,101 +351,101 @@
       "height_mm": 35.18933333333334
     },
     {
-      "name": "Discussion heading Interpreting the time mismatch",
+      "name": "Discussion heading Phone use in context",
       "size_pt": 31.0,
-      "max_width_mm": 146.69391866319444,
+      "max_width_mm": 95.69097222222223,
       "box_width_mm": 245,
       "height_mm": 14.248444444444445
     },
     {
-      "name": "Discussion text Interpreting the time mismatch",
+      "name": "Discussion text Phone use in context",
       "size_pt": 30.0,
-      "max_width_mm": 227.20299999999997,
+      "max_width_mm": 214.27016666666665,
       "box_width_mm": 245,
-      "height_mm": 37.56
+      "height_mm": 49.41333333333334
     },
     {
-      "name": "Discussion heading Duration captures engagement",
+      "name": "Discussion heading What students did on their phones",
       "size_pt": 31.0,
-      "max_width_mm": 143.97082699652776,
+      "max_width_mm": 160.72494921875,
       "box_width_mm": 245,
       "height_mm": 14.248444444444445
     },
     {
-      "name": "Discussion text Duration captures engagement",
+      "name": "Discussion text What students did on their phones",
       "size_pt": 30.0,
-      "max_width_mm": 225.72199479166667,
+      "max_width_mm": 205.73007812499998,
       "box_width_mm": 245,
-      "height_mm": 37.56
+      "height_mm": 49.41333333333334
     },
     {
-      "name": "Discussion heading Stage patterns remain exploratory",
+      "name": "Discussion heading Reconstructing the night",
       "size_pt": 31.0,
-      "max_width_mm": 160.6702686631944,
+      "max_width_mm": 115.43065277777777,
       "box_width_mm": 245,
       "height_mm": 14.248444444444445
     },
     {
-      "name": "Discussion text Stage patterns remain exploratory",
+      "name": "Discussion text Reconstructing the night",
       "size_pt": 30.0,
-      "max_width_mm": 223.09369010416668,
+      "max_width_mm": 234.27266666666662,
       "box_width_mm": 245,
-      "height_mm": 25.70666666666667
+      "height_mm": 49.41333333333334
     },
     {
-      "name": "Discussion heading Alertness needs separate attention",
+      "name": "Discussion heading Daytime alertness adds a dimension",
       "size_pt": 31.0,
-      "max_width_mm": 159.4594361111111,
+      "max_width_mm": 167.08190555555555,
       "box_width_mm": 245,
       "height_mm": 14.248444444444445
     },
     {
-      "name": "Discussion text Alertness needs separate attention",
+      "name": "Discussion text Daytime alertness adds a dimension",
       "size_pt": 30.0,
-      "max_width_mm": 235.74374999999998,
+      "max_width_mm": 236.32583333333332,
       "box_width_mm": 245,
-      "height_mm": 37.56
+      "height_mm": 49.41333333333334
     },
     {
-      "name": "Insight heading Validate reported time",
-      "size_pt": 31.0,
-      "max_width_mm": 106.28020355902777,
-      "box_width_mm": 202,
-      "height_mm": 14.248444444444445
-    },
-    {
-      "name": "Insight text Validate reported time",
+      "name": "Insight heading Phone duration alone gives\nan incomplete picture.",
       "size_pt": 29.0,
-      "max_width_mm": 115.922425,
-      "box_width_mm": 200,
+      "max_width_mm": 117.94807499999999,
+      "box_width_mm": 202,
       "height_mm": 24.916444444444444
     },
     {
-      "name": "Insight heading Go beyond total minutes",
-      "size_pt": 31.0,
-      "max_width_mm": 114.53389166666665,
-      "box_width_mm": 202,
-      "height_mm": 14.248444444444445
-    },
-    {
-      "name": "Insight text Go beyond total minutes",
+      "name": "Insight text Phone duration alone gives\nan incomplete picture.",
       "size_pt": 29.0,
-      "max_width_mm": 82.96980555555555,
-      "box_width_mm": 200,
+      "max_width_mm": 152.8956527777778,
+      "box_width_mm": 202,
       "height_mm": 24.916444444444444
     },
     {
-      "name": "Insight heading Include daytime function",
-      "size_pt": 31.0,
-      "max_width_mm": 117.26791944444443,
+      "name": "Insight heading Consistent time reports support\nclearer interpretation.",
+      "size_pt": 29.0,
+      "max_width_mm": 138.94852821180555,
       "box_width_mm": 202,
-      "height_mm": 14.248444444444445
+      "height_mm": 24.916444444444444
     },
     {
-      "name": "Insight text Include daytime function",
+      "name": "Insight text Consistent time reports support\nclearer interpretation.",
       "size_pt": 29.0,
-      "max_width_mm": 107.97328333333333,
-      "box_width_mm": 200,
+      "max_width_mm": 148.90573611111108,
+      "box_width_mm": 202,
+      "height_mm": 24.916444444444444
+    },
+    {
+      "name": "Insight heading Sleep health extends into the day.",
+      "size_pt": 29.0,
+      "max_width_mm": 145.5003997829861,
+      "box_width_mm": 202,
+      "height_mm": 13.458222222222222
+    },
+    {
+      "name": "Insight text Sleep health extends into the day.",
+      "size_pt": 29.0,
+      "max_width_mm": 191.50576944444444,
+      "box_width_mm": 202,
       "height_mm": 24.916444444444444
     },
     {

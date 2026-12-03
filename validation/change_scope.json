@@ -1,9 +1,7 @@
 {
   "inputs_byte_identical": 8,
   "tables_byte_identical": 10,
-  "figures_1_3_4_byte_identical": true,
-  "figure2_outside_legend_geometry_identical": true,
-  "legend_shift_svg_units": 8.91,
-  "legend_shift_poster_mm": 6.1875,
-  "data_and_statistics_unchanged": true
+  "figures_byte_identical": 16,
+  "data_and_statistics_unchanged": true,
+  "figure2_previous_legend_spacing_retained": true
 }

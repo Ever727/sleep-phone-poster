@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — MOTIVATION AND LEGEND-SPACING REVISION, 2026-12-03
+DESIGN AND SOURCE RECORD — DISCUSSION, KEY INSIGHT AND CARTOON METHODS, 2026-12-04
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -26,18 +26,24 @@ Print PDF embeds the used fonts. Editable PPTX needs these fonts installed.
 
 Content structure
 Motivation replaces Introduction. It contains the approved Background, Question and Approach only, with no Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
-Methods uses three generated character actions with native editable diagrams:
-a sample tree with the actual 12/13/37 stage counts and measurement pictograms;
-hours × 60 → minutes, a four-color ordinal quality scale, and the time-budget
-formula; four pictogram branches linking the four research questions.
+Methods retains three generated character actions with native editable diagrams.
+It shows 62 students and eight questionnaire dimensions: phone use, activities,
+sleep timing, subjective quality, stress, evening caffeine, late study/work and
+daytime sleepiness. The study-stage count tree and h-to-min conversion are removed.
+A report-check icon, 0–3 ordinal scale and exact time-budget formula explain
+preparation. The final branch gives examples of exploratory analyses without
+claiming these were the only analyses. All thirteen pictograms are colored
+cartoon vector objects, built from editable shapes with no fabricated data.
 The measurement and analysis pictograms are conceptual, not fabricated data.
 The single footer line retains the statistical methods and model adjustment.
 The supplied Methods PDF is a proposal; final n=62 and actual wording
 are used. Proposed piloting and external data use are not claimed as completed.
 Results contains four unnumbered plots with continuous short scientific captions,
 each beginning with a bold topic phrase rather than a separate headline.
-Discussion uses four short interpretations. Key insight contains three
-research implications. References are the three primary sources actually
+Discussion reproduces the four headings and paragraphs from the team member’s
+Sleep_Poster_Revised.pptx verbatim, with reflow only. Key Insight uses the approved
+three implications: context beyond phone duration; consistency in time reports;
+and daytime function. The heading capitalizes Insight. Its prose is 29 pt. References are the three primary sources actually
 cited in the poster; full metadata and claim mapping are in References.txt.
 
 Background source audit and correction
@@ -57,23 +63,25 @@ The logo is transparent, moved inward and enlarged to 78 mm. Both PPTX
 and print PDF use vector geometry. Provenance and source excerpt are in assets/.
 
 Illustrations interacting with frames
-Six generated whale-girl poses follow the user-specified community library:
+Seven generated whale-girl poses follow the user-specified community library:
 https://treapgogo.github.io/deepseek-whale-girl/
-The new questionnaire, laptop and presenter poses carry the Methods workflow.
-A new reading pose sits across the left Results edge. The existing phone pose
+The questionnaire, laptop and presenter poses carry the Methods workflow.
+The reading pose sits across the left Results edge. A newly generated
+magnifying-glass pose occupies the right edge above Key Insight, looking inward. The existing phone pose
 is enlarged near the right Methods edge; the sleeping pose is enlarged across
 the Discussion frame's upper edge. They retain alpha and remain independent images.
 They do not cover scientific labels or change the original frame geometry.
 The reference sheet itself is not redistributed. Source links, prompts and
-asset paths are recorded in Illustration_Provenance.txt and New_Illustration_Provenance.json.
+asset paths are recorded in Illustration_Provenance.txt, New_Illustration_Provenance.json
+and Insight_Illustration_Provenance.json.
 No new white inset cards remain. Thin rules and text hierarchy organize Results,
-Discussion and Key insight directly against the original background.
+Discussion and Key Insight directly against the original background.
 
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. Figures 1, 3 and 4 are unchanged; Figure 2 lowers the legend by
-6.1875 mm at poster size, preserving all other visible geometry and values. Eighty-four original
+prior edition. All four figures are byte-identical to v20, retaining its 6.1875 mm downward
+legend adjustment in Figure 2. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
 The heatmap shows no FDR-significant subgroup effects. Shared arithmetic

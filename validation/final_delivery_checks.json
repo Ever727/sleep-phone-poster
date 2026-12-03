@@ -1,13 +1,11 @@
 {
-  "version": "v20 Motivation and legend spacing",
+  "version": "v21 Discussion, Key Insight and cartoon Methods",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
-    "figures_1_3_4_byte_identical": true,
-    "figure2_outside_legend_geometry_identical": true,
-    "legend_shift_svg_units": 8.91,
-    "legend_shift_poster_mm": 6.1875,
-    "data_and_statistics_unchanged": true
+    "figures_byte_identical": 16,
+    "data_and_statistics_unchanged": true,
+    "figure2_previous_legend_spacing_retained": true
   },
   "exact_statistics": {
     "rows_verified": 84,
@@ -55,43 +53,52 @@
     "original_image_resources_byte_identical": 7,
     "allowed_icon_change": "translation only"
   },
+  "content": {
+    "discussion_headings_and_paragraphs_verbatim": 8,
+    "approved_insight_statements": 6,
+    "key_insight_capitalized": true,
+    "methods_dimensions": 8,
+    "methods_cartoon_pictograms": 13,
+    "stage_count_tree_removed": true,
+    "unit_conversion_removed": true,
+    "word_four_removed": true
+  },
   "print_pdf": {
     "canvas_mm": [
       899.9995869954427,
       1199.998329671224
     ],
-    "motivation_has_three_approved_points": true,
-    "findings_removed_from_opening": true,
     "all_text_inside_canvas": true,
-    "citations_in_footer": 3,
+    "discussion_verbatim": true,
+    "approved_insight_complete": true,
     "character_text_overlaps": [],
+    "citations_in_footer": 3,
     "embedded_fonts": [
-      "IHAIZV+TimesNewRomanPS-BoldMT",
-      "BZIVMZ+TimesNewRomanPSMT",
-      "DNEBWY+ArialMT",
-      "GTKQZL+ArialMT",
-      "FAXMOP+Arial-BoldMT",
       "BFHUVK+ArialMT",
-      "HJGOKO+ArialMT",
-      "WWJHQK+Arial-BoldMT",
+      "BZIVMZ+TimesNewRomanPSMT",
       "CBEKKC+ArialMT",
-      "GITJYP+ArialMT"
+      "DNEBWY+ArialMT",
+      "FAXMOP+Arial-BoldMT",
+      "GITJYP+ArialMT",
+      "GTKQZL+ArialMT",
+      "HJGOKO+ArialMT",
+      "IHAIZV+TimesNewRomanPS-BoldMT",
+      "WWJHQK+Arial-BoldMT"
     ],
-    "lossless_original_background": true,
-    "activity_legend_top_mm": 455.4583319769965,
-    "activity_legend_to_video_label_gap_mm": 5.786985270182242
+    "lossless_original_background": true
   },
   "native_render": {
     "canvas_mm": [
-      900.0000176323783,
+      900.0000176323784,
       1199.9999660915798
     ],
-    "motivation_has_three_approved_points": true,
-    "findings_removed_from_opening": true,
     "all_text_inside_canvas": true,
-    "citations_in_footer": 3,
+    "discussion_verbatim": true,
+    "approved_insight_complete": true,
     "character_text_overlaps": [],
+    "citations_in_footer": 3,
     "embedded_fonts": [
+      "ABAAAA+ArialMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
       "CAAAAA+TimesNewRomanPSMT",
       "DAAAAA+TimesNewRomanPSMT",
@@ -101,8 +108,8 @@
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
       "JAAAAA+TimesNewRomanPS-BoldMT",
-      "KAAAAA+TimesNewRomanPS-BoldMT",
-      "LAAAAA+TimesNewRomanPSMT",
+      "KAAAAA+TimesNewRomanPSMT",
+      "LAAAAA+TimesNewRomanPS-BoldMT",
       "MAAAAA+TimesNewRomanPS-BoldMT",
       "NAAAAA+TimesNewRomanPSMT",
       "OAAAAA+TimesNewRomanPS-BoldMT",
@@ -110,20 +117,16 @@
       "QAAAAA+TimesNewRomanPSMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
       "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPSMT",
+      "TAAAAA+TimesNewRomanPS-BoldMT",
       "UAAAAA+TimesNewRomanPS-BoldMT",
       "VAAAAA+TimesNewRomanPSMT",
       "WAAAAA+TimesNewRomanPSMT",
       "XAAAAA+ArialMT",
       "YAAAAA+Arial-BoldMT",
-      "ZAAAAA+Arial-BoldMT",
-      "ABAAAA+ArialMT"
+      "ZAAAAA+Arial-BoldMT"
     ],
-    "lossless_original_background": true,
-    "activity_legend_top_mm": 456.5313069661458,
-    "activity_legend_to_video_label_gap_mm": 5.847662014431421
+    "lossless_original_background": true
   },
-  "visual_review": "Full-page print and native renders and enlarged Motivation and activity-legend regions reviewed; no clipping or collisions.",
   "package_integrity": {
     "chart_count": 0,
     "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
@@ -139,7 +142,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 167,
+      "checked_text_script_count": 171,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -147,7 +150,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 87
+        "Times New Roman": 91
       },
       "passed": true,
       "performed": true,
@@ -170,5 +173,6 @@
     "speaker_notes_slides_checked": 1,
     "warning_count": 0,
     "warnings": []
-  }
+  },
+  "visual_review": "Full-page print and native renders plus enlarged Methods, Discussion, Key Insight and footer regions inspected. No clipping or scientific content occlusion."
 }
