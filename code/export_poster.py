@@ -8,6 +8,7 @@ import json
 import shutil
 import subprocess
 import tempfile
+import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 for name in ["build", "delivery"]:
@@ -36,6 +37,16 @@ subprocess.run([
     str(ROOT / "delivery/Sleep_Poster_Print.pdf"),
     str(ROOT / "delivery/Sleep_Poster_Preview"),
 ], check=True)
+with fitz.open(ROOT / "delivery/Sleep_Poster_Print.pdf") as document:
+    page = document[0]
+    for name, bounds, width in [
+        ("Methods_Detail", (365, 206, 864, 370), 2000),
+        ("Footer_Detail", (30, 1139, 875, 1180), 2200),
+    ]:
+        clip = fitz.Rect(*(value * 72 / 25.4 for value in bounds))
+        scale = width / clip.width
+        page.get_pixmap(matrix=fitz.Matrix(scale, scale), clip=clip,
+                        alpha=False).save(ROOT / "delivery" / (name + ".png"))
 print(ROOT / "exports/Sleep_Poster_Editable.pptx")
 print(ROOT / "delivery/Sleep_Poster_Print.pdf")
 print(ROOT / "delivery/Sleep_Poster_Preview.png")

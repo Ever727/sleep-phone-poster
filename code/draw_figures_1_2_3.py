@@ -101,7 +101,7 @@ ax.tick_params(axis='x',length=3,width=.65)
 fig.legend(handles=[Patch(facecolor=matplotlib.colors.to_rgba(BLUE,.48),edgecolor=LINE,lw=.7,
                           label='Reported activity'),
                     Patch(facecolor=GREY,edgecolor=LINE,lw=.7,label='Not reported')],
-           loc='center',bbox_to_anchor=(.65,.965),ncol=2,frameon=False,fontsize=12.5,
+           loc='center',bbox_to_anchor=(.65,.920),ncol=2,frameon=False,fontsize=12.5,
            handlelength=1.1,handletextpad=.5,columnspacing=1.3)
 row_labels=[]; n_labels=[]; sizes=[]
 for activity,label,y in [('video','Video',4),('work','Study/work',3.15),

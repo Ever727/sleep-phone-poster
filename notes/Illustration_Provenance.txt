@@ -19,3 +19,13 @@ Use case: illustration-story. Input image is a character-design reference only, 
 FINAL PROMPT — SLEEPING POSE
 Use case: illustration-story. Input image is a character-design reference only, not an edit target. Create one new transparent cutout illustration of the reference's chibi blue whale girl for a university scientific poster. Preserve recognizable long deep-blue-to-pale-blue hair, bright blue eyes, small side fin ears, whale tail, white ruffled headband with blue ribbons, and a modest navy-and-white frilled outfit. Rounded chibi proportions, finely drawn navy outlines, soft clean cel shading, muted blue/ivory palette, very few gold accents. No text, labels, brand name, lettering, watermark, extra characters, rectangle, border, landscape, or opaque background. True transparent alpha background. Entire character, hands, feet and tail must remain visible. This is only decoration, not a diagram. Pose and composition: sleepy whale girl curled up horizontally, gently hugging a light powder-blue pillow with her eyes closed; her cheek and folded forearms rest along the pillow. Long blue hair and whale tail curve around the compact silhouette. A tiny smartphone is turned face-down beside the pillow. Designed to rest over the upper edge of an existing poster panel, with no panel or surface drawn in this asset. Compact landscape composition, one relaxed sleeping pose, entire pillow visible, no floating Z symbols.
 
+
+
+V19 ADDITION, 2026-12-03
+Four additional transparent poses were generated with the built-in image-generation tool:
+questionnaire (clipboard), data (laptop), analysis (presenter), reader (book).
+The full prompts, output paths and reference URL are stored in New_Illustration_Provenance.json.
+All six selected characters remain separate RGBA picture objects in the poster.
+The questionnaire, laptop and presenter poses introduce native workflow diagrams.
+The phone, reader and sleeping poses interact with original frame edges.
+The character sheet itself is excluded from the delivery and repository.

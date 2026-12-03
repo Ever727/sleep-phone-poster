@@ -1,208 +1,15 @@
 {
-  "version": "integrated-layout-v18",
-  "date": "2026-12-03",
-  "source_unchanged": true,
-  "original_picture_count": 7,
-  "original_picture_xml_and_media_unchanged": true,
-  "original_icon_count": 65,
-  "original_icons_translated_only": true,
-  "scientific_assets_byte_identical_to_verified_v15": {
-    "inputs": 8,
-    "figures": 16,
-    "tables": 10
+  "version": "v20 Motivation and legend spacing",
+  "change_scope": {
+    "inputs_byte_identical": 8,
+    "tables_byte_identical": 10,
+    "figures_1_3_4_byte_identical": true,
+    "figure2_outside_legend_geometry_identical": true,
+    "legend_shift_svg_units": 8.91,
+    "legend_shift_poster_mm": 6.1875,
+    "data_and_statistics_unchanged": true
   },
-  "pdf_checks": {
-    "print": {
-      "pages": 1,
-      "canvas_mm": [
-        900.0,
-        1199.998
-      ],
-      "title_and_identity_exact": true,
-      "forbidden_text_absent": true,
-      "text_within_page": true,
-      "fonts": [
-        "Arial-BoldMT",
-        "ArialMT",
-        "TimesNewRomanPS-BoldMT",
-        "TimesNewRomanPSMT"
-      ],
-      "bottom_caption_edge_mm": 815.153,
-      "references_three_full_width_lines_16pt": true,
-      "illustrations_clear_of_all_text": true,
-      "background": [
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        },
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        }
-      ]
-    },
-    "editable_render": {
-      "pages": 1,
-      "canvas_mm": [
-        900.0,
-        1200.0
-      ],
-      "title_and_identity_exact": true,
-      "forbidden_text_absent": true,
-      "text_within_page": true,
-      "fonts": [
-        "Arial-BoldMT",
-        "ArialMT",
-        "TimesNewRomanPS-BoldMT",
-        "TimesNewRomanPSMT"
-      ],
-      "bottom_caption_edge_mm": 814.274,
-      "references_three_full_width_lines_16pt": true,
-      "illustrations_clear_of_all_text": true,
-      "background": [
-        {
-          "dimensions": [
-            1086,
-            1448
-          ],
-          "filter": "FlateDecode",
-          "pixels_exactly_match_source": true
-        }
-      ]
-    }
-  },
-  "official_logo_native_vector_paths": 3,
-  "illustrations": [
-    {
-      "name": "whale_girl_phone.png",
-      "size_px": [
-        1142,
-        1378
-      ],
-      "alpha": true,
-      "native_editable_picture": true
-    },
-    {
-      "name": "whale_girl_sleep.png",
-      "size_px": [
-        1752,
-        897
-      ],
-      "alpha": true,
-      "native_editable_picture": true
-    }
-  ],
-  "independent_figures": [
-    {
-      "name": "Figure_1_Time_Budget_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_alpha": true
-    },
-    {
-      "name": "Figure_2_Activities_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_alpha": true
-    },
-    {
-      "name": "Figure_3_Correlation_Heatmap_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_alpha": true
-    },
-    {
-      "name": "Figure_4_Focused_Scatter_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_alpha": true
-    }
-  ],
-  "statistics": {
+  "exact_statistics": {
     "rows_verified": 84,
     "families": [
       "B1_budget",
@@ -242,7 +49,81 @@
     ],
     "frozen_results_unchanged": true
   },
-  "visual_review": "Full poster and enlarged top, Results, Discussion and footer inspected in LaTeX and LibreOffice renderings. No interactive Microsoft PowerPoint execution claimed.",
+  "original_artwork": {
+    "pictures_preserved": 7,
+    "native_icon_shapes_preserved": 65,
+    "original_image_resources_byte_identical": 7,
+    "allowed_icon_change": "translation only"
+  },
+  "print_pdf": {
+    "canvas_mm": [
+      899.9995869954427,
+      1199.998329671224
+    ],
+    "motivation_has_three_approved_points": true,
+    "findings_removed_from_opening": true,
+    "all_text_inside_canvas": true,
+    "citations_in_footer": 3,
+    "character_text_overlaps": [],
+    "embedded_fonts": [
+      "IHAIZV+TimesNewRomanPS-BoldMT",
+      "BZIVMZ+TimesNewRomanPSMT",
+      "DNEBWY+ArialMT",
+      "GTKQZL+ArialMT",
+      "FAXMOP+Arial-BoldMT",
+      "BFHUVK+ArialMT",
+      "HJGOKO+ArialMT",
+      "WWJHQK+Arial-BoldMT",
+      "CBEKKC+ArialMT",
+      "GITJYP+ArialMT"
+    ],
+    "lossless_original_background": true,
+    "activity_legend_top_mm": 455.4583319769965,
+    "activity_legend_to_video_label_gap_mm": 5.786985270182242
+  },
+  "native_render": {
+    "canvas_mm": [
+      900.0000176323783,
+      1199.9999660915798
+    ],
+    "motivation_has_three_approved_points": true,
+    "findings_removed_from_opening": true,
+    "all_text_inside_canvas": true,
+    "citations_in_footer": 3,
+    "character_text_overlaps": [],
+    "embedded_fonts": [
+      "BAAAAA+TimesNewRomanPS-BoldMT",
+      "CAAAAA+TimesNewRomanPSMT",
+      "DAAAAA+TimesNewRomanPSMT",
+      "EAAAAA+TimesNewRomanPS-BoldMT",
+      "FAAAAA+TimesNewRomanPS-BoldMT",
+      "GAAAAA+TimesNewRomanPSMT",
+      "HAAAAA+TimesNewRomanPS-BoldMT",
+      "IAAAAA+TimesNewRomanPSMT",
+      "JAAAAA+TimesNewRomanPS-BoldMT",
+      "KAAAAA+TimesNewRomanPS-BoldMT",
+      "LAAAAA+TimesNewRomanPSMT",
+      "MAAAAA+TimesNewRomanPS-BoldMT",
+      "NAAAAA+TimesNewRomanPSMT",
+      "OAAAAA+TimesNewRomanPS-BoldMT",
+      "PAAAAA+TimesNewRomanPSMT",
+      "QAAAAA+TimesNewRomanPSMT",
+      "RAAAAA+TimesNewRomanPS-BoldMT",
+      "SAAAAA+TimesNewRomanPSMT",
+      "TAAAAA+TimesNewRomanPSMT",
+      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "VAAAAA+TimesNewRomanPSMT",
+      "WAAAAA+TimesNewRomanPSMT",
+      "XAAAAA+ArialMT",
+      "YAAAAA+Arial-BoldMT",
+      "ZAAAAA+Arial-BoldMT",
+      "ABAAAA+ArialMT"
+    ],
+    "lossless_original_background": true,
+    "activity_legend_top_mm": 456.5313069661458,
+    "activity_legend_to_video_label_gap_mm": 5.847662014431421
+  },
+  "visual_review": "Full-page print and native renders and enlarged Motivation and activity-legend regions reviewed; no clipping or collisions.",
   "package_integrity": {
     "chart_count": 0,
     "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
@@ -258,7 +139,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 152,
+      "checked_text_script_count": 167,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -266,7 +147,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 72
+        "Times New Roman": 87
       },
       "passed": true,
       "performed": true,
