@@ -1,5 +1,5 @@
 {
-  "version": "v23 Methods: three dashed panels, bold arrows and supporting mascots",
+  "version": "v24 Larger mascots, compact icons and horizontal direction cloud",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -64,8 +64,20 @@
     "colored_preparation_cards": 3,
     "statistical_method_badges": 4,
     "research_direction_cloud": true,
-    "preparation_wording_revised": true,
-    "mascots_reduced_and_moved_to_lower_edges": true,
+    "all_poster_wording_preserved": true,
+    "methods_mascot_height_mm": 50,
+    "methods_positions": [
+      "lower left",
+      "upper right",
+      "lower middle"
+    ],
+    "questionnaire_row_spacing_mm": 45,
+    "previous_questionnaire_row_spacing_mm": 58,
+    "cloud_width_mm": 168,
+    "cloud_height_mm": 52,
+    "cloud_pointer_aims_at_analysis_mascot": true,
+    "insight_mascot_height_mm": 94,
+    "insight_mascot_moved_down_mm": 21,
     "methods_sample_count_removed": true,
     "methods_footer_removed": true,
     "formula_removed": true,
@@ -152,7 +164,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 181,
+      "checked_text_script_count": 180,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -160,7 +172,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 101
+        "Times New Roman": 100
       },
       "passed": true,
       "performed": true,
@@ -184,5 +196,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Full-page print and native renders plus enlarged Methods region inspected, including all three dashed panels, filled arrows, preparation cards, native cloud and character placement. All non-Methods text remains identical to v22. No clipping or scientific content occlusion."
+  "visual_review": "Full-page print and native renders plus enlarged Methods region inspected, including the enlarged and repositioned characters, denser icon rows, wide shallow cloud and its downward pointer. The Key Insight character is enlarged and lowered. All poster wording remains identical to v23. No clipping or scientific content occlusion."
 }

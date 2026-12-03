@@ -29,15 +29,18 @@ Content structure
 Motivation replaces Introduction. It contains the approved Background, Question and Approach only, with no Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
 Methods uses three 139-mm-high rounded dashed panels, connected by two filled
 14 × 13 mm right arrows. Each panel includes its title and content. The original
-outer module is preserved. Three workflow mascots are reduced to 40 mm high and
-placed along the lower panel edges, leaving the main space for methods.
-The first panel groups eight measured dimensions. The second uses three
+outer module is preserved. Three workflow mascots are 50 mm high and overlap
+the first panel’s lower-left, second panel’s upper-right and third panel’s
+lower-middle edges. The first panel groups eight measured dimensions, with
+45 mm between the icon rows instead of 58 mm. The second uses three
 colored rounded cards: Organize responses; Align units and scales; Check time
 consistency. The revised middle description is “Make responses comparable for
 analysis”, replacing binary coding shorthand. This denotes actual unit and
 response-format harmonization, not a claim of z-score transformation.
-The third panel contains statistical method badges on the left and an editable
-pointed research-direction cloud on the right. All fifteen icons, three dashed
+The third panel contains a two-by-two grid of statistical method badges above
+an editable 168 × 52 mm research-direction cloud. Four direction icons form
+one horizontal row, with the cloud’s downward tip pointing toward the presenter.
+All fifteen icons, three dashed
 panels, two filled arrows, preparation cards, badges and cloud are native vectors.
 The formula, separate Methods sample count and footer remain removed; detailed
 score definitions and statistical information remain in the accompanying files.
@@ -71,8 +74,9 @@ Illustrations interacting with frames
 Seven generated whale-girl poses follow the user-specified community library:
 https://treapgogo.github.io/deepseek-whale-girl/
 The questionnaire, laptop and presenter poses carry the Methods workflow.
-The reading pose sits across the left Results edge. A newly generated
-magnifying-glass pose occupies the right edge above Key Insight, looking inward. The existing phone pose
+The reading pose sits across the left Results edge. The magnifying-glass pose
+is enlarged from 78 to 94 mm high and lowered by 21 mm, occupying the right
+edge above Key Insight and looking inward. The existing phone pose
 is enlarged near the right Methods edge; the sleeping pose is enlarged across
 the Discussion frame's upper edge. They retain alpha and remain independent images.
 They do not cover scientific labels or change the original frame geometry.
@@ -85,7 +89,7 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. All four figures are byte-identical to v22, retaining its 6.1875 mm downward
+prior edition. All four figures are byte-identical to v23, retaining the 6.1875 mm downward
 legend adjustment in Figure 2. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.

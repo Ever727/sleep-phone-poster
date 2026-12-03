@@ -95,9 +95,10 @@ def mascot(asset,y,w=None,h=None,x=None,cx=None,role='decoration'):
 mascot('whale_girl_phone.png',x=796,y=92,w=94)
 mascot('whale_girl_reader.png',x=49,y=344,h=97)
 mascot('whale_girl_sleep.png',x=455,y=822,w=140)
-mascot('whale_girl_insight.png',x=817,y=808,h=78,role='insight')
-for xx,asset in [(479,'questionnaire'),(628,'data'),(824,'analysis')]:
-    mascot('whale_girl_'+asset+'.png',x=xx,y=353,h=40,role='methods')
+mascot('whale_girl_insight.png',x=809,y=829,h=94,role='insight')
+mascot('whale_girl_questionnaire.png',x=365,y=333,h=50,role='methods')
+mascot('whale_girl_data.png',x=633,y=206,h=50,role='methods')
+mascot('whale_girl_analysis.png',cx=768,y=344,h=50,role='methods')
 
 section('intro','Motivation',180,179)
 section('methods','Methods',615,179)
@@ -128,12 +129,12 @@ def cartoon(name,kind,cx,cy,scale=1):
 
 # Eight measured dimensions fill the first panel.
 for cx,cy,kind,label in [
- (392,261,'phone','Phone\nuse'),(424,261,'activity','Activities'),
- (456,261,'bed','Sleep\ntiming'),(488,261,'quality','Quality'),
- (392,319,'stress','Stress'),(424,319,'caffeine','Caffeine'),
- (456,319,'latework','Late\nwork'),(488,319,'sleepiness','Sleepiness')]:
+ (392,253,'phone','Phone\nuse'),(424,253,'activity','Activities'),
+ (456,253,'bed','Sleep\ntiming'),(488,253,'quality','Quality'),
+ (392,298,'stress','Stress'),(424,298,'caffeine','Caffeine'),
+ (456,298,'latework','Late\nwork'),(488,298,'sleepiness','Sleepiness')]:
     cartoon(label.replace('\n',' '),kind,cx,cy,1.05)
-    item('Method measure '+label.replace('\n',' '),label,cx-15.5,cy+13,31,20.5,False,INK,'ctr',manual=True)
+    item('Method measure '+label.replace('\n',' '),label,cx-15.5,cy+12.5,31,20.5,False,INK,'ctr',manual=True)
 
 # Describe actual preparation without suggesting exclusions or imputation.
 for yy,kind,title,detail,fc,sc in [
@@ -145,30 +146,30 @@ for yy,kind,title,detail,fc,sc in [
     item('Method preparation '+title,title,558,yy+3,86,23.5,True,NAVY,manual=True)
     item('Method detail '+title,detail,558,yy+15,86,19.5,False,INK,manual=True)
 
-# The left badges name methods; the pointed cloud holds research directions.
-for yy,title,detail,fc,sc in [
- (246,'Correlations','Spearman ρ','#E8F1FB','#6C91B8'),
- (273,'Group comparisons','Mann–Whitney U','#E5F3EE','#6D9F8F'),
- (300,'Adjusted models','Regression + interaction','#F7EDE1','#BD986B'),
- (327,'Multiple testing','BH-FDR [3]','#EEE9F6','#9A87B6')]:
-    geom('Method badge '+title,'roundRect',684,yy,73,19,fc,sc,.55,radius=5)
-    item('Method badge heading '+title,title,686,yy+1,69,21.5,True,INK,
+# A two-by-two method roster leaves room for a horizontal direction cloud.
+for xx,yy,title,detail,fc,sc in [
+ (684,244,'Correlations','Spearman ρ','#E8F1FB','#6C91B8'),
+ (771,244,'Group comparisons','Mann–Whitney U','#E5F3EE','#6D9F8F'),
+ (684,269,'Adjusted models','Regression + interaction','#F7EDE1','#BD986B'),
+ (771,269,'Multiple testing','BH-FDR [3]','#EEE9F6','#9A87B6')]:
+    geom('Method badge '+title,'roundRect',xx,yy,81,20,fc,sc,.55,radius=5)
+    item('Method badge heading '+title,title,xx+2,yy+1,77,21.5,True,INK,
          align='ctr',manual=True,h=9,vcenter=True)
-    item('Method badge detail '+title,detail,686,yy+10,69,18.5,False,INK,
+    item('Method badge detail '+title,detail,xx+2,yy+10,77,18.5,False,INK,
          align='ctr',manual=True,h=8,vcenter=True)
 
-cloud_path=[('M',16,13),('C',18,2,35,0,42,8),('C',51,0,68,1,74,10),
- ('C',88,5,100,18,94,30),('C',100,36,100,50,96,55),
- ('C',100,67,99,80,90,82),('C',92,96,78,100,67,95),
- ('C',55,100,42,100,36,94),('C',23,100,8,96,10,82),
- ('C',0,77,1,63,8,57),('L',0,41),('L',12,45),
- ('C',4,31,4,19,16,13),('Z',)]
-geom('Method research directions cloud','path',765,245,88,101,
+cloud_path=[('M',9,20),('C',8,5,21,0,26,12),('C',34,0,48,1,52,10),
+ ('C',61,0,73,0,77,12),('C',89,4,99,12,97,29),
+ ('C',100,36,100,58,95,61),('C',99,76,87,85,79,74),
+ ('C',72,84,63,83,59,75),('L',50,100),('L',44,75),
+ ('C',34,86,21,86,18,74),('C',5,85,0,72,4,58),
+ ('C',0,40,0,25,9,20),('Z',)]
+geom('Method research directions cloud','path',684,292,168,52,
      '#EFF6FD',BLUE,.7,.88,path=cloud_path)
-for cx,cy,kind,label in [(791,270,'clock','Time\nbudget'),(828,270,'activity','Activities'),
-                        (791,315,'context','Context'),(828,315,'sleepiness','Sleepiness')]:
-    cartoon('analysis '+label,kind,cx,cy,1.0)
-    item('Method analysis '+label,label,cx-19,cy+12,38,20.5,False,INK,'ctr',manual=True)
+for cx,kind,label in [(713,'clock','Time budget'),(750,'activity','Activities'),
+                      (787,'context','Context'),(824,'sleepiness','Sleepiness')]:
+    cartoon('analysis '+label,kind,cx,306,.9)
+    item('Method analysis '+label,label,cx-19,318,38,20.5,False,INK,'ctr',manual=True)
 
 # Four unnumbered figure + caption units within the original phone.
 figures=[
@@ -430,7 +431,7 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
  native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets'),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Fifteen native editable colored cartoon pictograms; eight measured dimensions, three preparation actions and four research directions',methods_grouping='Three bold dashed rounded workflow panels joined by two filled right arrows; three colored preparation cards; four colored method badges and a pointed research-direction cloud',methods_mascot_placement='Three reduced characters at the lower panel edges, outside the content',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Fifteen native editable colored cartoon pictograms; eight measured dimensions, three preparation actions and four research directions',methods_grouping='Three dashed panels and two bold arrows; compact questionnaire grid; three preparation cards; two-by-two method badges above a wide shallow direction cloud',methods_mascot_placement='50-mm characters at the first panel lower-left, second panel upper-right and third panel lower-center; cloud points downward to the third character',insight_mascot_change='94 mm high at x=809, y=829 mm, enlarged and moved down without text overlap',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))
 print(out)
 print('Editable elements:',COUNT)

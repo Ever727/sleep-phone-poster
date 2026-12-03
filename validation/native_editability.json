@@ -68,8 +68,9 @@
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "Fifteen native editable colored cartoon pictograms; eight measured dimensions, three preparation actions and four research directions",
-  "methods_grouping": "Three bold dashed rounded workflow panels joined by two filled right arrows; three colored preparation cards; four colored method badges and a pointed research-direction cloud",
-  "methods_mascot_placement": "Three reduced characters at the lower panel edges, outside the content",
+  "methods_grouping": "Three dashed panels and two bold arrows; compact questionnaire grid; three preparation cards; two-by-two method badges above a wide shallow direction cloud",
+  "methods_mascot_placement": "50-mm characters at the first panel lower-left, second panel upper-right and third panel lower-center; cloud points downward to the third character",
+  "insight_mascot_change": "94 mm high at x=809, y=829 mm, enlarged and moved down without text overlap",
   "references_heading_removed": true,
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
@@ -272,64 +273,64 @@
       "name": "Method badge heading Correlations",
       "size_pt": 21.5,
       "max_width_mm": 40.86435013020834,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 9
     },
     {
       "name": "Method badge detail Correlations",
       "size_pt": 18.5,
       "max_width_mm": 30.987294444444444,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 8
     },
     {
       "name": "Method badge heading Group comparisons",
       "size_pt": 21.5,
       "max_width_mm": 64.26321818576389,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 9
     },
     {
       "name": "Method badge detail Group comparisons",
       "size_pt": 18.5,
       "max_width_mm": 47.30979305555555,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 8
     },
     {
       "name": "Method badge heading Adjusted models",
       "size_pt": 21.5,
       "max_width_mm": 54.147331944444446,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 9
     },
     {
       "name": "Method badge detail Adjusted models",
       "size_pt": 18.5,
       "max_width_mm": 63.86071527777777,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 8
     },
     {
       "name": "Method badge heading Multiple testing",
       "size_pt": 21.5,
       "max_width_mm": 51.196875,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 9
     },
     {
       "name": "Method badge detail Multiple testing",
       "size_pt": 18.5,
       "max_width_mm": 33.17363472222222,
-      "box_width_mm": 69,
+      "box_width_mm": 77,
       "height_mm": 8
     },
     {
-      "name": "Method analysis Time\nbudget",
+      "name": "Method analysis Time budget",
       "size_pt": 20.5,
-      "max_width_mm": 19.685352777777776,
+      "max_width_mm": 36.75601864149306,
       "box_width_mm": 38,
-      "height_mm": 18.199555555555555
+      "height_mm": 10.099777777777778
     },
     {
       "name": "Method analysis Activities",
