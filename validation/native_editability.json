@@ -5,232 +5,417 @@
   ],
   "source_sha256": "42c4d132e75ea64fa7f69a46e95f77242e17747d09971ff97f73b81902a0067a",
   "source_file_unchanged": true,
-  "all_original_pictures_exactly_preserved": true,
-  "all_original_icons_exactly_preserved": true,
   "original_picture_count": 7,
+  "original_picture_xml_preserved": true,
+  "original_image_bytes_preserved": true,
   "original_icon_shapes": 65,
-  "poster_text_editable": true,
+  "icon_changes": "Translation only, ahead of centered section labels",
+  "icon_moves": [
+    {
+      "prefix": "intro",
+      "shapes": 12,
+      "translation_mm": [
+        -176.8570671875,
+        -1.0250000000000057
+      ]
+    },
+    {
+      "prefix": "methods",
+      "shapes": 16,
+      "translation_mm": [
+        -267.58685555555564,
+        -1.0999999999999943
+      ]
+    },
+    {
+      "prefix": "results",
+      "shapes": 16,
+      "translation_mm": [
+        -401.4948166666667,
+        -1.4750000000000227
+      ]
+    },
+    {
+      "prefix": "discussion",
+      "shapes": 12,
+      "translation_mm": [
+        -305.4327611111111,
+        -0.9500000000000455
+      ]
+    },
+    {
+      "prefix": "conclusion",
+      "shapes": 9,
+      "translation_mm": [
+        -143.23452222222227,
+        -2.1499999999999773
+      ]
+    }
+  ],
+  "all_body_text_native_editable": true,
   "chart_marks_are_editable_native_shapes": true,
-  "method_flow_native_editable": true,
   "figure_count": 4,
-  "one_discussion": true,
-  "logo_transparent": true,
+  "methods_graphic_native_editable": true,
+  "native_bullet_count": 3,
+  "logo_original_vector_paths": true,
+  "body_font": {
+    "family": "Times New Roman",
+    "size_pt": 30,
+    "bold": false,
+    "color": "#243B50"
+  },
+  "chart_font": "Arial",
+  "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
+  "optional_illustration": "Two newly generated whale-girl transparent cutouts, separate editable pictures interacting with original frames",
+  "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 110,
-    "path": 818,
+    "text": 129,
+    "path": 821,
     "figure_groups": 4
   },
   "text_fit": [
     {
       "name": "Title",
-      "font_pt": 80.0,
-      "lines": 1,
-      "longest_mm": 468.94044444444444,
-      "box_width_mm": 665
-    },
-    {
-      "name": "Subtitle",
-      "font_pt": 48.0,
-      "lines": 1,
-      "longest_mm": 250.29160000000002,
-      "box_width_mm": 665
+      "size_pt": 80.0,
+      "max_width_mm": 616.1678402777777,
+      "box_width_mm": 750,
+      "height_mm": 33.60888888888889
     },
     {
       "name": "Authors",
-      "font_pt": 36.0,
-      "lines": 1,
-      "longest_mm": 301.342028125,
-      "box_width_mm": 665
+      "size_pt": 44.0,
+      "max_width_mm": 322.4923567708333,
+      "box_width_mm": 540,
+      "height_mm": 19.384888888888888
     },
     {
       "name": "Affiliation",
-      "font_pt": 32.0,
-      "lines": 1,
-      "longest_mm": 99.09686527777777,
-      "box_width_mm": 665
+      "size_pt": 40.0,
+      "max_width_mm": 115.61101041666666,
+      "box_width_mm": 540,
+      "height_mm": 17.804444444444446
+    },
+    {
+      "name": "Group",
+      "size_pt": 32.0,
+      "max_width_mm": 40.456202777777776,
+      "box_width_mm": 540,
+      "height_mm": 14.643555555555556
     },
     {
       "name": "Introduction heading",
-      "font_pt": 44.0,
-      "lines": 1,
-      "longest_mm": 90.54112222222221,
-      "box_width_mm": 240
-    },
-    {
-      "name": "Introduction body",
-      "font_pt": 30.0,
-      "lines": 6,
-      "longest_mm": 263.525,
-      "box_width_mm": 279
+      "size_pt": 44.0,
+      "max_width_mm": 84.51413437499998,
+      "box_width_mm": 86.51413437499998,
+      "height_mm": 28
     },
     {
       "name": "Methods heading",
-      "font_pt": 44.0,
-      "lines": 1,
-      "longest_mm": 63.81185555555555,
-      "box_width_mm": 447
-    },
-    {
-      "name": "Method Participants",
-      "font_pt": 28.0,
-      "lines": 1,
-      "longest_mm": 56.5404,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method detail Participants",
-      "font_pt": 26.0,
-      "lines": 3,
-      "longest_mm": 97.87950633680555,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method Measures",
-      "font_pt": 28.0,
-      "lines": 1,
-      "longest_mm": 45.56618888888889,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method detail Measures",
-      "font_pt": 26.0,
-      "lines": 3,
-      "longest_mm": 109.09441111111111,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method Analysis",
-      "font_pt": 28.0,
-      "lines": 1,
-      "longest_mm": 40.627300000000005,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method detail Analysis",
-      "font_pt": 26.0,
-      "lines": 3,
-      "longest_mm": 112.66240555555555,
-      "box_width_mm": 140
-    },
-    {
-      "name": "Method definition",
-      "font_pt": 24.0,
-      "lines": 2,
-      "longest_mm": 259.26388541666665,
-      "box_width_mm": 474
+      "size_pt": 44.0,
+      "max_width_mm": 57.77371111111111,
+      "box_width_mm": 59.77371111111111,
+      "height_mm": 28
     },
     {
       "name": "Results heading",
-      "font_pt": 44.0,
-      "lines": 1,
-      "longest_mm": 56.066266666666664,
-      "box_width_mm": 705
-    },
-    {
-      "name": "Finding 1",
-      "font_pt": 30.0,
-      "lines": 1,
-      "longest_mm": 143.48883333333333,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Finding 2",
-      "font_pt": 30.0,
-      "lines": 1,
-      "longest_mm": 157.60088151041666,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Finding 3",
-      "font_pt": 30.0,
-      "lines": 1,
-      "longest_mm": 148.20899999999997,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Finding 4",
-      "font_pt": 30.0,
-      "lines": 1,
-      "longest_mm": 162.93041666666664,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Figure 1 caption",
-      "font_pt": 24.0,
-      "lines": 2,
-      "longest_mm": 241.76566666666662,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Figure 2 caption",
-      "font_pt": 24.0,
-      "lines": 2,
-      "longest_mm": 245.43173333333334,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Figure 3 caption",
-      "font_pt": 24.0,
-      "lines": 2,
-      "longest_mm": 220.25186666666664,
-      "box_width_mm": 360
-    },
-    {
-      "name": "Figure 4 caption",
-      "font_pt": 24.0,
-      "lines": 2,
-      "longest_mm": 220.8784,
-      "box_width_mm": 360
+      "size_pt": 44.0,
+      "max_width_mm": 48.28963333333334,
+      "box_width_mm": 50.28963333333334,
+      "height_mm": 28
     },
     {
       "name": "Discussion heading",
-      "font_pt": 44.0,
-      "lines": 1,
-      "longest_mm": 82.81105555555555,
-      "box_width_mm": 507
+      "size_pt": 44.0,
+      "max_width_mm": 69.86552222222222,
+      "box_width_mm": 71.86552222222222,
+      "height_mm": 28
     },
     {
-      "name": "Discussion body",
-      "font_pt": 30.0,
-      "lines": 8,
-      "longest_mm": 502.31377343749995,
-      "box_width_mm": 535
+      "name": "Key insight heading",
+      "size_pt": 44.0,
+      "max_width_mm": 75.46904444444444,
+      "box_width_mm": 77.46904444444444,
+      "height_mm": 28
     },
     {
-      "name": "Key message heading",
-      "font_pt": 42.0,
-      "lines": 1,
-      "longest_mm": 94.70813333333334,
-      "box_width_mm": 182
+      "name": "Introduction question",
+      "size_pt": 35.0,
+      "max_width_mm": 196.16031944444447,
+      "box_width_mm": 282,
+      "height_mm": 15.828888888888889
     },
     {
-      "name": "Key message body",
-      "font_pt": 30.0,
-      "lines": 6,
-      "longest_mm": 191.75941666666665,
-      "box_width_mm": 215
+      "name": "Introduction background",
+      "size_pt": 31.0,
+      "max_width_mm": 257.8734999999999,
+      "box_width_mm": 282,
+      "height_mm": 26.49688888888889
     },
     {
-      "name": "Key message implication",
-      "font_pt": 28.0,
-      "lines": 2,
-      "longest_mm": 203.66989999999998,
-      "box_width_mm": 215
+      "name": "Introduction body",
+      "size_pt": 30,
+      "native_bullets": 3,
+      "height_mm": 70.26666666666668,
+      "max_height_mm": 82
     },
     {
-      "name": "Source footer",
-      "font_pt": 22.0,
-      "lines": 2,
-      "longest_mm": 350.2863508680555,
-      "box_width_mm": 680
+      "name": "Method design",
+      "size_pt": 34.0,
+      "max_width_mm": 272.87885868055554,
+      "box_width_mm": 478,
+      "height_mm": 15.433777777777777
     },
     {
-      "name": "Footer label",
-      "font_pt": 22.0,
-      "lines": 1,
-      "longest_mm": 50.46274444444444,
-      "box_width_mm": 94
+      "name": "Method cohort",
+      "size_pt": 26.0,
+      "max_width_mm": 231.55676284722222,
+      "box_width_mm": 478,
+      "height_mm": 12.27288888888889
+    },
+    {
+      "name": "Method exposure",
+      "size_pt": 29.0,
+      "max_width_mm": 58.263013888888885,
+      "box_width_mm": 96,
+      "height_mm": 13.458222222222222
+    },
+    {
+      "name": "Method daily total",
+      "size_pt": 24.0,
+      "max_width_mm": 45.37286666666666,
+      "box_width_mm": 96,
+      "height_mm": 20.96533333333333
+    },
+    {
+      "name": "Method before-bed window",
+      "size_pt": 27.0,
+      "max_width_mm": 42.052875,
+      "box_width_mm": 139,
+      "height_mm": 12.668
+    },
+    {
+      "name": "Method in-bed window",
+      "size_pt": 27.0,
+      "max_width_mm": 84.66772499999999,
+      "box_width_mm": 210,
+      "height_mm": 12.668
+    },
+    {
+      "name": "Method bedtime label",
+      "size_pt": 23.0,
+      "max_width_mm": 52.74027777777778,
+      "box_width_mm": 104,
+      "height_mm": 11.087555555555554
+    },
+    {
+      "name": "Method sleep outcomes",
+      "size_pt": 29.0,
+      "max_width_mm": 233.59571367187496,
+      "box_width_mm": 478,
+      "height_mm": 13.458222222222222
+    },
+    {
+      "name": "Method analysis",
+      "size_pt": 27.0,
+      "max_width_mm": 234.116314453125,
+      "box_width_mm": 478,
+      "height_mm": 12.668
+    },
+    {
+      "name": "Method inference",
+      "size_pt": 25.0,
+      "max_width_mm": 248.60125976562495,
+      "box_width_mm": 478,
+      "height_mm": 11.877777777777778
+    },
+    {
+      "name": "Method definition",
+      "size_pt": 23.0,
+      "max_width_mm": 266.2827465711805,
+      "box_width_mm": 478,
+      "height_mm": 11.087555555555554
+    },
+    {
+      "name": "Caption heading Time budgets often exceed time in bed",
+      "size_pt": 32.0,
+      "max_width_mm": 184.36695833333334,
+      "box_width_mm": 350,
+      "height_mm": 14.643555555555556
+    },
+    {
+      "name": "Interpretation Time budgets often exceed time in bed",
+      "size_pt": 28.0,
+      "max_width_mm": 246.25299999999996,
+      "box_width_mm": 350,
+      "height_mm": 24.12622222222222
+    },
+    {
+      "name": "Caption heading Video accompanies longer use after bedtime",
+      "size_pt": 32.0,
+      "max_width_mm": 212.2521013888889,
+      "box_width_mm": 350,
+      "height_mm": 14.643555555555556
+    },
+    {
+      "name": "Interpretation Video accompanies longer use after bedtime",
+      "size_pt": 28.0,
+      "max_width_mm": 251.57434409722222,
+      "box_width_mm": 350,
+      "height_mm": 24.12622222222222
+    },
+    {
+      "name": "Caption heading Weak overall links; different subgroup directions",
+      "size_pt": 32.0,
+      "max_width_mm": 237.99570694444446,
+      "box_width_mm": 350,
+      "height_mm": 14.643555555555556
+    },
+    {
+      "name": "Interpretation Weak overall links; different subgroup directions",
+      "size_pt": 28.0,
+      "max_width_mm": 210.23584409722218,
+      "box_width_mm": 350,
+      "height_mm": 24.12622222222222
+    },
+    {
+      "name": "Caption heading Good sleep reports can coexist with sleepiness",
+      "size_pt": 32.0,
+      "max_width_mm": 220.1188694444444,
+      "box_width_mm": 350,
+      "height_mm": 14.643555555555556
+    },
+    {
+      "name": "Interpretation Good sleep reports can coexist with sleepiness",
+      "size_pt": 28.0,
+      "max_width_mm": 264.33921111111107,
+      "box_width_mm": 350,
+      "height_mm": 24.12622222222222
+    },
+    {
+      "name": "Discussion heading Interpreting the time mismatch",
+      "size_pt": 31.0,
+      "max_width_mm": 146.69391866319444,
+      "box_width_mm": 245,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Discussion text Interpreting the time mismatch",
+      "size_pt": 30.0,
+      "max_width_mm": 227.20299999999997,
+      "box_width_mm": 245,
+      "height_mm": 37.56
+    },
+    {
+      "name": "Discussion heading Duration captures engagement",
+      "size_pt": 31.0,
+      "max_width_mm": 143.97082699652776,
+      "box_width_mm": 245,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Discussion text Duration captures engagement",
+      "size_pt": 30.0,
+      "max_width_mm": 225.72199479166667,
+      "box_width_mm": 245,
+      "height_mm": 37.56
+    },
+    {
+      "name": "Discussion heading Stage patterns remain exploratory",
+      "size_pt": 31.0,
+      "max_width_mm": 160.6702686631944,
+      "box_width_mm": 245,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Discussion text Stage patterns remain exploratory",
+      "size_pt": 30.0,
+      "max_width_mm": 223.09369010416668,
+      "box_width_mm": 245,
+      "height_mm": 25.70666666666667
+    },
+    {
+      "name": "Discussion heading Alertness needs separate attention",
+      "size_pt": 31.0,
+      "max_width_mm": 159.4594361111111,
+      "box_width_mm": 245,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Discussion text Alertness needs separate attention",
+      "size_pt": 30.0,
+      "max_width_mm": 235.74374999999998,
+      "box_width_mm": 245,
+      "height_mm": 37.56
+    },
+    {
+      "name": "Insight heading Validate reported time",
+      "size_pt": 31.0,
+      "max_width_mm": 106.28020355902777,
+      "box_width_mm": 202,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Insight text Validate reported time",
+      "size_pt": 29.0,
+      "max_width_mm": 115.922425,
+      "box_width_mm": 200,
+      "height_mm": 24.916444444444444
+    },
+    {
+      "name": "Insight heading Go beyond total minutes",
+      "size_pt": 31.0,
+      "max_width_mm": 114.53389166666665,
+      "box_width_mm": 202,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Insight text Go beyond total minutes",
+      "size_pt": 29.0,
+      "max_width_mm": 82.96980555555555,
+      "box_width_mm": 200,
+      "height_mm": 24.916444444444444
+    },
+    {
+      "name": "Insight heading Include daytime function",
+      "size_pt": 31.0,
+      "max_width_mm": 117.26791944444443,
+      "box_width_mm": 202,
+      "height_mm": 14.248444444444445
+    },
+    {
+      "name": "Insight text Include daytime function",
+      "size_pt": 29.0,
+      "max_width_mm": 107.97328333333333,
+      "box_width_mm": 200,
+      "height_mm": 24.916444444444444
+    },
+    {
+      "name": "References heading",
+      "size_pt": 20.0,
+      "max_width_mm": 32.90512673611111,
+      "box_width_mm": 810,
+      "height_mm": 9.902222222222223
+    },
+    {
+      "name": "Reference 1",
+      "size_pt": 16.0,
+      "max_width_mm": 350.68942152777777,
+      "box_width_mm": 810,
+      "height_mm": 8.321777777777779
+    },
+    {
+      "name": "Reference 2",
+      "size_pt": 16.0,
+      "max_width_mm": 251.45135694444446,
+      "box_width_mm": 810,
+      "height_mm": 8.321777777777779
+    },
+    {
+      "name": "Reference 3",
+      "size_pt": 16.0,
+      "max_width_mm": 347.21561875,
+      "box_width_mm": 810,
+      "height_mm": 8.321777777777779
     }
-  ],
-  "expected_minimum_figure_label_print_pt": 24.606299212598426
+  ]
 }

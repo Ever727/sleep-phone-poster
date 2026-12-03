@@ -83,9 +83,10 @@ from matplotlib.font_manager import FontProperties, findfont
 FONT=findfont(FontProperties(family='Arial'),fallback_to_default=False)
 BOLD=findfont(FontProperties(family='Arial',weight='bold'),fallback_to_default=False)
 FONTS={False:ImageFont.truetype(FONT,1000),True:ImageFont.truetype(BOLD,1000)}
-def svg_native(parent,path,xmm,ymm,wmm):
+def svg_native(parent,path,xmm,ymm,wmm,is_figure=True):
     sv=E.parse(path).getroot();vb=[float(v) for v in sv.attrib['viewBox'].split()];S=wmm*MM/vb[2];sp=S/12700
-    g=group(parent,path.stem,xmm*MM,ymm*MM,wmm*MM,vb[3]*S);COUNT['figure_groups']+=1
+    g=group(parent,path.stem,xmm*MM,ymm*MM,wmm*MM,vb[3]*S)
+    if is_figure:COUNT['figure_groups']+=1
     defs={e.attrib['id']:e for e in sv.iter() if 'id'in e.attrib}
     def draw(e,m,st):
         typ=e.tag.split('}')[-1]

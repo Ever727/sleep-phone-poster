@@ -1,7 +1,7 @@
 \documentclass{article}
 \usepackage[paperwidth=900mm,paperheight=1200mm,margin=0mm]{geometry}
 \usepackage{fontspec,graphicx,xcolor,tikz}
-\setmainfont{Arial}
+\setmainfont{Times New Roman}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \hyphenpenalty=10000
@@ -9,81 +9,165 @@
 \begin{document}
 \null
 \begin{tikzpicture}[remember picture,overlay]
-\node[anchor=north west,inner sep=0pt] at (current page.north west) {\includegraphics[width=900mm,height=1200mm]{../assets/template_decorations.pdf}};
-\definecolor{rulecol}{HTML}{B5C6D1}
-\draw[draw=rulecol,line width=0.5mm] ([xshift=377mm,yshift=-234mm]current page.north west) -- ++(140mm,0);
-\definecolor{rulecol}{HTML}{B5C6D1}
-\draw[draw=rulecol,line width=0.5mm] ([xshift=544mm,yshift=-234mm]current page.north west) -- ++(140mm,0);
-\definecolor{rulecol}{HTML}{B5C6D1}
-\draw[draw=rulecol,line width=0.5mm] ([xshift=711mm,yshift=-234mm]current page.north west) -- ++(140mm,0);
-\definecolor{rulecol}{HTML}{355C7D}
-\draw[draw=rulecol,line width=0.6mm,->,>=stealth] ([xshift=525mm,yshift=-224mm]current page.north west) -- ++(12mm,0);
-\definecolor{rulecol}{HTML}{355C7D}
-\draw[draw=rulecol,line width=0.6mm,->,>=stealth] ([xshift=692mm,yshift=-224mm]current page.north west) -- ++(12mm,0);
-\node[anchor=north west,inner sep=0pt] at ([xshift=72mm,yshift=-471mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_1_Time_Budget_transparent.pdf}};
-\node[anchor=north west,inner sep=0pt] at ([xshift=478mm,yshift=-471mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_2_Activities_transparent.pdf}};
-\node[anchor=north west,inner sep=0pt] at ([xshift=72mm,yshift=-656mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_3_Correlation_Heatmap_transparent.pdf}};
-\node[anchor=north west,inner sep=0pt] at ([xshift=478mm,yshift=-656mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_4_Focused_Scatter_transparent.pdf}};
+\node[anchor=north west,inner sep=0pt] at (current page.north west) {\includegraphics[width=900mm,height=1200mm]{../assets/template_decorations_lossless.pdf}};
+\definecolor{g0stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g0stroke,line width=1.1mm,line cap=round] ([xshift=481mm,yshift=-254mm]current page.north west) -- ++(139mm,-0.001mm);
+\definecolor{g1stroke}{HTML}{537F99}
+\draw[fill=none,draw=g1stroke,line width=1.1mm,line cap=round] ([xshift=620mm,yshift=-254mm]current page.north west) -- ++(230mm,-0.001mm);
+\definecolor{g2stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g2stroke,line width=0.6mm,line cap=round] ([xshift=620mm,yshift=-249mm]current page.north west) -- ++(0.001mm,-29mm);
+\definecolor{g3stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g3stroke,line width=0.6mm,line cap=round] ([xshift=850mm,yshift=-249mm]current page.north west) -- ++(0.001mm,-12mm);
+\definecolor{g4stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g4stroke,line width=0.5mm,line cap=round,rounded corners=2mm] ([xshift=542mm,yshift=-237mm]current page.north west) rectangle ++(8mm,-14mm);
+\definecolor{g5stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g5stroke,line width=0.3mm,line cap=round] ([xshift=544mm,yshift=-239mm]current page.north west) -- ++(4mm,-0.001mm);
+\definecolor{g6fill}{HTML}{355C7D}
+\draw[fill=g6fill,draw=none,line width=0mm,line cap=round] ([xshift=546.0mm,yshift=-249.1mm]current page.north west) ellipse [x radius=0.9mm,y radius=0.9mm];
+\definecolor{g7stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g7stroke,line width=0.45mm,line cap=round,rounded corners=2mm] ([xshift=614mm,yshift=-238mm]current page.north west) rectangle ++(5mm,-4mm);
+\definecolor{g8stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g8stroke,line width=0.45mm,line cap=round,rounded corners=2mm] ([xshift=614mm,yshift=-242mm]current page.north west) rectangle ++(17mm,-4mm);
+\definecolor{g9stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g9stroke,line width=0.6mm,line cap=round] ([xshift=613mm,yshift=-235mm]current page.north west) -- ++(0.001mm,-14mm);
+\definecolor{g10stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g10stroke,line width=0.6mm,line cap=round] ([xshift=632mm,yshift=-240mm]current page.north west) -- ++(0.001mm,-9mm);
+\definecolor{g11stroke}{HTML}{355C7D}
+\draw[fill=none,draw=g11stroke,line width=0.55mm,line cap=round,->,>=stealth] ([xshift=609mm,yshift=-289mm]current page.north west) -- ++(0.001mm,-6mm);
+\definecolor{g12stroke}{HTML}{EFF6FC}
+\draw[fill=none,draw=g12stroke,line width=0.9mm,line cap=round] ([xshift=73mm,yshift=-632mm]current page.north west) -- ++(765mm,-0.001mm);
+\definecolor{g13stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g13stroke,line width=0.35mm,line cap=round] ([xshift=73mm,yshift=-632.6mm]current page.north west) -- ++(765mm,-0.001mm);
+\definecolor{g14stroke}{HTML}{EFF6FC}
+\draw[fill=none,draw=g14stroke,line width=0.9mm,line cap=round] ([xshift=453mm,yshift=-456mm]current page.north west) -- ++(0.001mm,-169mm);
+\definecolor{g15stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g15stroke,line width=0.35mm,line cap=round] ([xshift=453.6mm,yshift=-456mm]current page.north west) -- ++(0.001mm,-169mm);
+\definecolor{g16stroke}{HTML}{EFF6FC}
+\draw[fill=none,draw=g16stroke,line width=0.9mm,line cap=round] ([xshift=453mm,yshift=-641mm]current page.north west) -- ++(0.001mm,-176mm);
+\definecolor{g17stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g17stroke,line width=0.35mm,line cap=round] ([xshift=453.6mm,yshift=-641mm]current page.north west) -- ++(0.001mm,-176mm);
+\definecolor{g18stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g18stroke,line width=0.25mm,line cap=round] ([xshift=50mm,yshift=-956mm]current page.north west) -- ++(245mm,-0.001mm);
+\definecolor{g19stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g19stroke,line width=0.25mm,line cap=round] ([xshift=325mm,yshift=-956mm]current page.north west) -- ++(245mm,-0.001mm);
+\definecolor{g20stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g20stroke,line width=0.25mm,line cap=round] ([xshift=50mm,yshift=-1040mm]current page.north west) -- ++(245mm,-0.001mm);
+\definecolor{g21stroke}{HTML}{91ADC4}
+\draw[fill=none,draw=g21stroke,line width=0.25mm,line cap=round] ([xshift=325mm,yshift=-1040mm]current page.north west) -- ++(245mm,-0.001mm);
+\node[anchor=north west,inner sep=0pt] at ([xshift=72mm,yshift=-450mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_1_Time_Budget_transparent.pdf}};
+\node[anchor=north west,inner sep=0pt] at ([xshift=478mm,yshift=-450mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_2_Activities_transparent.pdf}};
+\node[anchor=north west,inner sep=0pt] at ([xshift=72mm,yshift=-637mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_3_Correlation_Heatmap_transparent.pdf}};
+\node[anchor=north west,inner sep=0pt] at ([xshift=478mm,yshift=-637mm]current page.north west) {\includegraphics[width=360mm]{../figures/Figure_4_Focused_Scatter_transparent.pdf}};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=665mm,font=\fontsize{80.0bp}{89.600bp}\selectfont\bfseries] at ([xshift=72mm,yshift=-30.000mm]current page.north west) {Smartphone Use and Sleep Quality};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=750mm,font=\fontsize{80.0bp}{89.600bp}\selectfont\bfseries] at ([xshift=75mm,yshift=-28.000mm]current page.north west) {Smartphone Use Before Bedtime and Sleep Quality};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=665mm,font=\fontsize{48.0bp}{53.760bp}\selectfont\bfseries] at ([xshift=72mm,yshift=-68.800mm]current page.north west) {An Exploratory Student Survey};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=540mm,font=\fontsize{44.0bp}{49.280bp}\selectfont\mdseries] at ([xshift=180mm,yshift=-72.400mm]current page.north west) {Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=665mm,font=\fontsize{36.0bp}{40.320bp}\selectfont\bfseries] at ([xshift=72mm,yshift=-99.600mm]current page.north west) {Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi};
-\definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=665mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\mdseries] at ([xshift=72mm,yshift=-120.200mm]current page.north west) {Tsinghua University};
-\definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=240mm,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=48mm,yshift=-169.400mm]current page.north west) {Introduction};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=279mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=43mm,yshift=-216.000mm]current page.north west) {How do phone timing and activities relate to subjective\\sleep quality and daytime sleepiness?\\[1.12em]We examined reporting consistency, activity patterns\\and study-stage associations in an exploratory survey of\\62 students.};
-\definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=447mm,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=383mm,yshift=-169.400mm]current page.north west) {Methods};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=540mm,font=\fontsize{40.0bp}{44.800bp}\selectfont\mdseries] at ([xshift=180mm,yshift=-97.000mm]current page.north west) {Tsinghua University};
 \definecolor{txtcol}{HTML}{355C7D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\bfseries] at ([xshift=377mm,yshift=-218.800mm]current page.north west) {Participants};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{26.0bp}{29.120bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-248.600mm]current page.north west) {62 students\\12 undergraduates\\13 master’s, 37 doctoral};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=540mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\bfseries] at ([xshift=180mm,yshift=-118.200mm]current page.north west) {Group 1};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=center,inner sep=0pt,text=txtcol,align=center,text width=86.51413437499998mm,text height=33.000bp,text depth=9.680bp,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=193.5mm,yshift=-179.000mm]current page.north west) {Introduction};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=center,inner sep=0pt,text=txtcol,align=center,text width=59.77371111111111mm,text height=33.000bp,text depth=9.680bp,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=628.5mm,yshift=-179.000mm]current page.north west) {Methods};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=center,inner sep=0pt,text=txtcol,align=center,text width=50.28963333333334mm,text height=33.000bp,text depth=9.680bp,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=467.5mm,yshift=-434.000mm]current page.north west) {Results};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=center,inner sep=0pt,text=txtcol,align=center,text width=71.86552222222222mm,text height=33.000bp,text depth=9.680bp,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=321.5mm,yshift=-900.000mm]current page.north west) {Discussion};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=center,inner sep=0pt,text=txtcol,align=center,text width=77.46904444444444mm,text height=33.000bp,text depth=9.680bp,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=761.5mm,yshift=-900.000mm]current page.north west) {Key insight};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=282mm,font=\fontsize{35.0bp}{39.200bp}\selectfont\bfseries] at ([xshift=42mm,yshift=-210.500mm]current page.north west) {Does phone time tell the whole story?};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=282mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\mdseries] at ([xshift=42mm,yshift=-244.100mm]current page.north west) {Bedtime smartphone use has been linked to poorer sleep in\\observational research [1].};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=5mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=44mm,yshift=-284.000mm]current page.north west) {•};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=273mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=51mm,yshift=-284.000mm]current page.north west) {\textbf{Question.} Do activity type and study stage add context?};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=5mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=44mm,yshift=-299.853mm]current page.north west) {•};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=273mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=51mm,yshift=-299.853mm]current page.north west) {\textbf{Approach.} Explore 62 student questionnaires across four\\linked views.};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=5mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=44mm,yshift=-327.560mm]current page.north west) {•};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=273mm,font=\fontsize{30bp}{33.600bp}\selectfont\mdseries] at ([xshift=51mm,yshift=-327.560mm]current page.north west) {\textbf{Finding.} Overall quality links were weak; good sleep reports\\could coexist with daytime sleepiness.};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{34.0bp}{38.080bp}\selectfont\bfseries] at ([xshift=377mm,yshift=-210.400mm]current page.north west) {Cross-sectional questionnaire · 62 university students};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{26.0bp}{29.120bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-228.600mm]current page.north west) {12 undergraduates · 13 master’s students · 37 doctoral students};
 \definecolor{txtcol}{HTML}{355C7D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\bfseries] at ([xshift=544mm,yshift=-218.800mm]current page.north west) {Measures};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{26.0bp}{29.120bp}\selectfont\mdseries] at ([xshift=544mm,yshift=-248.600mm]current page.north west) {Phone timing and activities\\Sleep quality and duration\\Sleepiness and stress};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=96mm,font=\fontsize{29.0bp}{32.480bp}\selectfont\bfseries] at ([xshift=377mm,yshift=-253.900mm]current page.north west) {Phone timing};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=96mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-271.400mm]current page.north west) {Daily total\\also recorded};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=139mm,font=\fontsize{27.0bp}{30.240bp}\selectfont\mdseries] at ([xshift=481mm,yshift=-263.700mm]current page.north west) {Before bed};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=210mm,font=\fontsize{27.0bp}{30.240bp}\selectfont\mdseries] at ([xshift=634mm,yshift=-263.700mm]current page.north west) {In bed until getting up};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=104mm,font=\fontsize{23.0bp}{25.760bp}\selectfont\mdseries] at ([xshift=568mm,yshift=-281.300mm]current page.north west) {Getting into bed};
 \definecolor{txtcol}{HTML}{355C7D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\bfseries] at ([xshift=711mm,yshift=-218.800mm]current page.north west) {Analysis};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=140mm,font=\fontsize{26.0bp}{29.120bp}\selectfont\mdseries] at ([xshift=711mm,yshift=-248.600mm]current page.north west) {Spearman ρ, Cliff’s δ\\Group contrasts, interaction\\95\% CIs and BH-FDR};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=474mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-328.400mm]current page.north west) {Sleep quality (past month): 0 (very good) to 3 (very poor).\\Sleepiness: difficulty staying awake in class, study or social activities.};
-\definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=705mm,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=82mm,yshift=-423.400mm]current page.north west) {Results};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{29.0bp}{32.480bp}\selectfont\bfseries] at ([xshift=377mm,yshift=-300.900mm]current page.north west) {Sleep quality (0–3) · Actual sleep · Daytime sleepiness};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{27.0bp}{30.240bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-318.700mm]current page.north west) {Spearman associations · Activity contrasts · Stage interaction};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{25.0bp}{28.000bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-335.500mm]current page.north west) {95\% CIs · BH-FDR [3] · Adjustment for stress, caffeine and late work};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=478mm,font=\fontsize{23.0bp}{25.760bp}\selectfont\mdseries] at ([xshift=377mm,yshift=-353.300mm]current page.north west) {Quality: 0 = very good, 3 = very poor. Project-specific items; no PSQI total score.};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\bfseries] at ([xshift=72mm,yshift=-456.000mm]current page.north west) {1 Self-reported time budgets};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\bfseries] at ([xshift=77mm,yshift=-593.200mm]current page.north west) {Time budgets often exceed time in bed};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\mdseries] at ([xshift=77mm,yshift=-607.800mm]current page.north west) {Sleep + latency + phone in bed exceeded time in bed in 45/62.\\Quality association: ρ = −.26, q = .066 (not FDR-significant).};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\bfseries] at ([xshift=478mm,yshift=-456.000mm]current page.north west) {2 Activities and phone duration};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\bfseries] at ([xshift=483mm,yshift=-593.200mm]current page.north west) {Video accompanies longer use after bedtime};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\mdseries] at ([xshift=483mm,yshift=-607.800mm]current page.north west) {Median 60 vs 12.5 min; q = .016. Other activity contrasts\\did not pass FDR. The video–quality association was near zero.};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\bfseries] at ([xshift=72mm,yshift=-641.000mm]current page.north west) {3 Correlations by study stage};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\bfseries] at ([xshift=77mm,yshift=-780.200mm]current page.north west) {Weak overall links; different subgroup directions};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\mdseries] at ([xshift=77mm,yshift=-794.800mm]current page.north west) {All 12 correlations: q > .05. The adjusted study-stage\\interaction was inconclusive (p = .171).};
 \definecolor{txtcol}{HTML}{203B5D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\bfseries] at ([xshift=478mm,yshift=-641.000mm]current page.north west) {4 Sleepiness despite good sleep};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=72mm,yshift=-612.400mm]current page.north west) {Difference = sleep + latency + phone in bed − time in bed.\\Positive in 45/62 (73\%). Quality: ρ = −.26, q = .066 (exploratory).};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=478mm,yshift=-612.400mm]current page.north west) {Video: median 60 vs 12.5 min (δ = .69, q = .016).\\Median/IQR boxes and respondent dots. Other contrasts: q > .05.};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=72mm,yshift=-800.400mm]current page.north west) {Positive ρ: more use, poorer quality. All cells: q > .05.\\After-bed phone × stage interaction: p = .171 (exploratory).};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=360mm,font=\fontsize{24.0bp}{26.880bp}\selectfont\mdseries] at ([xshift=478mm,yshift=-800.400mm]current page.north west) {Good quality = very/fairly good. Dark blue: sleepy ≥1/week.\\Weekly proportion: Wilson 95\% CI 21.0–48.4\%.};
-\definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=507mm,font=\fontsize{44.0bp}{49.280bp}\selectfont\bfseries] at ([xshift=48mm,yshift=-890.400mm]current page.north west) {Discussion};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=535mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=43mm,yshift=-940.000mm]current page.north west) {The time-budget difference is a self-report consistency check with shared arithmetic components. Its quality\\association weakened after sleep-duration adjustment (partial ρ = −.17) and did not pass FDR.\\[1.12em]Video related to longer phone use, with little quality association (δ = −.02, q = .916). More activities also\\related to longer use (ρ = .40, q = .009).\\[1.12em]Study-stage patterns remain exploratory (interaction p = .171).\\Stress correlated with sleepiness (ρ = .34, q = .041), but its adjusted result did not pass FDR (q = .102).};
-\definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=182mm,font=\fontsize{42.0bp}{47.040bp}\selectfont\bfseries] at ([xshift=648mm,yshift=-890.200mm]current page.north west) {Key message};
-\definecolor{txtcol}{HTML}{27343E}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=215mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=642mm,yshift=-940.000mm]current page.north west) {Phone duration showed no clear overall\\association with subjective sleep quality.\\[1.12em]One third of respondents reporting ≥7 h\\and good quality still experienced weekly\\sleepiness.};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{32.0bp}{35.840bp}\selectfont\bfseries] at ([xshift=483mm,yshift=-780.200mm]current page.north west) {Good sleep reports can coexist with sleepiness};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=350mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\mdseries] at ([xshift=483mm,yshift=-794.800mm]current page.north west) {14/42 with ≥7 h and very/fairly good quality were sleepy ≥1/week:\\33.3\% (95\% CI 21.0–48.4\%).};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=50mm,yshift=-944.100mm]current page.north west) {Interpreting the time mismatch};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=50mm,yshift=-964.000mm]current page.north west) {Recall, overlapping reports and shared duration terms\\can contribute to the mismatch. Sleep-duration\\adjustment weakened the quality association.};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=325mm,yshift=-944.100mm]current page.north west) {Duration captures engagement};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=325mm,yshift=-964.000mm]current page.north west) {Video and more activities accompanied longer phone\\use. Video itself showed little association with\\perceived sleep quality.};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=50mm,yshift=-1028.100mm]current page.north west) {Stage patterns remain exploratory};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=50mm,yshift=-1048.000mm]current page.north west) {Small, unequal groups produced different directions.\\The interaction did not establish a clear stage effect.};
+\definecolor{txtcol}{HTML}{203B5D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=325mm,yshift=-1028.100mm]current page.north west) {Alertness needs separate attention};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=245mm,font=\fontsize{30.0bp}{33.600bp}\selectfont\mdseries] at ([xshift=325mm,yshift=-1048.000mm]current page.north west) {Stress correlated with sleepiness, but the adjusted result\\did not pass FDR. This does not explain why the\\highlighted subgroup felt sleepy.};
 \definecolor{txtcol}{HTML}{355C7D}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=215mm,font=\fontsize{28.0bp}{31.360bp}\selectfont\bfseries] at ([xshift=642mm,yshift=-1072.800mm]current page.north west) {Assess daytime symptoms alongside sleep\\duration and perceived quality.};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=202mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=645mm,yshift=-943.100mm]current page.north west) {Validate reported time};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=200mm,font=\fontsize{29.0bp}{32.480bp}\selectfont\mdseries] at ([xshift=646mm,yshift=-957.900mm]current page.north west) {Pair recall with sleep diaries\\or device logs.};
+\definecolor{txtcol}{HTML}{355C7D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=202mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=645mm,yshift=-999.100mm]current page.north west) {Go beyond total minutes};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=200mm,font=\fontsize{29.0bp}{32.480bp}\selectfont\mdseries] at ([xshift=646mm,yshift=-1013.900mm]current page.north west) {Record activity type\\and study context.};
+\definecolor{txtcol}{HTML}{355C7D}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=202mm,font=\fontsize{31.0bp}{34.720bp}\selectfont\bfseries] at ([xshift=645mm,yshift=-1055.100mm]current page.north west) {Include daytime function};
+\definecolor{txtcol}{HTML}{243B50}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=200mm,font=\fontsize{29.0bp}{32.480bp}\selectfont\mdseries] at ([xshift=646mm,yshift=-1069.900mm]current page.north west) {Assess alertness alongside\\duration and quality [2].};
 \definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=680mm,font=\fontsize{22.0bp}{24.640bp}\selectfont\mdseries] at ([xshift=46mm,yshift=-1149.200mm]current page.north west) {Data: anonymous student survey (n = 62). Exploratory analyses. q = BH-FDR-adjusted p value.\\Method: Benjamini \& Hochberg (1995), JRSS B 57:289–300. doi:10.1111/j.2517-6161.1995.tb02031.x};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=center,text width=810mm,font=\fontsize{20.0bp}{22.400bp}\selectfont\bfseries] at ([xshift=45mm,yshift=-1143.000mm]current page.north west) {References};
 \definecolor{txtcol}{HTML}{FFFFFF}
-\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=94mm,font=\fontsize{22.0bp}{24.640bp}\selectfont\mdseries] at ([xshift=759mm,yshift=-1151.200mm]current page.north west) {Course project};
-\node[anchor=north west,inner sep=0pt] at ([xshift=775mm,yshift=-74mm]current page.north west) {\includegraphics[width=60mm]{../assets/tsinghua_official_transparent.png}};
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=810mm,font=\fontsize{16.0bp}{17.920bp}\selectfont\mdseries] at ([xshift=45mm,yshift=-1152.600mm]current page.north west) {[1] Christensen MA et al. Direct Measurements of Smartphone Screen-Time: Relationships with Demographics and Sleep. PLoS ONE. 2016;11:e0165331.};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=810mm,font=\fontsize{16.0bp}{17.920bp}\selectfont\mdseries] at ([xshift=45mm,yshift=-1159.600mm]current page.north west) {[2] Buysse DJ. Sleep Health: Can We Define It? Does It Matter? Sleep. 2014;37:9–17. doi:10.5665/sleep.3298.};
+\definecolor{txtcol}{HTML}{FFFFFF}
+\node[anchor=north west,inner sep=0pt,text=txtcol,align=left,text width=810mm,font=\fontsize{16.0bp}{17.920bp}\selectfont\mdseries] at ([xshift=45mm,yshift=-1166.600mm]current page.north west) {[3] Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. JRSS B. 1995;57:289–300.};
+\node[anchor=north west,inner sep=0pt] at ([xshift=700mm,yshift=-55mm]current page.north west) {\includegraphics[width=78mm]{../assets/tsinghua_official_logo_source_excerpt.pdf}};
+\node[anchor=north west,inner sep=0pt] at ([xshift=805mm,yshift=-357mm]current page.north west) {\includegraphics[width=72mm,height=86.87915936952714mm]{../assets/whale_girl_phone.png}};
+\node[anchor=north west,inner sep=0pt] at ([xshift=490mm,yshift=-840mm]current page.north west) {\includegraphics[width=105mm,height=53.75856164383562mm]{../assets/whale_girl_sleep.png}};
 \end{tikzpicture}
 \end{document}

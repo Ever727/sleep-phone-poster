@@ -1,54 +1,80 @@
-DESIGN AND SOURCE RECORD
-Final canvas: 900 × 1200 mm (3:4), verified from the original PPTX.
+DESIGN AND SOURCE RECORD — INTEGRATED LAYOUT REVISION, 2026-12-03
 
-User's final layout instruction
-Keep the original decoration. Original bedsheet, pillow, phone, frame artwork,
-seven illustration regions and native decorative icons remain intact. Remove
-the inner placeholder cards and dividers to fit four figures. Methods is a
-three-step flow. Discussion is paired with a concise Key message in the
-original right-hand frame; there is no separate Conclusion section.
+Canvas and identity
+900 × 1200 mm (3:4), verified from the original supplied PPTX.
+Title: Smartphone Use Before Bedtime and Sleep Quality
+Authors: Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi
+Affiliation: Tsinghua University
+Group 1 is centered below the school. Course project is removed.
 
-Typography at final printed size
-Arial throughout. Title 80 pt; subtitle 48 pt; authors 36 pt; affiliation 32 pt;
-section headings 42–44 pt; main prose 30 pt; flow details 26 pt; figure titles
-30 pt; captions 24 pt; footer 22 pt. The figure label target is 12.5 pt at
-7.2 in figure width, equivalent to about 24.6 pt at 360 mm poster width.
-Native PowerPoint text rounds to the nearest half point. Final PDF embeds
-Arial. LaTeX text-frame baseline offsets match the rendered PowerPoint.
+Template preservation
+The original bed, pillow, phone, seven illustration regions and all 65 native
+decorative icon shapes remain. Region sizes and picture crops are unchanged.
+The icons are translated to precede centered section headings. The user's
+new academic poster image informs the internal hierarchy and concise interpretation; its
+university/conference logos, authors, claims and mascot are not reused.
 
-University poster-design sources consulted (2026-12-03)
-University of Florida, College of Public Health & Health Professions:
-https://brandcenter.phhp.ufl.edu/templates/research-posters/
-Relevant guidance: readable sans-serif type, body size at least 28 pt,
-results near the center, aligned elements, whitespace between sections.
+Typography at full physical size
+Times New Roman for poster title, section headings and prose; Arial for
+scientific plots. Title 80 pt; authors 44 pt; school 40 pt; Group 1 32 pt;
+section headings 44 pt; body 30–31 pt; finding headings 32 pt; finding
+explanations 28 pt; method labels 24–35 pt; references 16 pt in three full-width lines.
+Main prose is regular weight in #243B50; headings use #203B5D or #355C7D.
+The four figures retain their unified blue, neutral and muted tan palette.
+Print PDF embeds the used fonts. Editable PPTX needs these fonts installed.
 
-University of Calgary, Faculty of Graduate Studies:
-https://grad.ucalgary.ca/sites/default/files/teams/3/academic-posters-updated-powerpoint.pdf
-Relevant guidance: 72–85 pt titles, 36–48 pt headings, 24–34 pt body,
-restrained colors and concise text. These are design guides, not submission
-rules for this course; the supplied template remains the canvas authority.
+Content structure
+Introduction combines phenomenon, question, approach and finding.
+Methods uses a native timeline to distinguish phone use before getting into bed
+from phone use in bed until morning, linked to sleep outcomes and statistical
+analyses. The supplied Methods PDF is a proposal; final n=62 and actual wording
+are used. Proposed piloting and external data use are not claimed as completed.
+Results contains four unnumbered plots with unboxed finding-led explanations below.
+Discussion uses four short interpretations. Key insight contains three
+research implications. References are the three primary sources actually
+cited in the poster; full metadata and claim mapping are in References.txt.
 
-Scientific data
-Own anonymous survey only, 62 unique respondents. No external dataset is
-displayed or pooled. The actual uploaded XLSX headers are the authority for
-question wording; Question 6 does not restrict the pre-bed window to one hour.
-The frozen table preserves the original multiplicity families and pointwise
-95% intervals. Exact survey-only recomputation verifies 84 rows.
-
-Statistical reference
-Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and
-Powerful Approach to Multiple Testing. JRSS B. 1995;57(1):289–300.
-https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
-Verified publisher record:
-https://academic.oup.com/jrsssb/article/57/1/289/7035855
+Background source audit and correction
+The supplied SVG and original PDF contain the same 1086 × 1448 px bitmap.
+Its encoded SHA-256 is:
+e10a36cc0d89279c341a2c5220452b23345015fd9595c76d301484e6233e11e8
+The prior export introduced JPEG compression. Current export uses
+FlateDecode, retains original pixels and disables resolution reduction.
+Pixel equality is checked in the final print PDF and rendered editable PPTX.
+This preserves the original pixels, without reconstructing a vector backdrop.
+At full poster size the original illustration is approximately 31 ppi.
 
 Official logo
 Original vector paths from Tsinghua University's Visual Identity manual,
 page 5: https://vi.tsinghua.edu.cn/download/VisualIdentity-cn.pdf
-Provenance and extracted source are included in assets/. No logo was invented.
+The logo is transparent, moved inward and enlarged to 78 mm. Both PPTX
+and print PDF use vector geometry. Provenance and source excerpt are in assets/.
 
-Original illustration resolution
-The supplied bitmap artwork is 1086 × 1448 px, approximately 31 ppi at the
-full 900 × 1200 mm poster size. Its existing softness is retained with the
-requested decoration. Scientific labels, prose and plots are vector, so
-their sharpness does not depend on the decorative background resolution.
+Illustrations interacting with frames
+Two newly generated whale-girl poses follow the user-specified community library:
+https://treapgogo.github.io/deepseek-whale-girl/
+One sits on the upper-right phone edge and one sleeps across the Discussion
+frame's upper edge. They retain alpha and remain independent editable images.
+They do not cover scientific labels or change the original frame geometry.
+The reference sheet itself is not redistributed. Source links, prompts and
+asset paths are recorded in Illustration_Provenance.txt.
+No new white inset cards remain. Thin rules and text hierarchy organize Results,
+Discussion and Key insight directly against the original background.
+
+Statistical content
+Only the anonymous 62-response survey is shown. No external dataset is
+displayed or pooled. All analytical inputs, four figures and statistic
+tables are unchanged from the verified prior edition. Eighty-four original
+result rows were reproduced exactly. Original seeds and BH families remain.
+Question 6 is labelled Before bed because it has no one-hour restriction.
+The heatmap shows no FDR-significant subgroup effects. Shared arithmetic
+terms qualify the time-budget result. The 7 h criterion is descriptive.
+Stress does not establish why the highlighted 14 respondents feel sleepy.
+
+Design guidance consulted previously
+University of Florida, College of Public Health & Health Professions:
+https://brandcenter.phhp.ufl.edu/templates/research-posters/
+University of Calgary, Faculty of Graduate Studies:
+https://grad.ucalgary.ca/sites/default/files/teams/3/academic-posters-updated-powerpoint.pdf
+These are general design guides, not course submission rules. The supplied
+template and the user's latest visual reference determine this layout.

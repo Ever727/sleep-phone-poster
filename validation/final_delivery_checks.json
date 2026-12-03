@@ -1,11 +1,16 @@
 {
-  "version_date": "2026-12-03",
-  "source_template_unchanged": true,
-  "original_media_preserved_byte_for_byte": true,
+  "version": "integrated-layout-v18",
+  "date": "2026-12-03",
+  "source_unchanged": true,
   "original_picture_count": 7,
-  "original_icon_shapes": 65,
-  "figure_groups": 4,
-  "poster_scope": "62-response student survey only",
+  "original_picture_xml_and_media_unchanged": true,
+  "original_icon_count": 65,
+  "original_icons_translated_only": true,
+  "scientific_assets_byte_identical_to_verified_v15": {
+    "inputs": 8,
+    "figures": 16,
+    "tables": 10
+  },
   "pdf_checks": {
     "print": {
       "pages": 1,
@@ -13,11 +18,100 @@
         900.0,
         1199.998
       ],
-      "all_text_inside_page": true,
-      "all_fonts_Arial": true,
-      "authors_exact": true,
-      "before_bed_label_correct": true,
-      "forbidden_text_absent": true
+      "title_and_identity_exact": true,
+      "forbidden_text_absent": true,
+      "text_within_page": true,
+      "fonts": [
+        "Arial-BoldMT",
+        "ArialMT",
+        "TimesNewRomanPS-BoldMT",
+        "TimesNewRomanPSMT"
+      ],
+      "bottom_caption_edge_mm": 815.153,
+      "references_three_full_width_lines_16pt": true,
+      "illustrations_clear_of_all_text": true,
+      "background": [
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        },
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        }
+      ]
     },
     "editable_render": {
       "pages": 1,
@@ -25,48 +119,89 @@
         900.0,
         1200.0
       ],
-      "all_text_inside_page": true,
-      "all_fonts_Arial": true,
-      "authors_exact": true,
-      "before_bed_label_correct": true,
-      "forbidden_text_absent": true
+      "title_and_identity_exact": true,
+      "forbidden_text_absent": true,
+      "text_within_page": true,
+      "fonts": [
+        "Arial-BoldMT",
+        "ArialMT",
+        "TimesNewRomanPS-BoldMT",
+        "TimesNewRomanPSMT"
+      ],
+      "bottom_caption_edge_mm": 814.274,
+      "references_three_full_width_lines_16pt": true,
+      "illustrations_clear_of_all_text": true,
+      "background": [
+        {
+          "dimensions": [
+            1086,
+            1448
+          ],
+          "filter": "FlateDecode",
+          "pixels_exactly_match_source": true
+        }
+      ]
     }
   },
-  "structural_package_check": "pass, 0 findings",
-  "layout_geometry_check": {
-    "finding_count": 0,
-    "findings": [],
-    "font_policy": {
-      "chart_workbook_text_uses": {},
-      "checked_text_script_count": 136,
-      "native_font_rendering_verified": false,
-      "observed_font_families": [
-        "Arial"
+  "official_logo_native_vector_paths": 3,
+  "illustrations": [
+    {
+      "name": "whale_girl_phone.png",
+      "size_px": [
+        1142,
+        1378
       ],
-      "observed_font_use_counts": {
-        "Arial": 136
-      },
-      "passed": true,
-      "performed": true,
-      "primary_font_families": [
-        "Arial"
-      ],
-      "size_grid": {
-        "increment_pt": 0.5,
-        "nonconforming_uses": 0,
-        "passed": true,
-        "preserved_source_uses": 0
-      }
+      "alpha": true,
+      "native_editable_picture": true
     },
-    "slide_count": 1,
-    "slide_size_in": [
-      35.4331,
-      47.2441
-    ],
-    "speaker_notes_slides_checked": 1,
-    "warning_count": 0,
-    "warnings": []
-  },
+    {
+      "name": "whale_girl_sleep.png",
+      "size_px": [
+        1752,
+        897
+      ],
+      "alpha": true,
+      "native_editable_picture": true
+    }
+  ],
+  "independent_figures": [
+    {
+      "name": "Figure_1_Time_Budget_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_alpha": true
+    },
+    {
+      "name": "Figure_2_Activities_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_alpha": true
+    },
+    {
+      "name": "Figure_3_Correlation_Heatmap_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_alpha": true
+    },
+    {
+      "name": "Figure_4_Focused_Scatter_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_alpha": true
+    }
+  ],
   "statistics": {
     "rows_verified": 84,
     "families": [
@@ -107,51 +242,52 @@
     ],
     "frozen_results_unchanged": true
   },
-  "visual_review": "Full poster and enlarged header, Methods, Results, Discussion and footer inspected; LaTeX and LibreOffice renders compared. Original artwork preserved. No interactive Microsoft PowerPoint execution claimed.",
-  "original_artwork_resolution": {
-    "pixels": [
-      1086,
-      1448
-    ],
-    "approximate_ppi": 30.65
+  "visual_review": "Full poster and enlarged top, Results, Discussion and footer inspected in LaTeX and LibreOffice renderings. No interactive Microsoft PowerPoint execution claimed.",
+  "package_integrity": {
+    "chart_count": 0,
+    "claim_boundary": "Structural package checks only; no slide text, notes, formulas, chart values, or native PowerPoint execution were inspected.",
+    "finding_count": 0,
+    "findings": [],
+    "notes_parts_skipped": 1,
+    "relationship_part_count": 12,
+    "slide_count": 1,
+    "status": "pass"
   },
-  "independent_figures": [
-    {
-      "figure": "Figure_1_Time_Budget_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
+  "layout_geometry": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 152,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial",
+        "Times New Roman"
       ],
-      "png_transparent": true
+      "observed_font_use_counts": {
+        "Arial": 80,
+        "Times New Roman": 72
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial",
+        "Times New Roman"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
     },
-    {
-      "figure": "Figure_2_Activities_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_transparent": true
-    },
-    {
-      "figure": "Figure_3_Correlation_Heatmap_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_transparent": true
-    },
-    {
-      "figure": "Figure_4_Focused_Scatter_transparent",
-      "svg_has_no_embedded_raster": true,
-      "png_size": [
-        4320,
-        1650
-      ],
-      "png_transparent": true
-    }
-  ],
-  "official_logo_alpha_verified": true
+    "slide_count": 1,
+    "slide_size_in": [
+      35.4331,
+      47.2441
+    ],
+    "speaker_notes_slides_checked": 1,
+    "warning_count": 0,
+    "warnings": []
+  }
 }

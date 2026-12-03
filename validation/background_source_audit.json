@@ -1,0 +1,114 @@
+{
+  "original_svg_embeds_png": true,
+  "source_pixels": [
+    1086,
+    1448
+  ],
+  "source_encoded_sha256": "e10a36cc0d89279c341a2c5220452b23345015fd9595c76d301484e6233e11e8",
+  "source_pixels_sha256": "344719c4bfef57ddbf062188b4e0e680da67fec90f624096bb0200242c96ff55",
+  "prior_pdf_filter": "DCTDecode",
+  "prior_pdf_pixels_changed": true,
+  "explanation": "SVG and original PDF contain a raster illustration. The previous PDF introduced JPEG compression; this revision requires lossless embedding with pixel equality.",
+  "background": [
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    }
+  ],
+  "editable_render": [
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    }
+  ],
+  "final_print": [
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    },
+    {
+      "dimensions": [
+        1086,
+        1448
+      ],
+      "filter": "FlateDecode",
+      "pixels_exactly_match_source": true
+    }
+  ]
+}

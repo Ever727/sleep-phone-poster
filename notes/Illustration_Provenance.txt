@@ -1,0 +1,21 @@
+ILLUSTRATION PROVENANCE — 2026-12-03
+
+Assets: assets/whale_girl_phone.png and assets/whale_girl_sleep.png
+Generated with the built-in image generation tool for this course poster.
+Character-design reference requested by the user:
+https://treapgogo.github.io/deepseek-whale-girl/
+Reference sheet:
+https://treapgogo.github.io/deepseek-whale-girl/assets/dafeiyu-chibi-character-sheet.png
+The referenced site is a community resource. These are newly generated poses,
+not official Tsinghua mascots or research participants. The source reference
+sheet is not redistributed in the delivery package. No scientific data or
+university logo was generated. True PNG alpha is retained in both images.
+The images are independent editable pictures positioned across existing frame
+edges. Their generated dimensions are 1142×1378 and 1752×897 pixels.
+
+FINAL PROMPT — PHONE POSE
+Use case: illustration-story. Input image is a character-design reference only, not an edit target. Create one new transparent cutout illustration of the reference's chibi blue whale girl for a university scientific poster. Preserve recognizable long deep-blue-to-pale-blue hair, bright blue eyes, small side fin ears, whale tail, white ruffled headband with blue ribbons, and a modest navy-and-white frilled outfit. Rounded chibi proportions, finely drawn navy outlines, soft clean cel shading, muted blue/ivory palette, very few gold accents. No text, labels, brand name, lettering, watermark, extra characters, rectangle, border, landscape, or opaque background. True transparent alpha background. Entire character, hands, feet and tail must remain visible. This is only decoration, not a diagram. Pose and composition: full body seated on an INVISIBLE horizontal ledge, angled slightly left, legs and small shoes dangling beneath the ledge. Holding a tiny smartphone in both hands, sleepy half-closed eyes and a subtle yawn. Her body is above the seated contact line and her feet hang below it, so the transparent cutout can later be perched over an existing poster frame. Do not draw any ledge, stool, floor or furniture. Compact portrait composition, a single pose.
+
+FINAL PROMPT — SLEEPING POSE
+Use case: illustration-story. Input image is a character-design reference only, not an edit target. Create one new transparent cutout illustration of the reference's chibi blue whale girl for a university scientific poster. Preserve recognizable long deep-blue-to-pale-blue hair, bright blue eyes, small side fin ears, whale tail, white ruffled headband with blue ribbons, and a modest navy-and-white frilled outfit. Rounded chibi proportions, finely drawn navy outlines, soft clean cel shading, muted blue/ivory palette, very few gold accents. No text, labels, brand name, lettering, watermark, extra characters, rectangle, border, landscape, or opaque background. True transparent alpha background. Entire character, hands, feet and tail must remain visible. This is only decoration, not a diagram. Pose and composition: sleepy whale girl curled up horizontally, gently hugging a light powder-blue pillow with her eyes closed; her cheek and folded forearms rest along the pillow. Long blue hair and whale tail curve around the compact silhouette. A tiny smartphone is turned face-down beside the pillow. Designed to rest over the upper edge of an existing poster panel, with no panel or surface drawn in this asset. Compact landscape composition, one relaxed sleeping pose, entire pillow visible, no floating Z symbols.
+
