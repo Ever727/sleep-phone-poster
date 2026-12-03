@@ -4,8 +4,8 @@
     "sha256": "d5fa5aa477ce4f4228816424e5470257130e6f49add8c8a0dcbbd709b1fb3d2f"
   },
   "README.md": {
-    "bytes": 9446,
-    "sha256": "df30f7a8ba1a5a49d709a0b767ff363f1efe97773d45e322f17d9b7fb318e4c7"
+    "bytes": 10215,
+    "sha256": "db1ec4c8e18898334bdf092e779c37f5305344e148f2d0e7b7c60e417fd85478"
   },
   "assets/logo_provenance.json": {
     "bytes": 821,
@@ -17,7 +17,7 @@
   },
   "assets/template_decorations_lossless.pdf": {
     "bytes": 1920762,
-    "sha256": "2e5f79cfba8927e8bcb0a64b71adf9ab6afb0981675f3e272908c2d2ba63fa56"
+    "sha256": "d185ab7853561ab77ce9f2c141a865d0b927226383e1a105ac50e22d1cd1d7fe"
   },
   "assets/tsinghua_official_logo_source_excerpt.pdf": {
     "bytes": 172767,
@@ -60,12 +60,12 @@
     "sha256": "92141ad87e10234b474073a0f068de7c2fba311bbcff583474b106b385458b53"
   },
   "code/build_poster.py": {
-    "bytes": 26675,
-    "sha256": "0457b27fbf8663c9283b1a0b2d8ce0243d6f7f3a9c342a812ab8ec21e1c74063"
+    "bytes": 28556,
+    "sha256": "e8d1d3220c8d245a1851134df65678ad4d02c1a18651fdb19a066793ecd8f48a"
   },
   "code/cartoon_icons.py": {
-    "bytes": 4863,
-    "sha256": "785199f7d13f6d36cbf2f74308607b223cf25396e72a50eb1a32766731cbf2de"
+    "bytes": 5217,
+    "sha256": "7d4bf2e5b8cbf19bd594c7e0b8afbbd058e3b7da31d846d8afabc00939253a32"
   },
   "code/draw_figure4.py": {
     "bytes": 9709,
@@ -104,20 +104,20 @@
     "sha256": "517951b04d74db269b225968bff6430071137d06e64db46266403e1ff119daff"
   },
   "delivery/Methods_Detail.png": {
-    "bytes": 497031,
-    "sha256": "986315f10d2212a3d28567c71b51ce5b6002f1d59f9d6ed5b89ef2ffe9aae999"
+    "bytes": 507271,
+    "sha256": "ab3b5bf01d6196f7226a1f6dc660c171a0c17cad4b8f4af267bee5ac8e4adb02"
   },
   "delivery/Sleep_Poster_Preview.png": {
-    "bytes": 1863011,
-    "sha256": "1f4e7b32f24034aadfb044f65af542fd02fc763c315bdd769a1c2afadcc89bcd"
+    "bytes": 1870731,
+    "sha256": "cadf2ab216d20d5c19fa5827e4eb1508449c6e47dce42c93183860b26a88081b"
   },
   "delivery/Sleep_Poster_Print.pdf": {
-    "bytes": 12031044,
-    "sha256": "973747d6412f8e2b2bc5e365559d44cbdd2828abbbeb4d16e7fb9f2419667217"
+    "bytes": 12032228,
+    "sha256": "0adbae1fddccca877f099aa3c1c4ea849d78077434c57b0b87467ff4f563b81b"
   },
   "exports/Sleep_Poster_Editable.pptx": {
-    "bytes": 20036765,
-    "sha256": "0d234a53eb75f4ad951113185bf2bbcd6fe8f9569f7e4fca628e0ddd25702de1"
+    "bytes": 20037684,
+    "sha256": "f5ee788c5fa8c2e262e9e9683b4b9e902d71333000f7118888df708ff354acc8"
   },
   "figures/Figure_1_Time_Budget_preview.png": {
     "bytes": 40698,
@@ -216,12 +216,12 @@
     "sha256": "369bf5b9d8822a2e027d2540f5bd7274f82bcadae43371e1165ad6baad0e2d9b"
   },
   "latex/poster.tex": {
-    "bytes": 52762,
-    "sha256": "f73e06ee581388a84f4788ae5ec8e2430f6626824f9ffc6d0dca2c2d80a8d37c"
+    "bytes": 61674,
+    "sha256": "62d58fcb0d2d180876e3e39150133858204005339ff9b897780ba532be65d4a4"
   },
   "notes/Design_and_Sources.txt": {
-    "bytes": 6482,
-    "sha256": "e615d4a4e12699a9044f1dc67adbe935a920effa99ddca6fe84345da5287a9d1"
+    "bytes": 6835,
+    "sha256": "b5b967ce2c922834e0d57ae73642aef762cb4dd41269bbeb547e297424ff9008"
   },
   "notes/Illustration_Provenance.txt": {
     "bytes": 4096,
@@ -240,8 +240,8 @@
     "sha256": "ddbe85bf2e8c4fcdc4cd4cd5f6181ef43142eae081a9bcb575c8a21ac0ad9a53"
   },
   "notes/中文汇报解读.txt": {
-    "bytes": 9110,
-    "sha256": "05bd7cc6277fe88ff4fc8df143e1f1e3fd9e2099bdaba55439675d3eb426720f"
+    "bytes": 9176,
+    "sha256": "71a4c38ebc41a3f5dd3e281322b03efa850460a3346ae0b764846d0850f6c6ed"
   },
   "requirements.txt": {
     "bytes": 129,
@@ -320,16 +320,16 @@
     "sha256": "69b53c93b3948175394f58b5ab012e0050a3c03b80ca20cd28f15c12a05ec46f"
   },
   "validation/final_delivery_checks.json": {
-    "bytes": 4924,
-    "sha256": "cf8df7e65e46e1999e29573db2a829076ee663358b2f5a518bed40d065ad575b"
+    "bytes": 5171,
+    "sha256": "195ebf70f168dc174a9930d7b246d1a3c8fefd8835e9b7aff498d986c5afdc3c"
   },
   "validation/layout_geometry_check.json": {
     "bytes": 758,
-    "sha256": "faed76d28f5366210382bbcb381122038ddc42a2e7ee6a2b1c052bc952537d35"
+    "sha256": "d5a38764abcf713928606cb4ef8a98bf9f0d26b9941c87e2e5a58910f771cc12"
   },
   "validation/native_editability.json": {
-    "bytes": 12549,
-    "sha256": "dbb79c6abfae100356aba6df424ca0b6a8ff28c795d848c77e65f6fd004ffe4c"
+    "bytes": 13624,
+    "sha256": "c6c074698d917f707accae8ce860b620733d1e5f9e43ad2a9986f6d41b8e9cf7"
   },
   "validation/package_integrity.json": {
     "bytes": 312,

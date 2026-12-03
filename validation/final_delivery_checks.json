@@ -1,5 +1,5 @@
 {
-  "version": "v21 Discussion, Key Insight and cartoon Methods",
+  "version": "v22 Methods: preparation steps, statistical badges and direction cloud",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -58,7 +58,15 @@
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
-    "methods_cartoon_pictograms": 13,
+    "methods_cartoon_pictograms": 15,
+    "questionnaire_dashed_rounded_frame": true,
+    "statistical_method_badges": 4,
+    "research_direction_cloud": true,
+    "methods_sample_count_removed": true,
+    "methods_footer_removed": true,
+    "formula_removed": true,
+    "ampersand_replaced": true,
+    "non_methods_text_unchanged": true,
     "stage_count_tree_removed": true,
     "unit_conversion_removed": true,
     "word_four_removed": true
@@ -98,7 +106,6 @@
     "character_text_overlaps": [],
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "ABAAAA+ArialMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
       "CAAAAA+TimesNewRomanPSMT",
       "DAAAAA+TimesNewRomanPSMT",
@@ -107,23 +114,20 @@
       "GAAAAA+TimesNewRomanPSMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
-      "JAAAAA+TimesNewRomanPS-BoldMT",
-      "KAAAAA+TimesNewRomanPSMT",
+      "JAAAAA+TimesNewRomanPSMT",
+      "KAAAAA+TimesNewRomanPS-BoldMT",
       "LAAAAA+TimesNewRomanPS-BoldMT",
-      "MAAAAA+TimesNewRomanPS-BoldMT",
-      "NAAAAA+TimesNewRomanPSMT",
-      "OAAAAA+TimesNewRomanPS-BoldMT",
-      "PAAAAA+TimesNewRomanPSMT",
-      "QAAAAA+TimesNewRomanPSMT",
-      "RAAAAA+TimesNewRomanPS-BoldMT",
+      "MAAAAA+TimesNewRomanPSMT",
+      "NAAAAA+TimesNewRomanPS-BoldMT",
+      "OAAAAA+TimesNewRomanPSMT",
+      "PAAAAA+TimesNewRomanPS-BoldMT",
+      "QAAAAA+TimesNewRomanPS-BoldMT",
+      "RAAAAA+TimesNewRomanPSMT",
       "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
-      "VAAAAA+TimesNewRomanPSMT",
-      "WAAAAA+TimesNewRomanPSMT",
-      "XAAAAA+ArialMT",
-      "YAAAAA+Arial-BoldMT",
-      "ZAAAAA+Arial-BoldMT"
+      "TAAAAA+ArialMT",
+      "UAAAAA+Arial-BoldMT",
+      "VAAAAA+Arial-BoldMT",
+      "WAAAAA+ArialMT"
     ],
     "lossless_original_background": true
   },
@@ -142,7 +146,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 171,
+      "checked_text_script_count": 176,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -150,7 +154,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 91
+        "Times New Roman": 96
       },
       "passed": true,
       "performed": true,
@@ -174,5 +178,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Full-page print and native renders plus enlarged Methods, Discussion, Key Insight and footer regions inspected. No clipping or scientific content occlusion."
+  "visual_review": "Full-page print and native renders plus enlarged Methods region inspected, including the native custom cloud and bold dashed outline. All non-Methods text remains identical to v21. No clipping or scientific content occlusion."
 }

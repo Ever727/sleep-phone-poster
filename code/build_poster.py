@@ -60,8 +60,8 @@ def bullets(name,paragraphs,x,y,w,maxh,size=30,gap=5):
     items.append(v);checks.append(dict(name=name,size_pt=size,native_bullets=len(wrapped),height_mm=height,max_height_mm=maxh))
     return v
 
-def geom(name,kind,x,y,w,h,fillcolor=None,stroke=BLUE,weight=.7,alpha=1,arrow=False):
-    geometries.append(dict(name=name,kind=kind,x=x,y=y,w=w,h=h,fill=fillcolor,stroke=stroke,weight=weight,alpha=alpha,arrow=arrow))
+def geom(name,kind,x,y,w,h,fillcolor=None,stroke=BLUE,weight=.7,alpha=1,arrow=False,dash=None,radius=2,path=None):
+    geometries.append(dict(name=name,kind=kind,x=x,y=y,w=w,h=h,fill=fillcolor,stroke=stroke,weight=weight,alpha=alpha,arrow=arrow,dash=dash,radius=radius,path=path))
 
 def line(name,x1,y1,x2,y2,color=BLUE,weight=.6,arrow=False):
     assert x2>=x1 and y2>=y1
@@ -112,7 +112,7 @@ bullets('Motivation body',[
 ],42,221,282,110,size=30,gap=14)
 
 # Three research steps; the icons below depict measured variables, not data.
-for x,title in [(374,'Questionnaire & sample'),(541,'Prepare the data'),(708,'Exploratory analyses')]:
+for x,title in [(374,'Questionnaire and sample'),(541,'Prepare the data'),(708,'Exploratory analyses')]:
     item('Method step '+title,title,x,208,150,30,True,NAVY,'ctr',manual=True)
 line('Methods workflow arrow 1',503,254,556,254,BLUE,1,True)
 line('Methods workflow arrow 2',671,254,724,254,BLUE,1,True)
@@ -120,37 +120,50 @@ line('Methods workflow arrow 2',671,254,724,254,BLUE,1,True)
 def cartoon(name,kind,cx,cy,scale=1):
     cartoon_icon(geom,line,'Method cartoon '+name,kind,cx,cy,scale)
 
-item('Method sample size','62 students',374,282,150,27,True,NAVY,'ctr',manual=True)
-# Eight observed questionnaire dimensions replace the demographic count tree.
+# One bold dashed rounded outline groups the observed questionnaire dimensions.
+geom('Method questionnaire dimensions frame','roundRect',373,284,155,78,
+     None,BLUE,1.05,dash='dash',radius=11)
 for cx,cy,kind,label in [
- (393,305,'phone','Phone use'),(431,305,'activity','Activities'),
- (469,305,'bed','Sleep timing'),(507,305,'quality','Quality'),
- (393,334,'stress','Stress'),(431,334,'caffeine','Caffeine'),
- (469,334,'latework','Late work'),(507,334,'sleepiness','Sleepiness')]:
-    cartoon(label,kind,cx,cy,.72)
-    item('Method measure '+label,label,cx-20,cy+8,40,19.5,False,INK,'ctr',manual=True)
+ (393,301,'phone','Phone use'),(431,301,'activity','Activities'),
+ (469,301,'bed','Sleep timing'),(507,301,'quality','Quality'),
+ (393,337,'stress','Stress'),(431,337,'caffeine','Caffeine'),
+ (469,337,'latework','Late work'),(507,337,'sleepiness','Sleepiness')]:
+    cartoon(label,kind,cx,cy,.85)
+    item('Method measure '+label,label,cx-19,cy+10,38,19.5,False,INK,'ctr',manual=True)
 
-# Visual checking, an ordinal coding scale and the exact derived difference.
-cartoon('time report check','clipboard',557,292,.85)
-item('Method report check','Check time reports',572,285,117,24,True,NAVY,'ctr',manual=True)
-for j,color in enumerate(['#355C7D','#537F99','#C29B87','#9C5A4D']):
-    x=552+j*33
-    geom('Method quality code '+str(j),'roundRect',x,308,29,10,color,None,0)
-    item('Method quality score '+str(j),str(j),x,308,29,21.5,True,'#FFFFFF','ctr',manual=True,h=10,vcenter=True)
-item('Method quality direction','Quality: Very good → Very poor',541,320,150,19.5,False,INK,'ctr',manual=True)
-item('Method difference sum','Sleep + Latency + In-bed phone',541,333,150,21.5,False,INK,'ctr',manual=True)
-item('Method difference result','− Time in bed = D',541,343,150,23,True,NAVY,'ctr',manual=True)
+# Describe actual preparation without suggesting exclusions or imputation.
+for yy,kind,title,detail in [
+ (283,'clipboard','Organize responses','One student, one record'),
+ (309,'coding','Code the measures','Activities: yes / no\nQuality: higher = poorer'),
+ (340,'clock','Cross-check reports','Compare nightly durations')]:
+    cartoon('preparation '+title,kind,549,yy+10,.88)
+    item('Method preparation '+title,title,562,yy,119,23.5,True,NAVY,manual=True)
+    item('Method detail '+title,detail,562,yy+11,119,19.5,False,INK,manual=True)
 
-# These are examples of the broader exploration, not an exhaustive analysis list.
-line('Method analyses trunk',783,283,783,333,LINE,.4)
-for yy in [294,332]:
-    line('Method analyses left '+str(yy),752,yy,783,yy,LINE,.4)
-    line('Method analyses right '+str(yy),783,yy,814,yy,LINE,.4)
-for cx,cy,kind,label in [(740,294,'clock','Time budget'),(826,294,'activity','Activities'),
-                        (740,332,'context','Study context'),(826,332,'sleepiness','Sleepiness')]:
-    cartoon('analysis '+label,kind,cx,cy,.85)
-    item('Method analysis '+label,label,cx-35,cy+11,70,22.5,False,INK,'ctr',manual=True)
-item('Method statistics','Cross-sectional survey · Spearman ρ · Cliff’s δ · 95% CIs · BH-FDR [3] · Stage interaction adjusted for stress, caffeine and late work; no PSQI total.',377,357,478,20,False,INK,'ctr',manual=True)
+# The left badges name methods; the pointed cloud holds research directions.
+for yy,title,detail,fc,sc in [
+ (285,'Correlations','Spearman ρ','#E8F1FB','#6C91B8'),
+ (305,'Group comparisons','Mann–Whitney U','#E5F3EE','#6D9F8F'),
+ (325,'Adjusted models','Regression + interaction','#F7EDE1','#BD986B'),
+ (345,'Multiple testing','BH-FDR [3]','#EEE9F6','#9A87B6')]:
+    geom('Method badge '+title,'roundRect',691,yy,72,17,fc,sc,.55,radius=5)
+    item('Method badge heading '+title,title,693,yy+1,68,20.5,True,INK,
+         align='ctr',manual=True,h=8,vcenter=True)
+    item('Method badge detail '+title,detail,693,yy+9,68,17.5,False,INK,
+         align='ctr',manual=True,h=7,vcenter=True)
+
+cloud_path=[('M',16,13),('C',18,2,35,0,42,8),('C',51,0,68,1,74,10),
+ ('C',88,5,100,18,94,30),('C',100,36,100,50,96,55),
+ ('C',100,67,99,80,90,82),('C',92,96,78,100,67,95),
+ ('C',55,100,42,100,36,94),('C',23,100,8,96,10,82),
+ ('C',0,77,1,63,8,57),('L',0,41),('L',12,45),
+ ('C',4,31,4,19,16,13),('Z',)]
+geom('Method research directions cloud','path',769,280,94,85,
+     '#EFF6FD',BLUE,.7,.88,path=cloud_path)
+for cx,cy,kind,label in [(799,302,'clock','Time budget'),(837,302,'activity','Activities'),
+                        (799,337,'context','Context'),(837,337,'sleepiness','Sleepiness')]:
+    cartoon('analysis '+label,kind,cx,cy,.82)
+    item('Method analysis '+label,label,cx-20,cy+10,40,19.5,False,INK,'ctr',manual=True)
 
 # Four unnumbered figure + caption units within the original phone.
 figures=[
@@ -242,9 +255,21 @@ with zipfile.ZipFile(ROOT/'build/Template_Decorations.pptx','w',zipfile.ZIP_DEFL
 
 for g in geometries:
     s=shape(tree,g['name']);pr=el('p:spPr',s);xfrm(pr,g['x']*MM,g['y']*MM,g['w']*MM,g['h']*MM)
-    pg=el('a:prstGeom',pr,prst=g['kind']);av=el('a:avLst',pg)
-    if g['kind']=='roundRect':el('a:gd',av,name='adj',fmla='val '+str(min(50000,round(2/min(g['w'],g['h'])*100000))))
+    if g['kind']=='path':
+        pg=el('a:custGeom',pr)
+        for tag in ['avLst','gdLst','ahLst','cxnLst']:el('a:'+tag,pg)
+        el('a:rect',pg,l=0,t=0,r='w',b='h')
+        pl=el('a:pathLst',pg);pa=el('a:path',pl,w=100000,h=100000)
+        for command in g['path']:
+            typ=command[0]
+            node=el('a:'+{'M':'moveTo','L':'lnTo','C':'cubicBezTo','Z':'close'}[typ],pa)
+            for k in range(1,len(command),2):
+                el('a:pt',node,x=round(command[k]*1000),y=round(command[k+1]*1000))
+    else:
+        pg=el('a:prstGeom',pr,prst=g['kind']);av=el('a:avLst',pg)
+        if g['kind']=='roundRect':el('a:gd',av,name='adj',fmla='val '+str(min(50000,round(g['radius']/min(g['w'],g['h'])*100000))))
     fill(pr,g['fill'],g['alpha']);ln=el('a:ln',pr,w=round(g['weight']*MM),cap='rnd');fill(ln,g['stroke'])
+    if g['dash']:el('a:prstDash',ln,val=g['dash'])
     if g['arrow']:el('a:tailEnd',ln,type='triangle',w='sm',len='sm')
 
 for v in items:
@@ -338,15 +363,27 @@ for j,g in enumerate(geometries):
         else:options.append(key+'=none')
     options += [f"line width={g['weight']}mm",'line cap=round']
     if g['alpha']<1:options.append(f"fill opacity={g['alpha']}")
+    if g['dash']:options.append(f"dash pattern=on {4*g['weight']}mm off {3*g['weight']}mm")
     at=f"([xshift={g['x']}mm,yshift=-{g['y']}mm]current page.north west)"
-    if g['kind']=='line':
+    if g['kind']=='path':
+        def point(u,v):
+            return f"([xshift={g['x']+u*g['w']/100}mm,yshift=-{g['y']+v*g['h']/100}mm]current page.north west)"
+        commands=[]
+        for command in g['path']:
+            typ=command[0]
+            if typ=='M':commands.append(point(*command[1:]))
+            elif typ=='L':commands.append('-- '+point(*command[1:]))
+            elif typ=='C':commands.append('.. controls '+point(*command[1:3])+' and '+point(*command[3:5])+' .. '+point(*command[5:7]))
+            else:commands.append('-- cycle')
+        tex.append('\\draw['+','.join(options)+'] '+' '.join(commands)+';')
+    elif g['kind']=='line':
         if g['arrow']:options+=['->','>=stealth']
         tex.append('\\draw['+','.join(options)+'] '+at+f" -- ++({g['w']}mm,-{g['h']}mm);")
     elif g['kind']=='ellipse':
         center=f"([xshift={g['x']+g['w']/2}mm,yshift=-{g['y']+g['h']/2}mm]current page.north west)"
         tex.append('\\draw['+','.join(options)+'] '+center+f" ellipse [x radius={g['w']/2}mm,y radius={g['h']/2}mm];")
     else:
-        if g['kind']=='roundRect':options.append('rounded corners='+str(min(2,g['w']/2,g['h']/2))+'mm')
+        if g['kind']=='roundRect':options.append('rounded corners='+str(min(g['radius'],g['w']/2,g['h']/2))+'mm')
         tex.append('\\draw['+','.join(options)+'] '+at+f" rectangle ++({g['w']}mm,-{g['h']}mm);")
 for f in figures:
     tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={f['x']}mm,yshift=-{f['y']}mm]current page.north west) {{\\includegraphics[width={f['w']}mm]{{../figures/{f['stem']}_transparent.pdf}}}};")
@@ -388,7 +425,7 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
  native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets'),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Thirteen native editable colored cartoon pictograms; eight measured dimensions, a check and four exploration prompts',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Fifteen native editable colored cartoon pictograms; eight measured dimensions, three preparation actions and four research directions',methods_grouping='Bold dashed rounded questionnaire frame; four colored method badges; custom pointed cloud for research directions',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))
 print(out)
 print('Editable elements:',COUNT)

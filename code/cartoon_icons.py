@@ -92,6 +92,13 @@ def cartoon_icon(geom, line, name, kind, cx, cy, scale=1):
             shape('box '+str(j),'roundRect',-3.7,yy,2,2,teal,None,0)
             rule('row '+str(j),-.3,yy+.9,3.6,yy+.9,navy,.35)
         face(3)
+    elif kind=='coding':
+        shape('sheet','roundRect',-7,-8,14,16,blue)
+        shape('paper','roundRect',-5.8,-6.7,11.6,13.4,light,None,0)
+        for row,c in enumerate([teal,gold,pink]):
+            for col in range(3):
+                shape('cell '+str(row)+' '+str(col),'roundRect',-4.5+col*3.3,-5.1+row*3.2,2.5,2.4,c,None,0)
+        face(4.2)
     elif kind=='context':
         for j,(x,y,c) in enumerate([(-7,-3,blue),(2,-3,teal)]):
             shape('body '+str(j),'roundRect',x,y,5,10,c)
