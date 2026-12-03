@@ -1,5 +1,5 @@
 {
-  "version": "v22 Methods: preparation steps, statistical badges and direction cloud",
+  "version": "v23 Methods: three dashed panels, bold arrows and supporting mascots",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -59,9 +59,13 @@
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
     "methods_cartoon_pictograms": 15,
-    "questionnaire_dashed_rounded_frame": true,
+    "dashed_workflow_panels": 3,
+    "bold_right_arrows": 2,
+    "colored_preparation_cards": 3,
     "statistical_method_badges": 4,
     "research_direction_cloud": true,
+    "preparation_wording_revised": true,
+    "mascots_reduced_and_moved_to_lower_edges": true,
     "methods_sample_count_removed": true,
     "methods_footer_removed": true,
     "formula_removed": true,
@@ -114,20 +118,22 @@
       "GAAAAA+TimesNewRomanPSMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
-      "JAAAAA+TimesNewRomanPSMT",
-      "KAAAAA+TimesNewRomanPS-BoldMT",
+      "JAAAAA+TimesNewRomanPS-BoldMT",
+      "KAAAAA+TimesNewRomanPSMT",
       "LAAAAA+TimesNewRomanPS-BoldMT",
       "MAAAAA+TimesNewRomanPSMT",
       "NAAAAA+TimesNewRomanPS-BoldMT",
       "OAAAAA+TimesNewRomanPSMT",
       "PAAAAA+TimesNewRomanPS-BoldMT",
-      "QAAAAA+TimesNewRomanPS-BoldMT",
-      "RAAAAA+TimesNewRomanPSMT",
-      "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+ArialMT",
-      "UAAAAA+Arial-BoldMT",
-      "VAAAAA+Arial-BoldMT",
-      "WAAAAA+ArialMT"
+      "QAAAAA+TimesNewRomanPSMT",
+      "RAAAAA+TimesNewRomanPS-BoldMT",
+      "SAAAAA+TimesNewRomanPS-BoldMT",
+      "TAAAAA+TimesNewRomanPSMT",
+      "UAAAAA+TimesNewRomanPSMT",
+      "VAAAAA+ArialMT",
+      "WAAAAA+Arial-BoldMT",
+      "XAAAAA+Arial-BoldMT",
+      "YAAAAA+ArialMT"
     ],
     "lossless_original_background": true
   },
@@ -146,7 +152,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 176,
+      "checked_text_script_count": 181,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -154,7 +160,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 96
+        "Times New Roman": 101
       },
       "passed": true,
       "performed": true,
@@ -178,5 +184,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Full-page print and native renders plus enlarged Methods region inspected, including the native custom cloud and bold dashed outline. All non-Methods text remains identical to v21. No clipping or scientific content occlusion."
+  "visual_review": "Full-page print and native renders plus enlarged Methods region inspected, including all three dashed panels, filled arrows, preparation cards, native cloud and character placement. All non-Methods text remains identical to v22. No clipping or scientific content occlusion."
 }
