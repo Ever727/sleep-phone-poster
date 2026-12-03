@@ -1,0 +1,10 @@
+{
+  "primary": "#537F99",
+  "reference": "#E4E8EC",
+  "very_good": "#355C7D",
+  "fairly_good": "#537F99",
+  "fairly_poor": "#C29B87",
+  "very_poor": "#9C5A4D",
+  "ink": "#27343E",
+  "outline": "#46515A"
+}

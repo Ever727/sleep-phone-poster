@@ -1,0 +1,7 @@
+19. 您在上课、学习或参加社交活动时，难以保持清醒的情况有多频繁？[单选题]
+从不
+平均每周不到 1 次
+每周 1–2 次
+每周 3 次或以上
+
+Cleaned codes follow the response order, 0 through 3.

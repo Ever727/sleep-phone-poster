@@ -1,0 +1,4 @@
+dataset,family,analysis,outcome,predictor,estimate,ci_low,ci_high,p,n,n_groups,effect,method,q_bh,family_tests,ci_scope,controls
+own62,O2_extended,Spearman,sleepy_ord,stress,0.33635503932074245,0.10055336244221272,0.5480199716115097,0.0079,62,,Spearman rho,paired percentile bootstrap 2000; permutation 9999,0.040940000000000004,23,pointwise 95%; not multiplicity-adjusted,
+own62,O2_extended,Spearman,sleepy_ord,quality_bad,-0.009746281981802276,-0.2831275510063266,0.27353462233558845,0.9383,62,,Spearman rho,paired percentile bootstrap 2000; permutation 9999,0.9639,23,pointwise 95%; not multiplicity-adjusted,
+own62,O7_adjusted,adjusted sleepy_ord,sleepy_ord,stress,0.15951629896175507,0.040656759802415454,0.2783758381210947,0.008528853209086053,62,,unstandardized b,OLS HC3,0.10234623850903264,12,pointwise 95%; not multiplicity-adjusted,

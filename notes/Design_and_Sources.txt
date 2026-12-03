@@ -1,0 +1,54 @@
+DESIGN AND SOURCE RECORD
+Final canvas: 900 × 1200 mm (3:4), verified from the original PPTX.
+
+User's final layout instruction
+Keep the original decoration. Original bedsheet, pillow, phone, frame artwork,
+seven illustration regions and native decorative icons remain intact. Remove
+the inner placeholder cards and dividers to fit four figures. Methods is a
+three-step flow. Discussion is paired with a concise Key message in the
+original right-hand frame; there is no separate Conclusion section.
+
+Typography at final printed size
+Arial throughout. Title 80 pt; subtitle 48 pt; authors 36 pt; affiliation 32 pt;
+section headings 42–44 pt; main prose 30 pt; flow details 26 pt; figure titles
+30 pt; captions 24 pt; footer 22 pt. The figure label target is 12.5 pt at
+7.2 in figure width, equivalent to about 24.6 pt at 360 mm poster width.
+Native PowerPoint text rounds to the nearest half point. Final PDF embeds
+Arial. LaTeX text-frame baseline offsets match the rendered PowerPoint.
+
+University poster-design sources consulted (2026-12-03)
+University of Florida, College of Public Health & Health Professions:
+https://brandcenter.phhp.ufl.edu/templates/research-posters/
+Relevant guidance: readable sans-serif type, body size at least 28 pt,
+results near the center, aligned elements, whitespace between sections.
+
+University of Calgary, Faculty of Graduate Studies:
+https://grad.ucalgary.ca/sites/default/files/teams/3/academic-posters-updated-powerpoint.pdf
+Relevant guidance: 72–85 pt titles, 36–48 pt headings, 24–34 pt body,
+restrained colors and concise text. These are design guides, not submission
+rules for this course; the supplied template remains the canvas authority.
+
+Scientific data
+Own anonymous survey only, 62 unique respondents. No external dataset is
+displayed or pooled. The actual uploaded XLSX headers are the authority for
+question wording; Question 6 does not restrict the pre-bed window to one hour.
+The frozen table preserves the original multiplicity families and pointwise
+95% intervals. Exact survey-only recomputation verifies 84 rows.
+
+Statistical reference
+Benjamini Y, Hochberg Y. Controlling the False Discovery Rate: A Practical and
+Powerful Approach to Multiple Testing. JRSS B. 1995;57(1):289–300.
+https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+Verified publisher record:
+https://academic.oup.com/jrsssb/article/57/1/289/7035855
+
+Official logo
+Original vector paths from Tsinghua University's Visual Identity manual,
+page 5: https://vi.tsinghua.edu.cn/download/VisualIdentity-cn.pdf
+Provenance and extracted source are included in assets/. No logo was invented.
+
+Original illustration resolution
+The supplied bitmap artwork is 1086 × 1448 px, approximately 31 ppi at the
+full 900 × 1200 mm poster size. Its existing softness is retained with the
+requested decoration. Scientific labels, prose and plots are vector, so
+their sharpness does not depend on the decorative background resolution.

@@ -1,0 +1,26 @@
+{
+  "source_url": "https://vi.tsinghua.edu.cn/download/VisualIdentity-cn.pdf",
+  "source_page": 5,
+  "operation": "original vector path extraction",
+  "paths": 3,
+  "source_bbox_pdf_points": [
+    384.7604,
+    112.6112,
+    655.7124,
+    383.5612
+  ],
+  "RGB": "#660874",
+  "CMYK": [
+    65,
+    100,
+    0,
+    20
+  ],
+  "background": "transparent; no background path",
+  "source_geometry_preserved": true,
+  "source_page_extract": "tsinghua_official_logo_source_excerpt.pdf",
+  "source_page_extract_sha256": "e563ae0817e3b52cff7357d5e7cda659906805d9eea2bd5bb127761ee72db0d2",
+  "provided_source_pdf_sha256": "4d9172e9cedf92ff5530cdf91999eec4652c954422b20e560cbbd55f7f3baf28",
+  "provided_source_pdf_pages": 1,
+  "source_excerpt_description": "Original logo crop from manual page 5, with unused PDF resources removed"
+}

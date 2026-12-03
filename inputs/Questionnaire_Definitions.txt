@@ -1,0 +1,48 @@
+实际数据题目与变量定义 / OBSERVED QUESTIONNAIRE DEFINITIONS
+
+Source of authority: column headers in the uploaded 62-response XLSX.
+The earlier local questionnaire reference is a draft and is not the authority for the pre-bed window.
+prebed_min means reported use before going to bed. The collected item does NOT specify a one-hour window.
+
+daily_min
+  (1)5. 您通常每天实际使用手机多长时间?仅在后台播放音频的时间不计入。___
+  (2)小时 ___分钟
+
+prebed_min
+  (1)6. 在上床准备睡觉前，您通常使用手机多少分钟?上床后的使用时间不计入本题。___
+  (2) 小时 ___ 分钟
+
+postbed_min
+  7. 从上床准备睡觉到第二天起床，您通常使用手机多少分钟?请填写实际使用时长，包括入睡前和夜间醒来时使用手机的时间。
+
+activity indicators
+  8. 在上床前准备睡觉及上床后到第二天起床这两个时段，您主要用手机做什么?请选择所有符合的选项。(使用社交媒体或收发消息)
+  8 (观看视频)
+  8 (玩游戏)
+  8 (学习或工作)
+  8 (阅读或浏览)
+  8 (其他)
+  8 (这两个时段都没有使用手机)
+
+stress
+  9. 您平时在学习或日常生活中感受到的压力有多大?请填写 0–10 分，0 表示没有压力，10 表示压力非常大。
+
+latency_min
+  14. 停止使用手机和其他活动、开始尝试睡觉后，您通常需要多少分钟才能入睡?仍在使用手机的时间不计入。
+
+sleep_hours
+  (1)15. 您通常每晚实际睡多久?躺在床上但仍清醒的时间和白天小睡的时间不计入。___
+  (2) 小时 ___ 分钟.1
+
+quality_bad
+  16. 您如何评价自己过去一个月的总体睡眠质量?
+
+sleepy_ord
+  19. 您在上课、学习或参加社交活动时，难以保持清醒的情况有多频繁?
+
+quality_bad: 0 very good; 1 fairly good; 2 fairly poor; 3 very poor.
+sleepy_ord: 0 never; 1 less than weekly; 2 one/two times per week; 3 at least three times per week.
+stage: Undergraduate n=12; Master n=13; Doctoral n=37.
+All duration fields used in correlations are minutes. sleep_hours is hours.
+D = sleep_min + latency_min + postbed_min - time_in_bed_min.
+No raw submission timestamps, names, IP addresses or locations are distributed.

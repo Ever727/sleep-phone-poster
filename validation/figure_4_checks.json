@@ -1,0 +1,27 @@
+{
+  "n": 62,
+  "highlighted": 14,
+  "other_in_cohort": 28,
+  "outside_cohort": 20,
+  "cohort_n": 42,
+  "source_sha256": "d521cd3f77840e486a42b18e8d314f6421599d0c56a9e6ee2f3b95d9073d88ed",
+  "focal_ids_identical_to_previous_scatter": true,
+  "all_measured_hours_unchanged": true,
+  "no_horizontal_jitter": true,
+  "only_categorical_display_packing": true,
+  "all_marker_extents_within_frequency_category": true,
+  "minimum_marker_clearance_pt": 0.3049999999999873,
+  "labels_cover_zero_points": true,
+  "canvas_inches": [
+    7.2,
+    2.75
+  ],
+  "old_scatter_canvas_inches": [
+    7.2,
+    4.25
+  ],
+  "old_category_spacing_inches": 0.7325657894736842,
+  "new_category_spacing_inches": 0.46778350515463923,
+  "transparent_background": true,
+  "no_new_hypothesis_tests": true
+}

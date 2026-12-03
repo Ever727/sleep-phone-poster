@@ -1,0 +1,236 @@
+{
+  "canvas_mm": [
+    900,
+    1200
+  ],
+  "source_sha256": "42c4d132e75ea64fa7f69a46e95f77242e17747d09971ff97f73b81902a0067a",
+  "source_file_unchanged": true,
+  "all_original_pictures_exactly_preserved": true,
+  "all_original_icons_exactly_preserved": true,
+  "original_picture_count": 7,
+  "original_icon_shapes": 65,
+  "poster_text_editable": true,
+  "chart_marks_are_editable_native_shapes": true,
+  "method_flow_native_editable": true,
+  "figure_count": 4,
+  "one_discussion": true,
+  "logo_transparent": true,
+  "shape_counts": {
+    "text": 110,
+    "path": 818,
+    "figure_groups": 4
+  },
+  "text_fit": [
+    {
+      "name": "Title",
+      "font_pt": 80.0,
+      "lines": 1,
+      "longest_mm": 468.94044444444444,
+      "box_width_mm": 665
+    },
+    {
+      "name": "Subtitle",
+      "font_pt": 48.0,
+      "lines": 1,
+      "longest_mm": 250.29160000000002,
+      "box_width_mm": 665
+    },
+    {
+      "name": "Authors",
+      "font_pt": 36.0,
+      "lines": 1,
+      "longest_mm": 301.342028125,
+      "box_width_mm": 665
+    },
+    {
+      "name": "Affiliation",
+      "font_pt": 32.0,
+      "lines": 1,
+      "longest_mm": 99.09686527777777,
+      "box_width_mm": 665
+    },
+    {
+      "name": "Introduction heading",
+      "font_pt": 44.0,
+      "lines": 1,
+      "longest_mm": 90.54112222222221,
+      "box_width_mm": 240
+    },
+    {
+      "name": "Introduction body",
+      "font_pt": 30.0,
+      "lines": 6,
+      "longest_mm": 263.525,
+      "box_width_mm": 279
+    },
+    {
+      "name": "Methods heading",
+      "font_pt": 44.0,
+      "lines": 1,
+      "longest_mm": 63.81185555555555,
+      "box_width_mm": 447
+    },
+    {
+      "name": "Method Participants",
+      "font_pt": 28.0,
+      "lines": 1,
+      "longest_mm": 56.5404,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method detail Participants",
+      "font_pt": 26.0,
+      "lines": 3,
+      "longest_mm": 97.87950633680555,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method Measures",
+      "font_pt": 28.0,
+      "lines": 1,
+      "longest_mm": 45.56618888888889,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method detail Measures",
+      "font_pt": 26.0,
+      "lines": 3,
+      "longest_mm": 109.09441111111111,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method Analysis",
+      "font_pt": 28.0,
+      "lines": 1,
+      "longest_mm": 40.627300000000005,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method detail Analysis",
+      "font_pt": 26.0,
+      "lines": 3,
+      "longest_mm": 112.66240555555555,
+      "box_width_mm": 140
+    },
+    {
+      "name": "Method definition",
+      "font_pt": 24.0,
+      "lines": 2,
+      "longest_mm": 259.26388541666665,
+      "box_width_mm": 474
+    },
+    {
+      "name": "Results heading",
+      "font_pt": 44.0,
+      "lines": 1,
+      "longest_mm": 56.066266666666664,
+      "box_width_mm": 705
+    },
+    {
+      "name": "Finding 1",
+      "font_pt": 30.0,
+      "lines": 1,
+      "longest_mm": 143.48883333333333,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Finding 2",
+      "font_pt": 30.0,
+      "lines": 1,
+      "longest_mm": 157.60088151041666,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Finding 3",
+      "font_pt": 30.0,
+      "lines": 1,
+      "longest_mm": 148.20899999999997,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Finding 4",
+      "font_pt": 30.0,
+      "lines": 1,
+      "longest_mm": 162.93041666666664,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Figure 1 caption",
+      "font_pt": 24.0,
+      "lines": 2,
+      "longest_mm": 241.76566666666662,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Figure 2 caption",
+      "font_pt": 24.0,
+      "lines": 2,
+      "longest_mm": 245.43173333333334,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Figure 3 caption",
+      "font_pt": 24.0,
+      "lines": 2,
+      "longest_mm": 220.25186666666664,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Figure 4 caption",
+      "font_pt": 24.0,
+      "lines": 2,
+      "longest_mm": 220.8784,
+      "box_width_mm": 360
+    },
+    {
+      "name": "Discussion heading",
+      "font_pt": 44.0,
+      "lines": 1,
+      "longest_mm": 82.81105555555555,
+      "box_width_mm": 507
+    },
+    {
+      "name": "Discussion body",
+      "font_pt": 30.0,
+      "lines": 8,
+      "longest_mm": 502.31377343749995,
+      "box_width_mm": 535
+    },
+    {
+      "name": "Key message heading",
+      "font_pt": 42.0,
+      "lines": 1,
+      "longest_mm": 94.70813333333334,
+      "box_width_mm": 182
+    },
+    {
+      "name": "Key message body",
+      "font_pt": 30.0,
+      "lines": 6,
+      "longest_mm": 191.75941666666665,
+      "box_width_mm": 215
+    },
+    {
+      "name": "Key message implication",
+      "font_pt": 28.0,
+      "lines": 2,
+      "longest_mm": 203.66989999999998,
+      "box_width_mm": 215
+    },
+    {
+      "name": "Source footer",
+      "font_pt": 22.0,
+      "lines": 2,
+      "longest_mm": 350.2863508680555,
+      "box_width_mm": 680
+    },
+    {
+      "name": "Footer label",
+      "font_pt": 22.0,
+      "lines": 1,
+      "longest_mm": 50.46274444444444,
+      "box_width_mm": 94
+    }
+  ],
+  "expected_minimum_figure_label_print_pt": 24.606299212598426
+}

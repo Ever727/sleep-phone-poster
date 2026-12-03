@@ -1,0 +1,2 @@
+dataset,family,analysis,outcome,predictor,estimate,ci_low,ci_high,p,n,n_groups,effect,method,q_bh,family_tests,ci_scope,controls
+own62,I1_omnibus,Own phone by stage interaction,quality_bad,phone x stage,3.5359733174164028,,,0.17067627272303038,62,,Wald chi-square df=2,"OLS HC3 joint interaction test; stress, caffeine, latework adjusted",0.17067627272303038,2,pointwise 95%; not multiplicity-adjusted,

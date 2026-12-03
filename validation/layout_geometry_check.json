@@ -1,0 +1,34 @@
+{
+  "finding_count": 0,
+  "findings": [],
+  "font_policy": {
+    "chart_workbook_text_uses": {},
+    "checked_text_script_count": 136,
+    "native_font_rendering_verified": false,
+    "observed_font_families": [
+      "Arial"
+    ],
+    "observed_font_use_counts": {
+      "Arial": 136
+    },
+    "passed": true,
+    "performed": true,
+    "primary_font_families": [
+      "Arial"
+    ],
+    "size_grid": {
+      "increment_pt": 0.5,
+      "nonconforming_uses": 0,
+      "passed": true,
+      "preserved_source_uses": 0
+    }
+  },
+  "slide_count": 1,
+  "slide_size_in": [
+    35.4331,
+    47.2441
+  ],
+  "speaker_notes_slides_checked": 1,
+  "warning_count": 0,
+  "warnings": []
+}

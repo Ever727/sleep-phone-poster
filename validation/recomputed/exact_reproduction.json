@@ -1,0 +1,40 @@
+{
+  "rows_verified": 84,
+  "families": [
+    "B1_budget",
+    "O1_phone_quality",
+    "O2_extended",
+    "O3_activities",
+    "O4_stage_global",
+    "O5_stage_pairwise",
+    "O6_stage_correlations",
+    "O7_adjusted",
+    "O8_interaction_coefficients"
+  ],
+  "maximum_absolute_difference": {
+    "estimate": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "p": 0.0,
+    "q_bh": 0.0,
+    "n": 0.0
+  },
+  "interaction": {
+    "wald": 3.5359733174164028,
+    "p": 0.17067627272303038,
+    "df": 2,
+    "n": 62
+  },
+  "highlighted_proportion": {
+    "k": 14,
+    "n": 42,
+    "value": 0.3333333333333333,
+    "ci_low": 0.2101246707235726,
+    "ci_high": 0.48447492623166205
+  },
+  "original_seeds": [
+    20261128,
+    20261130
+  ],
+  "frozen_results_unchanged": true
+}

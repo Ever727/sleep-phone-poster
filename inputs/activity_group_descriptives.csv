@@ -1,0 +1,11 @@
+dataset,activity,with_activity,n_participants,min_minutes,q1_minutes,median_minutes,q3_minutes,max_minutes,whisker_low_minutes,whisker_high_minutes,n_outlying_observations
+own62,video,1,54,0.0,30.0,60.0,90.0,240.0,0.0,180.0,1
+own62,video,0,8,0.0,0.0,12.5,30.0,60.0,0.0,60.0,0
+own62,work,1,11,30.0,60.0,60.0,135.0,240.0,30.0,240.0,0
+own62,work,0,51,0.0,30.0,45.0,60.0,180.0,0.0,90.0,8
+own62,read,1,21,0.0,45.0,60.0,120.0,240.0,0.0,180.0,1
+own62,read,0,41,0.0,30.0,40.0,60.0,150.0,0.0,90.0,6
+own62,social,1,47,0.0,30.0,60.0,90.0,240.0,0.0,180.0,1
+own62,social,0,15,0.0,17.5,40.0,75.0,180.0,0.0,120.0,1
+own62,game,1,18,0.0,22.5,60.0,82.5,240.0,0.0,120.0,2
+own62,game,0,44,0.0,30.0,60.0,90.0,180.0,0.0,180.0,0

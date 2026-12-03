@@ -1,0 +1,157 @@
+{
+  "version_date": "2026-12-03",
+  "source_template_unchanged": true,
+  "original_media_preserved_byte_for_byte": true,
+  "original_picture_count": 7,
+  "original_icon_shapes": 65,
+  "figure_groups": 4,
+  "poster_scope": "62-response student survey only",
+  "pdf_checks": {
+    "print": {
+      "pages": 1,
+      "canvas_mm": [
+        900.0,
+        1199.998
+      ],
+      "all_text_inside_page": true,
+      "all_fonts_Arial": true,
+      "authors_exact": true,
+      "before_bed_label_correct": true,
+      "forbidden_text_absent": true
+    },
+    "editable_render": {
+      "pages": 1,
+      "canvas_mm": [
+        900.0,
+        1200.0
+      ],
+      "all_text_inside_page": true,
+      "all_fonts_Arial": true,
+      "authors_exact": true,
+      "before_bed_label_correct": true,
+      "forbidden_text_absent": true
+    }
+  },
+  "structural_package_check": "pass, 0 findings",
+  "layout_geometry_check": {
+    "finding_count": 0,
+    "findings": [],
+    "font_policy": {
+      "chart_workbook_text_uses": {},
+      "checked_text_script_count": 136,
+      "native_font_rendering_verified": false,
+      "observed_font_families": [
+        "Arial"
+      ],
+      "observed_font_use_counts": {
+        "Arial": 136
+      },
+      "passed": true,
+      "performed": true,
+      "primary_font_families": [
+        "Arial"
+      ],
+      "size_grid": {
+        "increment_pt": 0.5,
+        "nonconforming_uses": 0,
+        "passed": true,
+        "preserved_source_uses": 0
+      }
+    },
+    "slide_count": 1,
+    "slide_size_in": [
+      35.4331,
+      47.2441
+    ],
+    "speaker_notes_slides_checked": 1,
+    "warning_count": 0,
+    "warnings": []
+  },
+  "statistics": {
+    "rows_verified": 84,
+    "families": [
+      "B1_budget",
+      "O1_phone_quality",
+      "O2_extended",
+      "O3_activities",
+      "O4_stage_global",
+      "O5_stage_pairwise",
+      "O6_stage_correlations",
+      "O7_adjusted",
+      "O8_interaction_coefficients"
+    ],
+    "maximum_absolute_difference": {
+      "estimate": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "p": 0.0,
+      "q_bh": 0.0,
+      "n": 0.0
+    },
+    "interaction": {
+      "wald": 3.5359733174164028,
+      "p": 0.17067627272303038,
+      "df": 2,
+      "n": 62
+    },
+    "highlighted_proportion": {
+      "k": 14,
+      "n": 42,
+      "value": 0.3333333333333333,
+      "ci_low": 0.2101246707235726,
+      "ci_high": 0.48447492623166205
+    },
+    "original_seeds": [
+      20261128,
+      20261130
+    ],
+    "frozen_results_unchanged": true
+  },
+  "visual_review": "Full poster and enlarged header, Methods, Results, Discussion and footer inspected; LaTeX and LibreOffice renders compared. Original artwork preserved. No interactive Microsoft PowerPoint execution claimed.",
+  "original_artwork_resolution": {
+    "pixels": [
+      1086,
+      1448
+    ],
+    "approximate_ppi": 30.65
+  },
+  "independent_figures": [
+    {
+      "figure": "Figure_1_Time_Budget_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_transparent": true
+    },
+    {
+      "figure": "Figure_2_Activities_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_transparent": true
+    },
+    {
+      "figure": "Figure_3_Correlation_Heatmap_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_transparent": true
+    },
+    {
+      "figure": "Figure_4_Focused_Scatter_transparent",
+      "svg_has_no_embedded_raster": true,
+      "png_size": [
+        4320,
+        1650
+      ],
+      "png_transparent": true
+    }
+  ],
+  "official_logo_alpha_verified": true
+}
