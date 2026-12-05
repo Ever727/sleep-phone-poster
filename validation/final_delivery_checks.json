@@ -1,11 +1,12 @@
 {
-  "version": "v25 Four illustrated analysis dimensions with a LaTeX vector equation",
+  "version": "v26 Explicit activity groups, correlation strata and select-then-count workflow",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
     "figures_byte_identical": 16,
     "data_and_statistics_unchanged": true,
     "figure2_previous_legend_spacing_retained": true,
+    "accepted_formula_card_preserved": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true
   },
@@ -60,7 +61,7 @@
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
-    "methods_cartoon_pictograms": 22,
+    "methods_cartoon_pictograms": 15,
     "dashed_workflow_panels": 2,
     "bold_right_arrows": 1,
     "analysis_panels": 4,
@@ -70,8 +71,8 @@
     "conceptual_diagrams_are_not_data_charts": true,
     "activity_selection_groups_explained": true,
     "total_in_bed_phone_duration_specified": true,
-    "adjusted_stage_interaction_explained": true,
-    "adjustment_variables": [
+    "between_stage_comparison_explained": true,
+    "adjusted_model_covariates_in_notes": [
       "stress",
       "evening caffeine",
       "late study/work"
@@ -80,7 +81,7 @@
     "proportion_uncertainty": "Wilson 95% CI",
     "multiple_testing": "BH-FDR",
     "methods_label_size_pt_range": [
-      19.5,
+      20.5,
       23
     ],
     "questionnaire_label_size_pt": 22.5,
@@ -136,14 +137,15 @@
     "embedded_fonts": [
       "ABAAAA+TimesNewRomanPSMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+ArialMT",
+      "BBAAAA+TimesNewRomanPSMT",
       "CAAAAA+TimesNewRomanPSMT",
-      "CBAAAA+Arial-BoldMT",
+      "CBAAAA+ArialMT",
       "DAAAAA+TimesNewRomanPSMT",
       "DBAAAA+Arial-BoldMT",
       "EAAAAA+TimesNewRomanPSMT",
-      "EBAAAA+ArialMT",
+      "EBAAAA+Arial-BoldMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
+      "FBAAAA+ArialMT",
       "GAAAAA+TimesNewRomanPSMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
@@ -157,13 +159,13 @@
       "QAAAAA+TimesNewRomanPS-BoldMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
       "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPSMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
-      "VAAAAA+TimesNewRomanPSMT",
-      "WAAAAA+TimesNewRomanPS-BoldMT",
-      "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+TimesNewRomanPS-BoldMT",
-      "ZAAAAA+TimesNewRomanPSMT"
+      "TAAAAA+TimesNewRomanPS-BoldMT",
+      "UAAAAA+TimesNewRomanPSMT",
+      "VAAAAA+TimesNewRomanPS-BoldMT",
+      "WAAAAA+TimesNewRomanPSMT",
+      "XAAAAA+TimesNewRomanPS-BoldMT",
+      "YAAAAA+TimesNewRomanPSMT",
+      "ZAAAAA+TimesNewRomanPS-BoldMT"
     ],
     "lossless_original_background": true
   },
@@ -182,7 +184,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 186,
+      "checked_text_script_count": 189,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -190,7 +192,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 106
+        "Times New Roman": 109
       },
       "passed": true,
       "performed": true,
@@ -214,5 +216,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Print and native full-page renders and enlarged Methods region inspected. LaTeX formula, visual variable legend, selected/unselected activity groups, association comparison and subgroup-to-count diagram are legible. Original artwork, scientific figures and Results captions retained; Motivation enlarged and Group 1 replaced by the user-provided email. No text clipping or character-text overlap."
+  "visual_review": "Print and native full-page renders and enlarged Methods region inspected. The accepted formula card is unchanged. Checkbox-defined activity groups converge on the phone-time comparison; four explicitly labelled strata identify the correlation analyses; select-then-count labels identify the sleepiness denominator and numerator. All other content and original artwork retained. No text clipping or character-text overlap."
 }

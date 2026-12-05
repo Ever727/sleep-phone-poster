@@ -157,39 +157,47 @@ for cx,kind,var,label in [(563,'bed','T','Bed → rise'),
     item('Method formula label '+var,label,cx-23,266.2,46,21.5,False,INK,'ctr',manual=True)
 item('Method formula analysis','**Spearman:** D versus sleep quality',541,276,142,22,False,INK,'ctr',manual=True)
 
-# Illustrative groups are conceptual, not a fabricated sample or chart.
-double_arrow=[('M',0,50),('L',15,0),('L',15,32),('L',85,32),
-              ('L',85,0),('L',100,50),('L',85,100),('L',85,68),
-              ('L',15,68),('L',15,100),('Z',)]
-cartoon('activity selected group','context',733,245,1.0)
-cartoon('activity not selected group','context',815,245,1.0)
-item('Method activity scope','Each activity',747,237,54,21.5,False,INK,'ctr',manual=True)
-geom('Method activity comparison arrow','path',756,249,36,4.5,'#6D9F8F',None,0,path=double_arrow)
-item('Method activity selected','Selected',705,255,56,22.5,True,INK,'ctr',manual=True)
-item('Method activity not selected','Not selected',787,255,56,22.5,True,INK,'ctr',manual=True)
-item('Method activity comparison','Compare total phone time in bed.',703,267.5,142,22.5,False,INK,'ctr',manual=True)
-item('Method activity test','**Mann–Whitney U**',703,278,142,21.5,False,INK,'ctr',manual=True)
+# A checkbox answer defines each comparison group. Brackets bring both groups
+# into one comparison of total in-bed phone time, not time spent on the activity.
+item('Method activity scope','Repeat for each activity',703,237,142,21.5,False,INK,'ctr',manual=True)
+for x,label,selected in [(703,'Selected',True),(777,'Not selected',False)]:
+    geom('Method activity group '+label,'roundRect',x,247,68,15,
+         '#F5FBF8' if selected else '#F7F8F9','#83AA9C',.35,radius=3)
+    geom('Method activity checkbox '+label,'roundRect',x+4,251,7,7,
+         '#A5D5CE' if selected else '#FFFFFF',BLUE,.4,radius=1.5)
+    if selected:
+        geom('Method activity check mark','path',x+5.4,252.3,4.6,4.2,None,BLUE,.65,
+             path=[('M',0,50),('L',35,90),('L',100,0)])
+    item('Method activity '+label,label,x+14,247,51,22.5,True,INK,'ctr',manual=True,h=15,vcenter=True)
+line('Method activity selected branch',737,262,737,266,'#6D9F8F',.5)
+line('Method activity unselected branch',811,262,811,266,'#6D9F8F',.5)
+line('Method activity shared comparison',737,266,811,266,'#6D9F8F',.5)
+geom('Method activity comparison pointer','path',772,266,4,3,'#6D9F8F',None,0,
+     path=[('M',0,0),('L',100,0),('L',50,100),('Z',)])
+item('Method activity comparison','Compare total in-bed phone time.',703,269,142,22.5,False,INK,'ctr',manual=True)
+item('Method activity test','**Mann–Whitney U test**',703,279,142,21.5,False,INK,'ctr',manual=True)
 
-# An association connector avoids implying a causal direction.
-cartoon('association phone','phone',560,317.5,1.0)
-cartoon('association quality','quality',664,317.5,1.0)
-item('Method association scope','Overall and by study stage',572,308,80,20.5,False,INK,'ctr',manual=True)
-geom('Method association connector','path',579,322,66,4.5,'#BD986B',None,0,path=double_arrow)
-item('Method association test','**Spearman + stage interaction**',541,331,142,22,False,INK,'ctr',manual=True)
-item('Method association adjustment','Adjust for stress, caffeine, late work.',541,341,142,20.5,False,INK,'ctr',manual=True)
+# Explicit strata say who contributes to each correlation. No unlabelled
+# person-to-moon arrow is needed to explain the association being calculated.
+item('Method association scope','Calculate Spearman correlations for:',541,308,142,21.5,False,INK,'ctr',manual=True)
+for x,y,label,fc in [(541,320,'All students','#E6EDF4'),
+                     (615,320,'Undergraduates','#F2E2CC'),
+                     (541,331,'Master’s','#F2E2CC'),
+                     (615,331,'Doctoral','#F2E2CC')]:
+    geom('Method association stratum '+label,'roundRect',x,y,68,10,fc,'#C3A482',.3,radius=2.5)
+    item('Method association group '+label,label,x+1,y,66,21.5,False,INK,'ctr',manual=True,h=10,vcenter=True)
+item('Method association comparison','Test whether associations differ by stage.',541,342,142,21,False,INK,'ctr',manual=True)
 
-# The two conditions define a subgroup; count weekly sleepiness within it.
-geom('Method sleepiness subgroup','roundRect',703,308,86,31.5,None,'#B5A4CA',.35,radius=3)
-cartoon('sleepiness duration condition','bed',719,315.5,.85)
-cartoon('sleepiness quality condition','quality',765,315.5,.85)
-item('Method sleepiness conjunction','and',736,311,12,20.5,False,INK,'ctr',manual=True)
-item('Method sleepiness duration','≥7 h',704,325,30,23,True,INK,'ctr',manual=True)
-item('Method sleepiness quality','Very/fairly\ngood quality',742,322,46,20.5,False,INK,'ctr',manual=True)
-geom('Method sleepiness count arrow','path',793,318,11,6,'#9A87B6',None,0,path=arrow_path)
-item('Method sleepiness count','Count',789,308,22,19.5,False,INK,'ctr',manual=True)
-cartoon('sleepiness outcome','sleepiness',826,315.5,.9)
-item('Method sleepiness frequency','≥1/week',807,325,38,22.5,True,INK,'ctr',manual=True)
-item('Method sleepiness test','**Proportion and Wilson 95% CI**',703,340,142,22,False,INK,'ctr',manual=True)
+# The denominator is defined first. The next operation counts weekly sleepiness
+# inside that group; this is a descriptive workflow rather than a causal arrow.
+geom('Method sleepiness subgroup','roundRect',703,309,80,30,'#F5F1FA','#B5A4CA',.35,radius=3)
+item('Method sleepiness select','Select students with:',705,309,76,21,True,INK,'ctr',manual=True)
+item('Method sleepiness duration','≥7 h sleep and',705,319,76,22.5,False,INK,'ctr',manual=True)
+item('Method sleepiness quality','very/fairly good quality',705,329,76,20.5,False,INK,'ctr',manual=True)
+geom('Method sleepiness count arrow','path',785,321,10,6,'#9A87B6',None,0,path=arrow_path)
+geom('Method sleepiness count box','roundRect',798,309,47,30,'#F5F1FA','#B5A4CA',.35,radius=3)
+item('Method sleepiness count','Count those\nsleepy\n≥1/week',799,309,45,21.5,True,INK,'ctr',manual=True,h=30,vcenter=True)
+item('Method sleepiness test','Proportion within this group + 95% CI',703,341,142,21.5,False,INK,'ctr',manual=True)
 item('Method multiple testing','Tests: BH-FDR correction [3]',730,354,121,21.5,False,INK,'r',manual=True)
 
 # Four unnumbered figure + caption units within the original phone.
@@ -425,7 +433,7 @@ def tex_text(txt,x,y,w,size,bold,color,align='l',center=False,h=0):
     content=re.sub(r'\*\*(.*?)\*\*',lambda m:r'\textbf{'+m.group(1)+'}',content)
     if center:
         anchor='center';x+=w/2;y+=h/2
-        metrics=f",text height={size*.75:.3f}bp,text depth={size*.22:.3f}bp"
+        metrics='' if '\n' in txt else f",text height={size*.75:.3f}bp,text depth={size*.22:.3f}bp"
     else:
         anchor='north west';y+=size*.10;metrics=''
     tex.append(f"\\node[anchor={anchor},inner sep=0pt,text=txtcol,align={alignment},text width={w}mm{metrics},font=\\fontsize{{{size}bp}}{{{size*1.12:.3f}bp}}\\selectfont{weight}] at ([xshift={x}mm,yshift=-{y:.3f}mm]current page.north west) {{{content}}};")
