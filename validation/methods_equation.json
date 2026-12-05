@@ -1,0 +1,12 @@
+{
+  "source": "latex/Methods_Sleep_Formula.tex",
+  "formula": "D = S_reported - (T - L - P)",
+  "calculated_sleep": "T - L - P",
+  "T": "overnight interval between bedtime and the next rise time",
+  "L": "reported time to fall asleep after stopping phone use and other activities",
+  "P": "total reported phone use in bed",
+  "units": "minutes",
+  "vector_only": true,
+  "width_mm": 105.93964682685004,
+  "height_mm": 20.175830290052623
+}

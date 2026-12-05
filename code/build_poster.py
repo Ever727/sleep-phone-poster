@@ -79,7 +79,7 @@ def section(prefix,title,cx,cy,size=44):
 item('Title',TITLE,75,20,750,80,True,NAVY,'ctr',manual=True)
 item('Authors',AUTHORS,180,68,540,44,False,NAVY,'ctr',manual=True)
 item('Affiliation','Tsinghua University',180,93,540,40,False,NAVY,'ctr',manual=True)
-item('Group','Group 1',180,115,540,32,True,BLUE,'ctr',manual=True)
+item('Contact','cy-huang22@mails.tsinghua.edu.cn',180,115,540,32,False,BLUE,'ctr',manual=True)
 LOGO=dict(x=700,y=55,w=78)
 MASCOTS=[]
 def mascot(asset,y,w=None,h=None,x=None,cx=None,role='decoration'):
@@ -97,8 +97,8 @@ mascot('whale_girl_reader.png',x=49,y=344,h=97)
 mascot('whale_girl_sleep.png',x=455,y=822,w=140)
 mascot('whale_girl_insight.png',x=809,y=829,h=94,role='insight')
 mascot('whale_girl_questionnaire.png',x=365,y=333,h=50,role='methods')
-mascot('whale_girl_data.png',x=633,y=206,h=50,role='methods')
-mascot('whale_girl_analysis.png',cx=768,y=344,h=50,role='methods')
+mascot('whale_girl_data.png',x=847,y=207,h=50,role='methods')
+mascot('whale_girl_analysis.png',cx=694,y=361,h=50,role='methods')
 
 section('intro','Motivation',180,179)
 section('methods','Methods',615,179)
@@ -110,66 +110,87 @@ bullets('Motivation body',[
     '**Background.** Bedtime phone use has been linked to poorer sleep [1].',
     '**Question.** Is longer bedtime phone use associated with poorer sleep quality?',
     '**Approach.** We surveyed 62 students, examining before-bed and in-bed use separately.'
-],42,221,282,110,size=30,gap=14)
+],42,219,282,122,size=36,gap=12)
 
-# The three content panels, rather than the characters, carry the workflow.
-for x,w,title in [(374,133,'Questionnaire and sample'),
-                  (527,129,'Prepare the data'),(676,184,'Exploratory analyses')]:
-    geom('Method stage frame '+title,'roundRect',x,215,w,139,
+# Questionnaire dimensions lead into four explicit analysis topics.
+for x,w,title in [(374,133,'Questionnaire'),(527,333,'Research dimensions')]:
+    geom('Method stage frame '+title,'roundRect',x,215,w,150,
          None,BLUE,1.05,dash='dash',radius=11)
-    item('Method step '+title,title,x+6,224,w-12,29.5,True,NAVY,'ctr',manual=True)
+item('Method step Questionnaire','Questionnaire',380,222,121,32,True,NAVY,'ctr',manual=True)
 arrow_path=[('M',0,30),('L',58,30),('L',58,0),('L',100,50),
             ('L',58,100),('L',58,70),('L',0,70),('Z',)]
-for number,xx in [(1,510),(2,659)]:
-    geom('Methods workflow arrow '+str(number),'path',xx,278,14,13,
-         BLUE,None,0,path=arrow_path)
+geom('Methods workflow arrow 1','path',510,278,14,13,BLUE,None,0,path=arrow_path)
 
+CARTOONS=[]
 def cartoon(name,kind,cx,cy,scale=1):
+    CARTOONS.append(dict(name=name,kind=kind,cx=cx,cy=cy,scale=scale))
     cartoon_icon(geom,line,'Method cartoon '+name,kind,cx,cy,scale)
 
-# Eight measured dimensions fill the first panel.
 for cx,cy,kind,label in [
  (392,253,'phone','Phone\nuse'),(424,253,'activity','Activities'),
  (456,253,'bed','Sleep\ntiming'),(488,253,'quality','Quality'),
  (392,298,'stress','Stress'),(424,298,'caffeine','Caffeine'),
  (456,298,'latework','Late\nwork'),(488,298,'sleepiness','Sleepiness')]:
-    cartoon(label.replace('\n',' '),kind,cx,cy,1.05)
-    item('Method measure '+label.replace('\n',' '),label,cx-15.5,cy+12.5,31,20.5,False,INK,'ctr',manual=True)
+    cartoon(label.replace('\n',' '),kind,cx,cy,1.15)
+    item('Method measure '+label.replace('\n',' '),label,cx-17.5,cy+12.5,35,22.5,False,INK,'ctr',manual=True)
 
-# Describe actual preparation without suggesting exclusions or imputation.
-for yy,kind,title,detail,fc,sc in [
- (242,'clipboard','Organize responses','One record per participant','#E8F1FB','#6C91B8'),
- (279,'coding','Align units and scales','Make responses comparable\nfor analysis','#E5F3EE','#6D9F8F'),
- (316,'clock','Check time consistency','Cross-check reported\nnight-time durations','#F7EDE1','#BD986B')]:
-    geom('Method preparation card '+title,'roundRect',535,yy,113,33,fc,sc,.55,radius=5)
-    cartoon('preparation '+title,kind,545,yy+16,1)
-    item('Method preparation '+title,title,558,yy+3,86,23.5,True,NAVY,manual=True)
-    item('Method detail '+title,detail,558,yy+15,86,19.5,False,INK,manual=True)
+panels=[
+ (535,220,154,69,'Sleep duration estimates','clock','#E8F1FB','#6C91B8'),
+ (697,220,154,69,'Bedtime activities','activity','#E5F3EE','#6D9F8F'),
+ (535,292,154,60,'Phone use and sleep quality','context','#F7EDE1','#BD986B'),
+ (697,292,154,60,'Daytime sleepiness','sleepiness','#EEE9F6','#9A87B6')]
+for x,y,w,h,title,kind,fc,sc in panels:
+    geom('Method analysis panel '+title,'roundRect',x,y,w,h,fc,sc,.45,.93,radius=6)
+    cartoon('analysis '+title,kind,x+11,y+10,.85)
+    item('Method analysis heading '+title,title,x+24,y+2,w-30,27,True,NAVY,manual=True,h=13,vcenter=True)
 
-# A two-by-two method roster leaves room for a horizontal direction cloud.
-for xx,yy,title,detail,fc,sc in [
- (684,244,'Correlations','Spearman ρ','#E8F1FB','#6C91B8'),
- (771,244,'Group comparisons','Mann–Whitney U','#E5F3EE','#6D9F8F'),
- (684,269,'Adjusted models','Regression + interaction','#F7EDE1','#BD986B'),
- (771,269,'Multiple testing','BH-FDR [3]','#EEE9F6','#9A87B6')]:
-    geom('Method badge '+title,'roundRect',xx,yy,81,20,fc,sc,.55,radius=5)
-    item('Method badge heading '+title,title,xx+2,yy+1,77,21.5,True,INK,
-         align='ctr',manual=True,h=9,vcenter=True)
-    item('Method badge detail '+title,detail,xx+2,yy+10,77,18.5,False,INK,
-         align='ctr',manual=True,h=8,vcenter=True)
+# The equation is compiled with LaTeX and imported as vector paths in PowerPoint.
+# Its semantic source remains editable in latex/Methods_Sleep_Formula.tex.
+formula_info=json.loads((ROOT/'validation/methods_equation.json').read_text())
+METHOD_FORMULA=dict(stem='Methods_Sleep_Formula',x=562,y=236,w=100,
+                    h=100*formula_info['height_mm']/formula_info['width_mm'])
+for cx,kind,var,label in [(563,'bed','T','Bed → rise'),
+                          (612,'clock','L','Sleep latency'),
+                          (661,'phone','P','Phone in bed')]:
+    cartoon('formula '+var,kind,cx-5,260.5,.55)
+    item('Method formula variable '+var,var,cx+2,255.6,10,23,True,NAVY,'ctr',manual=True)
+    item('Method formula label '+var,label,cx-23,266.2,46,21.5,False,INK,'ctr',manual=True)
+item('Method formula analysis','**Spearman:** D versus sleep quality',541,276,142,22,False,INK,'ctr',manual=True)
 
-cloud_path=[('M',9,20),('C',8,5,21,0,26,12),('C',34,0,48,1,52,10),
- ('C',61,0,73,0,77,12),('C',89,4,99,12,97,29),
- ('C',100,36,100,58,95,61),('C',99,76,87,85,79,74),
- ('C',72,84,63,83,59,75),('L',50,100),('L',44,75),
- ('C',34,86,21,86,18,74),('C',5,85,0,72,4,58),
- ('C',0,40,0,25,9,20),('Z',)]
-geom('Method research directions cloud','path',684,292,168,52,
-     '#EFF6FD',BLUE,.7,.88,path=cloud_path)
-for cx,kind,label in [(713,'clock','Time budget'),(750,'activity','Activities'),
-                      (787,'context','Context'),(824,'sleepiness','Sleepiness')]:
-    cartoon('analysis '+label,kind,cx,306,.9)
-    item('Method analysis '+label,label,cx-19,318,38,20.5,False,INK,'ctr',manual=True)
+# Illustrative groups are conceptual, not a fabricated sample or chart.
+double_arrow=[('M',0,50),('L',15,0),('L',15,32),('L',85,32),
+              ('L',85,0),('L',100,50),('L',85,100),('L',85,68),
+              ('L',15,68),('L',15,100),('Z',)]
+cartoon('activity selected group','context',733,245,1.0)
+cartoon('activity not selected group','context',815,245,1.0)
+item('Method activity scope','Each activity',747,237,54,21.5,False,INK,'ctr',manual=True)
+geom('Method activity comparison arrow','path',756,249,36,4.5,'#6D9F8F',None,0,path=double_arrow)
+item('Method activity selected','Selected',705,255,56,22.5,True,INK,'ctr',manual=True)
+item('Method activity not selected','Not selected',787,255,56,22.5,True,INK,'ctr',manual=True)
+item('Method activity comparison','Compare total phone time in bed.',703,267.5,142,22.5,False,INK,'ctr',manual=True)
+item('Method activity test','**Mann–Whitney U**',703,278,142,21.5,False,INK,'ctr',manual=True)
+
+# An association connector avoids implying a causal direction.
+cartoon('association phone','phone',560,317.5,1.0)
+cartoon('association quality','quality',664,317.5,1.0)
+item('Method association scope','Overall and by study stage',572,308,80,20.5,False,INK,'ctr',manual=True)
+geom('Method association connector','path',579,322,66,4.5,'#BD986B',None,0,path=double_arrow)
+item('Method association test','**Spearman + stage interaction**',541,331,142,22,False,INK,'ctr',manual=True)
+item('Method association adjustment','Adjust for stress, caffeine, late work.',541,341,142,20.5,False,INK,'ctr',manual=True)
+
+# The two conditions define a subgroup; count weekly sleepiness within it.
+geom('Method sleepiness subgroup','roundRect',703,308,86,31.5,None,'#B5A4CA',.35,radius=3)
+cartoon('sleepiness duration condition','bed',719,315.5,.85)
+cartoon('sleepiness quality condition','quality',765,315.5,.85)
+item('Method sleepiness conjunction','and',736,311,12,20.5,False,INK,'ctr',manual=True)
+item('Method sleepiness duration','≥7 h',704,325,30,23,True,INK,'ctr',manual=True)
+item('Method sleepiness quality','Very/fairly\ngood quality',742,322,46,20.5,False,INK,'ctr',manual=True)
+geom('Method sleepiness count arrow','path',793,318,11,6,'#9A87B6',None,0,path=arrow_path)
+item('Method sleepiness count','Count',789,308,22,19.5,False,INK,'ctr',manual=True)
+cartoon('sleepiness outcome','sleepiness',826,315.5,.9)
+item('Method sleepiness frequency','≥1/week',807,325,38,22.5,True,INK,'ctr',manual=True)
+item('Method sleepiness test','**Proportion and Wilson 95% CI**',703,340,142,22,False,INK,'ctr',manual=True)
+item('Method multiple testing','Tests: BH-FDR correction [3]',730,354,121,21.5,False,INK,'r',manual=True)
 
 # Four unnumbered figure + caption units within the original phone.
 figures=[
@@ -312,6 +333,8 @@ for v in items:
                     el('a:t',run).text=phrase
             el('a:endParaRPr',p,lang='en-US',sz=round(v['size']*100))
 for f in figures:svg_native(tree,ROOT/f"figures/{f['stem']}_transparent.svg",f['x'],f['y'],f['w'])
+svg_native(tree,ROOT/'assets/Methods_Sleep_Formula.svg',METHOD_FORMULA['x'],METHOD_FORMULA['y'],METHOD_FORMULA['w'],is_figure=False)
+tree[-1].find('p:nvGrpSpPr/p:cNvPr',NS).set('descr','D equals reported sleep minus calculated sleep. Calculated sleep equals time in bed minus sleep latency minus in-bed phone time. All durations are in minutes.')
 svg_native(tree,ROOT/'assets/tsinghua_official_transparent.svg',LOGO['x'],LOGO['y'],LOGO['w'],is_figure=False)
 
 # Seven independent transparent illustrations; three carry the Methods workflow.
@@ -393,6 +416,7 @@ for j,g in enumerate(geometries):
         tex.append('\\draw['+','.join(options)+'] '+at+f" rectangle ++({g['w']}mm,-{g['h']}mm);")
 for f in figures:
     tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={f['x']}mm,yshift=-{f['y']}mm]current page.north west) {{\\includegraphics[width={f['w']}mm]{{../figures/{f['stem']}_transparent.pdf}}}};")
+tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={METHOD_FORMULA['x']}mm,yshift=-{METHOD_FORMULA['y']}mm]current page.north west) {{\\includegraphics[width={METHOD_FORMULA['w']}mm]{{../assets/Methods_Sleep_Formula.pdf}}}};")
 
 def tex_text(txt,x,y,w,size,bold,color,align='l',center=False,h=0):
     tex.append(f"\\definecolor{{txtcol}}{{HTML}}{{{color[1:]}}}")
@@ -418,11 +442,11 @@ for art in MASCOTS:
     tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={art['x']}mm,yshift=-{art['y']}mm]current page.north west) {{\\includegraphics[width={art['w']}mm,height={art['h']}mm]{{../assets/{art['asset']}}}}};")
 tex.extend([r'\end{tikzpicture}',r'\end{document}'])
 (ROOT/'latex/poster.tex').write_text('\n'.join(tex))
-(ROOT/'analysis/layout.json').write_text(json.dumps(dict(canvas_mm=[W,H],title=TITLE,text=items,geometries=geometries,headers=header_specs,figures=figures,logo=LOGO,mascots=MASCOTS),ensure_ascii=False,indent=2))
+(ROOT/'analysis/layout.json').write_text(json.dumps(dict(canvas_mm=[W,H],title=TITLE,text=items,geometries=geometries,headers=header_specs,figures=figures,formula=METHOD_FORMULA,cartoons=CARTOONS,logo=LOGO,mascots=MASCOTS),ensure_ascii=False,indent=2))
 visible='\n'.join(n.text or '' for n in slide.findall('.//a:t',NS))
 for forbidden in ['limitation','figshare','mendeley','course project','key message','references','introduction']:
     assert forbidden not in visible.lower(),forbidden
-assert AUTHORS in visible and TITLE in visible and 'Group 1' in visible and 'Motivation' in visible and 'Key Insight' in visible
+assert AUTHORS in visible and TITLE in visible and 'cy-huang22@mails.tsinghua.edu.cn' in visible and 'Motivation' in visible and 'Key Insight' in visible
 assert COUNT['figure_groups']==4
 ids=[c.get('id') for c in slide.findall('.//p:cNvPr',NS)];assert len(ids)==len(set(ids))
 (ROOT/'validation/poster_text.txt').write_text(visible)
@@ -431,7 +455,10 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
  native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets'),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Fifteen native editable colored cartoon pictograms; eight measured dimensions, three preparation actions and four research directions',methods_grouping='Three dashed panels and two bold arrows; compact questionnaire grid; three preparation cards; two-by-two method badges above a wide shallow direction cloud',methods_mascot_placement='50-mm characters at the first panel lower-left, second panel upper-right and third panel lower-center; cloud points downward to the third character',insight_mascot_change='94 mm high at x=809, y=829 mm, enlarged and moved down without text overlap',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=36,contact='cy-huang22@mails.tsinghua.edu.cn',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams',
+             methods_formula='LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation',
+             methods_grouping='Questionnaire panel plus four illustrated analysis cards, each with short method labels')
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))
 print(out)
 print('Editable elements:',COUNT)

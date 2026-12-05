@@ -3,5 +3,7 @@
   "tables_byte_identical": 10,
   "figures_byte_identical": 16,
   "data_and_statistics_unchanged": true,
-  "figure2_previous_legend_spacing_retained": true
+  "figure2_previous_legend_spacing_retained": true,
+  "formula_equivalence_verified_rows": 62,
+  "results_captions_preserved": true
 }
