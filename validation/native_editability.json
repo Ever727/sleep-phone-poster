@@ -67,8 +67,8 @@
   "chart_font": "Arial",
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
-  "methods_cartoon_icons": "12 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
-  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical bottom offsets",
+  "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
+  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical 10 mm bottom offsets",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
   "motivation_font_size_pt": 36,
@@ -77,8 +77,8 @@
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 142,
-    "path": 918,
+    "text": 144,
+    "path": 857,
     "figure_groups": 4
   },
   "text_fit": [
@@ -251,37 +251,58 @@
       "height_mm": 13
     },
     {
+      "name": "Method formula label T",
+      "size_pt": 21.5,
+      "max_width_mm": 25.477200455729168,
+      "box_width_mm": 46,
+      "height_mm": 17
+    },
+    {
+      "name": "Method formula label L",
+      "size_pt": 21.5,
+      "max_width_mm": 33.28306473524306,
+      "box_width_mm": 39,
+      "height_mm": 17
+    },
+    {
+      "name": "Method formula label P",
+      "size_pt": 21.5,
+      "max_width_mm": 43.39978055555556,
+      "box_width_mm": 54,
+      "height_mm": 17
+    },
+    {
       "name": "Method activity names 229",
       "size_pt": 21.5,
-      "max_width_mm": 116.48237152777776,
-      "box_width_mm": 144,
+      "max_width_mm": 117.13133932291665,
+      "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
       "name": "Method activity names 239",
       "size_pt": 21.5,
-      "max_width_mm": 140.73452083333333,
-      "box_width_mm": 144,
+      "max_width_mm": 81.32339166666665,
+      "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
-      "name": "Method activity Selected this activity",
-      "size_pt": 20.5,
-      "max_width_mm": 60.26379305555555,
-      "box_width_mm": 64,
+      "name": "Method activity Selected",
+      "size_pt": 21.5,
+      "max_width_mm": 26.538943055555553,
+      "box_width_mm": 51,
       "height_mm": 10
     },
     {
-      "name": "Method activity Did not select it",
-      "size_pt": 20.5,
-      "max_width_mm": 46.002398611111104,
-      "box_width_mm": 64,
+      "name": "Method activity Not selected",
+      "size_pt": 21.5,
+      "max_width_mm": 38.96271805555555,
+      "box_width_mm": 51,
       "height_mm": 10
     },
     {
       "name": "Method activity comparison",
       "size_pt": 21.5,
-      "max_width_mm": 99.64808055555554,
+      "max_width_mm": 134.4088625,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
@@ -290,35 +311,28 @@
       "size_pt": 22.0,
       "max_width_mm": 21.552605555555555,
       "box_width_mm": 140,
-      "height_mm": 9
+      "height_mm": 11
     },
     {
       "name": "Method association group undergraduate",
       "size_pt": 21.5,
       "max_width_mm": 43.38247790798611,
       "box_width_mm": 52,
-      "height_mm": 11
+      "height_mm": 16
     },
     {
       "name": "Method association group master",
       "size_pt": 21.5,
       "max_width_mm": 20.220869444444443,
       "box_width_mm": 38,
-      "height_mm": 11
+      "height_mm": 16
     },
     {
       "name": "Method association group doctor",
       "size_pt": 21.5,
       "max_width_mm": 19.378965277777777,
       "box_width_mm": 38,
-      "height_mm": 11
-    },
-    {
-      "name": "Method association question",
-      "size_pt": 21.5,
-      "max_width_mm": 122.17257235243056,
-      "box_width_mm": 142,
-      "height_mm": 8.5
+      "height_mm": 16
     },
     {
       "name": "Method sleepiness Sleep duration",
@@ -346,28 +360,28 @@
       "size_pt": 22.0,
       "max_width_mm": 132.7981894097222,
       "box_width_mm": 142,
-      "height_mm": 10.692444444444444
+      "height_mm": 8.5
     },
     {
       "name": "Method statistic Bedtime activities",
       "size_pt": 22.0,
       "max_width_mm": 73.29593333333334,
       "box_width_mm": 142,
-      "height_mm": 10.692444444444444
+      "height_mm": 8.5
     },
     {
       "name": "Method statistic Phone use and sleep quality",
       "size_pt": 22.0,
-      "max_width_mm": 126.95407274305555,
+      "max_width_mm": 72.6418171875,
       "box_width_mm": 142,
-      "height_mm": 10.692444444444444
+      "height_mm": 8.5
     },
     {
       "name": "Method statistic Daytime sleepiness",
       "size_pt": 22.0,
-      "max_width_mm": 95.05372326388888,
+      "max_width_mm": 95.06924548611113,
       "box_width_mm": 142,
-      "height_mm": 10.692444444444444
+      "height_mm": 8.5
     },
     {
       "name": "Figure caption Time-budget mismatch",
@@ -517,13 +531,13 @@
       "height_mm": 8.321777777777779
     }
   ],
-  "methods_formula": "Full-word LaTeX equation in grouped PPTX vector outlines and print PDF; edit the LaTeX source to change the equation",
+  "methods_formula": "LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation",
   "questionnaire_icon_backgrounds": 8,
   "questionnaire_frame_mm": [
     133,
     126
   ],
-  "spacing_revision": "Preserve v30 frame insets; use full-word sleep equations, explicit activity groups and outcome, a stage-comparison question and simpler sleepiness labels",
+  "spacing_revision": "Restore v30 diagram structure, symbolic formula and all three original formula icons; clarify short time labels and activity comparison with minimal internal spacing changes",
   "study_stage_labels": [
     "overall",
     "undergraduate",

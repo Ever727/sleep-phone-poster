@@ -1,21 +1,21 @@
 {
-  "version": "v31 Plain-language Methods equations and comparison labels",
+  "version": "v32 Restore v30 diagrams and clarify only short labels",
   "files": {
     ".gitignore": {
       "size_bytes": 165,
       "sha256": "d5fa5aa477ce4f4228816424e5470257130e6f49add8c8a0dcbbd709b1fb3d2f"
     },
     "README.md": {
-      "size_bytes": 12874,
-      "sha256": "05cbbe4844d1d77ba4fbcf1f9352dc6cc353412190683b72076418c25d72456c"
+      "size_bytes": 12790,
+      "sha256": "eb15af2dddb7c70df1350b6150bc9ce7a9dd9171043c405c912c8ccd8648257b"
     },
     "assets/Methods_Sleep_Formula.pdf": {
-      "size_bytes": 22822,
-      "sha256": "0d8d162e25b80bf2ad390d2449a6eb8879c5d93f4d3caf253be0d3ec52fea0f4"
+      "size_bytes": 9545,
+      "sha256": "8452c8a3fa93f8b22762377b15290e217a17ff1720048e04f01951bcc7fb05b2"
     },
     "assets/Methods_Sleep_Formula.svg": {
-      "size_bytes": 44250,
-      "sha256": "076a0e6d2ba3a6819a701b63ad90cf803f68ad834c16ae990f135f39bea617eb"
+      "size_bytes": 25911,
+      "sha256": "25cbcfa14ce6912682ee2fcad3e6de2edb40bc55618d1c5025bb6eccc6511ecd"
     },
     "assets/logo_provenance.json": {
       "size_bytes": 821,
@@ -27,7 +27,7 @@
     },
     "assets/template_decorations_lossless.pdf": {
       "size_bytes": 1920762,
-      "sha256": "f41b33f13f7ba4363dad93ad318628e0cab94ddd3d3fc2480fadae6ebe7277e3"
+      "sha256": "53980ef28015dcbf3b81d8fc9dc05db63d10631bb8df2ff9760ad989da7aae55"
     },
     "assets/tsinghua_official_logo_source_excerpt.pdf": {
       "size_bytes": 172767,
@@ -70,8 +70,8 @@
       "sha256": "92141ad87e10234b474073a0f068de7c2fba311bbcff583474b106b385458b53"
     },
     "code/build_poster.py": {
-      "size_bytes": 34724,
-      "sha256": "e2e4f1a602dd36345d02aeec4a47959cf82fe75fa84ccbfe73ad26980c1680a3"
+      "size_bytes": 35159,
+      "sha256": "4808150a789e4c2f28f54174499df157227dfa9830a9008683c54497661b9885"
     },
     "code/cartoon_icons.py": {
       "size_bytes": 5217,
@@ -102,8 +102,8 @@
       "sha256": "546e0b9ebbec0c74f22515cc00b6b82f3dad977a318cd9c9f18aefe0c3483309"
     },
     "code/render_methods_formula.py": {
-      "size_bytes": 2758,
-      "sha256": "4f68aab8c5165daa9c0bc825d13fb7c5c9a2223a60a5b1922c3a1177e77c2261"
+      "size_bytes": 2344,
+      "sha256": "805d7f26c6c429b9c7d37536a0ad73cdf6a749631b3c9cdfd5e509d0f6cdc115"
     },
     "delivery/Discussion_Insight_Detail.png": {
       "size_bytes": 749054,
@@ -118,20 +118,20 @@
       "sha256": "c478469a3e325a0a48d515fccc73e1e37350d98798be8a344211e9e2c56a1479"
     },
     "delivery/Methods_Detail.png": {
-      "size_bytes": 718690,
-      "sha256": "62e9ab7f1cce3cd0515445f4017bf0cb7c52722516a6243bd52ed28dd23ff609"
+      "size_bytes": 709291,
+      "sha256": "54b51d6d1c431fdb35573ed40a188ffe6590362b2b09e62a4cadf294b42a0f70"
     },
     "delivery/Sleep_Poster_Preview.png": {
-      "size_bytes": 1899096,
-      "sha256": "9e553596cd57ee90b2dd895aa847a0423b952cfe744df35ed0547e1bbd6340a4"
+      "size_bytes": 1894843,
+      "sha256": "29326113f6c120d7714d6c0ccdccb879310745e58cc00d55b4aeef318ecc9452"
     },
     "delivery/Sleep_Poster_Print.pdf": {
-      "size_bytes": 12052424,
-      "sha256": "7405c5f47443529eace38a0305a7a46f90ed378b4d66145e6b832a16e4d74413"
+      "size_bytes": 12041119,
+      "sha256": "184f5420ed45fbbbf029ae7efb84c98cbf01a99e6def1ede9c241fd1f5946451"
     },
     "exports/Sleep_Poster_Editable.pptx": {
-      "size_bytes": 20066050,
-      "sha256": "601d3fe9c12927a714508f9141c1045c5d121030cda43413f60d1a3d2aefee82"
+      "size_bytes": 20046943,
+      "sha256": "fffc1e9db940d1ee8ecfe0a995bf6fc662ced8d1f2d9f1a2e68b926ba655e732"
     },
     "figures/Figure_1_Time_Budget_preview.png": {
       "size_bytes": 40698,
@@ -230,16 +230,16 @@
       "sha256": "369bf5b9d8822a2e027d2540f5bd7274f82bcadae43371e1165ad6baad0e2d9b"
     },
     "latex/Methods_Sleep_Formula.tex": {
-      "size_bytes": 618,
-      "sha256": "65c8cb584b7c2495db0e64ae4775be2b5830b9ea02d485cdfd601dcacf77f122"
+      "size_bytes": 393,
+      "sha256": "3eaa7c0075bc1f8d82b0b63434460e69aea34e28d9446563dbf07809007ecb66"
     },
     "latex/poster.tex": {
-      "size_bytes": 60078,
-      "sha256": "831af9476e2af4b75f465123efb784bab39669e5002a2f7a4363dd60d90e3bff"
+      "size_bytes": 67885,
+      "sha256": "162b3d172818332d8e25130a243d0fb78524f8e900c66d5c9ea117878b171a8c"
     },
     "notes/Design_and_Sources.txt": {
-      "size_bytes": 9146,
-      "sha256": "40f12e242bc49b8a686b743b9c81ee5829124af63ed55a137a0abdb068ecdb8d"
+      "size_bytes": 9077,
+      "sha256": "90f16259e92e9d7080c164591ec597b71ef33a3f9cf33a831f861e032869b09b"
     },
     "notes/Illustration_Provenance.txt": {
       "size_bytes": 4096,
@@ -258,8 +258,8 @@
       "sha256": "ddbe85bf2e8c4fcdc4cd4cd5f6181ef43142eae081a9bcb575c8a21ac0ad9a53"
     },
     "notes/中文汇报解读.txt": {
-      "size_bytes": 20009,
-      "sha256": "079f5c2419512cc8d46bcd6e1b0660d0b2c7b4a51e1d5d381c0e9eca54f08718"
+      "size_bytes": 19882,
+      "sha256": "893e0e4e0406104668bc75784178ea81933f1d177ddba52d577589f8bc93c566"
     },
     "requirements.txt": {
       "size_bytes": 129,
@@ -330,28 +330,28 @@
       "sha256": "d7f77e52ec8fcfd97ce705b119b04979a535a44a7cad57d203cab0ad0672c2ab"
     },
     "validation/change_scope.json": {
-      "size_bytes": 1693,
-      "sha256": "2f9c52526a3a115db4636caa599db61e0ef56c8ea25f30cb39cf9391d943b7d9"
+      "size_bytes": 2096,
+      "sha256": "066e11198286648b755cdab3a0d3604de0b9f3a6e6748391694a160ecff4bebf"
     },
     "validation/figure_4_checks.json": {
       "size_bytes": 776,
       "sha256": "69b53c93b3948175394f58b5ab012e0050a3c03b80ca20cd28f15c12a05ec46f"
     },
     "validation/final_delivery_checks.json": {
-      "size_bytes": 8888,
-      "sha256": "0407c0c4743a8e7fb5a78bc5b9a0df2dabb1b7358a7fbbda1a7b7df564da5eaa"
+      "size_bytes": 9303,
+      "sha256": "cd63c0cd848134300bad11b648651d3a5c45f81f5f27885508c3c71a1afa0a2a"
     },
     "validation/layout_geometry_check.json": {
       "size_bytes": 759,
-      "sha256": "0167eaf739ad691a5f06e5dd88467aba61483346bf24c8b887065407e7a6a3d3"
+      "sha256": "3f29d38e5bf6c596ecc29439bbbb83604a1ba538d0b791428034be1cda856800"
     },
     "validation/methods_equation.json": {
-      "size_bytes": 615,
-      "sha256": "bae0b861f37a6e58aa4dd4f162e70bf3c5ba52fd3fa408cb8ecdb0824912094e"
+      "size_bytes": 438,
+      "sha256": "db1f5c9988fdba7634aaf86900b83f5a040a41c497b189bfe248f6615bf2c19a"
     },
     "validation/native_editability.json": {
-      "size_bytes": 15039,
-      "sha256": "0e3ad5f8d5a4b75b7446e5a30bcaac28511585c118c7a70554dc135efdbb233f"
+      "size_bytes": 15293,
+      "sha256": "37c3706293c0f26fc44cbdebb9b1146802789b143f2fa33dd77708d82f34b35d"
     },
     "validation/package_integrity.json": {
       "size_bytes": 312,

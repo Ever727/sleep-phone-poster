@@ -6,22 +6,17 @@ import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
 source = r'''\documentclass{article}
-\usepackage[paperwidth=180mm,paperheight=55mm,margin=0mm]{geometry}
-\usepackage{xcolor,fontspec}
-\setmainfont{Times New Roman}
+\usepackage[paperwidth=155mm,paperheight=35mm,margin=0mm]{geometry}
+\usepackage{xcolor}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \definecolor{ink}{HTML}{243B50}
 \begin{document}
-\color{ink}\fontsize{22bp}{26bp}\selectfont
+\color{ink}\fontsize{30bp}{35bp}\selectfont
 \vspace*{2mm}
 \noindent $\displaystyle
-\begin{array}{@{}r@{\;}l@{}}
-\multicolumn{2}{@{}l@{}}{\mbox{Difference} = \mbox{Reported sleep} - \mbox{Calculated sleep}}\\[4pt]
-\mbox{Calculated sleep} &= \mbox{Time in bed}\\[-2pt]
-&\quad- \mbox{Time to fall asleep}\\[-2pt]
-&\quad- \mbox{Phone time in bed}
-\end{array}
+D = S_{\mathrm{reported}} -
+\underbrace{\left(T-L-P\right)}_{S_{\mathrm{calculated}}}
 $
 \end{document}
 '''
@@ -52,8 +47,6 @@ with fitz.open(pdf) as doc:
     (ROOT / 'validation/methods_equation.json').write_text(json.dumps({
         'source': 'latex/Methods_Sleep_Formula.tex',
         'formula': 'D = S_reported - (T - L - P)',
-        'displayed_in_full_words': True,
-        'display_text': 'Difference = Reported sleep - Calculated sleep; Calculated sleep = Time in bed - Time to fall asleep - Phone time in bed',
         'calculated_sleep': 'T - L - P',
         'T': 'overnight interval between bedtime and the next rise time',
         'L': 'reported time to fall asleep after stopping phone use and other activities',

@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — PLAIN-LANGUAGE METHODS, 2026-12-06
+DESIGN AND SOURCE RECORD — RESTORED DIAGRAMS AND LOCAL LABEL CLARIFICATIONS, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -19,7 +19,7 @@ Times New Roman for poster title, section headings and prose; Arial for
 scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt;
 section headings 44 pt; body 30–31 pt; continuous captions 28 pt with bold topic
 leads; Methods questionnaire heading 34 pt; analysis headings 27 pt; diagram
-labels 20.5–23 pt; common bottom method labels 22 pt; LaTeX vector formula 142 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
+labels 21.5–23 pt; common bottom method labels 22 pt; LaTeX vector formula 100 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
 References are 16 pt in three full-width lines, with no References heading.
 Main prose is regular weight in #243B50; headings use #203B5D or #355C7D.
 The four figures retain their unified blue, neutral and muted tan palette.
@@ -30,27 +30,28 @@ Motivation replaces Introduction. It contains the approved Background, Question 
 Methods uses a compact questionnaire panel and one expanded analysis panel, with
 four colored rounded sections inside the latter. One bold right arrow connects
 the questionnaire to the analysis topics. The original outer module is preserved.
-The 12 cartoon pictograms, prose labels, cards and connectors are native
+The 15 cartoon pictograms, prose labels, cards and connectors are native
 editable shapes. The LaTeX equation is grouped vector outlines in PowerPoint,
 with an editable LaTeX source; the print PDF retains its original vector PDF. The four topics cover sleep-duration estimates, bedtime
 activities, phone use and sleep quality, and daytime sleepiness.
-The first section spells out Difference = Reported sleep - Calculated sleep.
-Calculated sleep subtracts time to fall asleep and total phone time in bed from
-time in bed. All quantities are in minutes. Time in bed is the reported interval
-from bedtime to getting up, not the answer to the sleep-duration question.
-Upper cards are 154 by 72 mm; lower cards are 154 by 67 mm. Method labels share
-a centered 22 pt slot 12 mm above each card bottom. The Questionnaire frame is
-133 by 126 mm with eight 28-mm pastel icon backgrounds. A shared 20 pt BH-FDR
-footnote sits below Questionnaire, within the original Methods module.
-The second explicitly compares each activity-selected group with respondents
-who did not select that activity, using total phone time in bed.
-The third shows overall, undergraduate, master and doctor, matching Figure 3.
-The question “Does the link differ across study stages?” explains the interaction.
-The test concerns regression associations adjusted for stress, evening caffeine
-and late study/work; it is not a direct equality test of the Spearman coefficients.
-The fourth retains two criteria: sleep of at least 7 hours and very good or fairly
-good sleep quality. Their connector leads to “Sleepy at least once a week”, then
-a percentage with a pointwise Wilson 95% confidence interval.
+The first section retains the v30 equation D = S_reported - (T - L - P),
+including its underbrace and the three original bed, clock and phone icons.
+Two-line keys define T as Time in bed, L as Time to fall asleep and P as Phone
+time in bed. Icons retain their original size, moving 2.8 mm upward to make room.
+The formula retains its exact v30 vector assets and width, moving 1 mm upward.
+Upper analysis cards are 154 by 72 mm; lower cards are 154 by 67 mm. Method
+labels share a centered 22 pt, 8.5 mm high slot starting 10 mm above each card
+bottom. The Questionnaire frame remains 133 by 126 mm, with eight 28-mm icon
+backgrounds and a shared 20 pt BH-FDR footnote below it.
+The activity lists, checkboxes and Selected / Not selected groups are restored
+from v30. Only the sentence beneath them changes to “Compare total in-bed phone
+time by activity”, specifying the measured outcome and activity comparison.
+The third restores the v30 overall / undergraduate / master / doctor diagram.
+Its method line now reads “Spearman correlation”. Supplementary interaction
+analysis remains in the Results caption and full methods/speaker notes.
+The fourth retains both sleep criteria and its original connector. Its right-hand
+box keeps the requested simpler phrase “Sleepy at least once a week”. The
+proportion and pointwise Wilson 95% confidence interval are unchanged.
 These icons are conceptual diagrams and do not depict invented participant counts.
 The lower Methods poses exchange places: the presenter sits at lower left at
 60 mm high and the questionnaire pose at lower middle at 56 mm. The laptop
@@ -124,13 +125,11 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v31 clarifies the four Methods diagrams without changing their outer frames.
-The LaTeX equation spells out Difference, Reported sleep, Calculated sleep,
-Time in bed, Time to fall asleep and Phone time in bed. The arithmetic remains
-identical for all 62 respondents. Three redundant formula-key icons are removed.
-Activity wording explicitly says “For each activity”, “Selected this activity”,
-“Did not select it”, and “Compare total phone time in bed”. A question explains
-the study-stage interaction. The final box reads “Sleepy at least once a week”,
-and the footer reports a percentage with Wilson 95% CI. The v30 frame insets,
-all seven character placements, four figures, data and other poster content
-are unchanged. All equation marks remain vector.
+v32 uses v30 as the visual baseline, reversing the v31 diagram redesign. All
+original formula assets, 15 cartoon pictograms, activity controls and stage
+branches are restored. The only visible wording changes from v30 are the three
+time keys, the activity-comparison sentence, the third statistical-method label
+and the simpler weekly-sleepiness phrase. Small internal spacing changes fit the
+two-line keys while keeping all four method labels aligned. The existing dashed
+insets, module sizes, seven characters, four scientific figures, numbers, Results
+captions, Discussion, Key Insight and original artwork are unchanged.
