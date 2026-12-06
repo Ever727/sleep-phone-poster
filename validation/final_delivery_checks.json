@@ -1,5 +1,5 @@
 {
-  "version": "v29 Roomier Methods layout with resolved icon and text-frame overlaps",
+  "version": "v30 Dashed frames inset within the template and a concise BH-FDR footnote",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -14,11 +14,11 @@
     "header_icon_clearances": [
       {
         "card": "Sleep duration estimates",
-        "icon_to_body_gap_mm": 6.4
+        "icon_to_body_gap_mm": 4.4
       },
       {
         "card": "Bedtime activities",
-        "icon_to_body_gap_mm": 4.4
+        "icon_to_body_gap_mm": 2.4
       },
       {
         "card": "Phone use and sleep quality",
@@ -29,7 +29,36 @@
         "icon_to_body_gap_mm": 3.1
       }
     ],
-    "activity_layout": "five-row list left; two selection groups and total phone time right"
+    "activity_layout": "Five activities in two text rows; selected and not-selected groups side by side",
+    "multiple_testing_banner_removed": true,
+    "template_inset_mm": [
+      370.0,
+      205.0,
+      867.0,
+      362.0
+    ],
+    "dashed_frame_boundary_checks": [
+      {
+        "name": "Method stage frame Questionnaire",
+        "stroke_bounds_mm": [
+          373.475,
+          207.475,
+          507.525,
+          334.525
+        ],
+        "inside_original_module_inset": true
+      },
+      {
+        "name": "Method stage frame Research dimensions",
+        "stroke_bounds_mm": [
+          526.475,
+          207.475,
+          860.525,
+          360.525
+        ],
+        "inside_original_module_inset": true
+      }
+    ]
   },
   "exact_statistics": {
     "rows_verified": 84,
@@ -111,11 +140,11 @@
     "card_sizes_mm": [
       [
         154,
-        80
+        72
       ],
       [
         154,
-        80
+        72
       ],
       [
         154,
@@ -131,9 +160,9 @@
     "questionnaire_icon_backgrounds": 8,
     "questionnaire_frame_size_mm": [
       133,
-      146
+      126
     ],
-    "multiple_testing_note_location": "Inside analysis frame above the four cards, scoped to correlation and activity tests",
+    "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
     "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn",
@@ -177,7 +206,7 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 48
+    "methods_prose_spans_checked": 44
   },
   "native_render": {
     "canvas_mm": [
@@ -206,7 +235,7 @@
       "LAAAAA+TimesNewRomanPSMT",
       "MAAAAA+TimesNewRomanPS-BoldMT",
       "NAAAAA+TimesNewRomanPS-BoldMT",
-      "OAAAAA+TimesNewRomanPS-BoldMT",
+      "OAAAAA+TimesNewRomanPSMT",
       "PAAAAA+TimesNewRomanPSMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
@@ -221,7 +250,7 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 48
+    "methods_prose_spans_checked": 44
   },
   "package_integrity": {
     "chart_count": 0,
@@ -238,7 +267,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 194,
+      "checked_text_script_count": 190,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -246,7 +275,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 114
+        "Times New Roman": 110
       },
       "passed": true,
       "performed": true,
@@ -270,5 +299,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Print and native full-page and enlarged Methods renders were inspected. Activity names and comparison groups occupy separate columns. Header cartoons clear the contents below. Text frames and exported glyphs have no unintended overlap. Lower artwork begins below the method labels. All four scientific figures and statistical values are retained."
+  "visual_review": "Print and native full-page and enlarged Methods renders were inspected. Both dashed outlines have clear margins within the original module and clear the title bar and bevel. The former full-width BH-FDR banner is replaced by a small shared footnote. All five activities remain readable. Text, icons and characters do not obstruct one another. All four scientific figures and statistics are retained."
 }

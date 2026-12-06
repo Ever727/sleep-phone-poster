@@ -68,7 +68,7 @@
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
-  "methods_grouping": "Two 154 by 80 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical bottom offsets",
+  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical bottom offsets",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
   "motivation_font_size_pt": 36,
@@ -77,7 +77,7 @@
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 150,
+    "text": 144,
     "path": 857,
     "figure_groups": 4
   },
@@ -217,9 +217,9 @@
     },
     {
       "name": "Method multiple testing",
-      "size_pt": 21.5,
-      "max_width_mm": 162.63161388888886,
-      "box_width_mm": 308,
+      "size_pt": 20.0,
+      "max_width_mm": 115.42888888888888,
+      "box_width_mm": 122,
       "height_mm": 9
     },
     {
@@ -251,102 +251,60 @@
       "height_mm": 13
     },
     {
-      "name": "Method formula variable T",
-      "size_pt": 23.0,
-      "max_width_mm": 5.411963888888889,
-      "box_width_mm": 10,
-      "height_mm": 11.087555555555554
-    },
-    {
       "name": "Method formula label T",
       "size_pt": 21.5,
-      "max_width_mm": 34.54840972222222,
+      "max_width_mm": 44.02054266493056,
       "box_width_mm": 46,
-      "height_mm": 10.49488888888889
-    },
-    {
-      "name": "Method formula variable L",
-      "size_pt": 23.0,
-      "max_width_mm": 5.411963888888889,
-      "box_width_mm": 10,
-      "height_mm": 11.087555555555554
+      "height_mm": 8.5
     },
     {
       "name": "Method formula label L",
       "size_pt": 21.5,
-      "max_width_mm": 40.65411111111111,
-      "box_width_mm": 46,
-      "height_mm": 10.49488888888889
-    },
-    {
-      "name": "Method formula variable P",
-      "size_pt": 23.0,
-      "max_width_mm": 4.957586111111111,
-      "box_width_mm": 10,
-      "height_mm": 11.087555555555554
+      "max_width_mm": 33.911293055555554,
+      "box_width_mm": 39,
+      "height_mm": 8.5
     },
     {
       "name": "Method formula label P",
       "size_pt": 21.5,
-      "max_width_mm": 39.607419444444446,
-      "box_width_mm": 46,
-      "height_mm": 10.49488888888889
+      "max_width_mm": 48.66357777777778,
+      "box_width_mm": 54,
+      "height_mm": 8.5
     },
     {
-      "name": "Method activity name Video",
+      "name": "Method activity names 229",
       "size_pt": 21.5,
-      "max_width_mm": 18.52995043402778,
-      "box_width_mm": 63,
-      "height_mm": 9
+      "max_width_mm": 117.13133932291665,
+      "box_width_mm": 142,
+      "height_mm": 8.5
     },
     {
-      "name": "Method activity name Study/work",
+      "name": "Method activity names 239",
       "size_pt": 21.5,
-      "max_width_mm": 35.39789861111111,
-      "box_width_mm": 63,
-      "height_mm": 9
-    },
-    {
-      "name": "Method activity name Reading/browsing",
-      "size_pt": 21.5,
-      "max_width_mm": 55.618768055555556,
-      "box_width_mm": 63,
-      "height_mm": 9
-    },
-    {
-      "name": "Method activity name Social/messaging",
-      "size_pt": 21.5,
-      "max_width_mm": 53.09305555555555,
-      "box_width_mm": 63,
-      "height_mm": 9
-    },
-    {
-      "name": "Method activity name Gaming",
-      "size_pt": 21.5,
-      "max_width_mm": 24.437974999999998,
-      "box_width_mm": 63,
-      "height_mm": 9
+      "max_width_mm": 81.32339166666665,
+      "box_width_mm": 142,
+      "height_mm": 8.5
     },
     {
       "name": "Method activity Selected",
       "size_pt": 21.5,
       "max_width_mm": 26.538943055555553,
-      "box_width_mm": 52,
-      "height_mm": 11
+      "box_width_mm": 51,
+      "height_mm": 10
     },
     {
       "name": "Method activity Not selected",
       "size_pt": 21.5,
       "max_width_mm": 38.96271805555555,
-      "box_width_mm": 52,
-      "height_mm": 11
+      "box_width_mm": 51,
+      "height_mm": 10
     },
     {
       "name": "Method activity comparison",
       "size_pt": 21.5,
-      "max_width_mm": 51.818111154513886,
-      "box_width_mm": 66,
-      "height_mm": 17
+      "max_width_mm": 72.46372504340279,
+      "box_width_mm": 142,
+      "height_mm": 8.5
     },
     {
       "name": "Method association group overall",
@@ -577,9 +535,9 @@
   "questionnaire_icon_backgrounds": 8,
   "questionnaire_frame_mm": [
     133,
-    146
+    126
   ],
-  "spacing_revision": "Dedicated header clearance; five activity labels in a left column with comparison groups on the right; lower character starts below analysis content",
+  "spacing_revision": "Dashed frames are inset within the original Methods module; two rows of activity names and compact variable keys preserve all content",
   "study_stage_labels": [
     "overall",
     "undergraduate",
@@ -593,7 +551,13 @@
     "Social/messaging",
     "Gaming"
   ],
-  "multiple_testing_note": "Inside the top of the analysis frame; explicitly scoped to correlation and activity tests",
+  "multiple_testing_note": "Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families",
+  "methods_safe_inset_mm": [
+    370,
+    205,
+    867,
+    362
+  ],
   "sleepiness_criteria": [
     "At least 7 hours of sleep",
     "Very good or fairly good sleep quality"

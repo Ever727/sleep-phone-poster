@@ -1,13 +1,13 @@
 {
-  "version": "v29 Roomier Methods with resolved overlaps",
+  "version": "v30 Dashed frames inset within the template and a concise BH-FDR footnote",
   "files": {
     ".gitignore": {
       "size_bytes": 165,
       "sha256": "d5fa5aa477ce4f4228816424e5470257130e6f49add8c8a0dcbbd709b1fb3d2f"
     },
     "README.md": {
-      "size_bytes": 12879,
-      "sha256": "c4082b3474ca31f525a78df34470226b444a2feb60c852f0e7e796f2ac087fc8"
+      "size_bytes": 13025,
+      "sha256": "d8397400314efa454a74ea1e7d68d3242b5db5df86266e32313da3aa728f091f"
     },
     "assets/Methods_Sleep_Formula.pdf": {
       "size_bytes": 9545,
@@ -27,7 +27,7 @@
     },
     "assets/template_decorations_lossless.pdf": {
       "size_bytes": 1920762,
-      "sha256": "e91cb01daae325e29d7f99740eaae27dc4bb9373c8868d0d337a38aae081b6f1"
+      "sha256": "e57c6e166407f4f1e4dc03d8db4308c6760e79d6494058420686f4af3027111c"
     },
     "assets/tsinghua_official_logo_source_excerpt.pdf": {
       "size_bytes": 172767,
@@ -70,8 +70,8 @@
       "sha256": "92141ad87e10234b474073a0f068de7c2fba311bbcff583474b106b385458b53"
     },
     "code/build_poster.py": {
-      "size_bytes": 34613,
-      "sha256": "5f466accd8a9ba7647ea2fa56b4c921eb480a5a6bc389b4eaa507e50ecf53a6f"
+      "size_bytes": 34478,
+      "sha256": "b34b7b7c8666ff09cfe53786734a77b9586e4ce3898baa0ac71ba849edadc9b5"
     },
     "code/cartoon_icons.py": {
       "size_bytes": 5217,
@@ -118,20 +118,20 @@
       "sha256": "c478469a3e325a0a48d515fccc73e1e37350d98798be8a344211e9e2c56a1479"
     },
     "delivery/Methods_Detail.png": {
-      "size_bytes": 703843,
-      "sha256": "33ff048232eb439f976b66b9fefc2fc6f6630509283c835bbc09248b94a4de2f"
+      "size_bytes": 704370,
+      "sha256": "13a374c1f6a7ec9ca91e175462c9bda7a0a650cc5730889c64be0928161e54a1"
     },
     "delivery/Sleep_Poster_Preview.png": {
-      "size_bytes": 1892195,
-      "sha256": "e044e45ca8433e519ea7ba0d7d474b7a1848446316fa54a9bd7e4b04b4ef75dc"
+      "size_bytes": 1893264,
+      "sha256": "1c7d62ebe3afb7337ccad6aadc3bf0c38d4e7906d14905f8a3e4ccbe2d06b8a6"
     },
     "delivery/Sleep_Poster_Print.pdf": {
-      "size_bytes": 12042113,
-      "sha256": "215b071062d86d347831d0697d44dd599c193e2360e42fd4ef775cc98f5810db"
+      "size_bytes": 12041421,
+      "sha256": "7c970dcf12e50b099100358f5485f6876e1985e7402ed5e73a988018a4ea338b"
     },
     "exports/Sleep_Poster_Editable.pptx": {
-      "size_bytes": 20047010,
-      "sha256": "d330684cc9cc6a3540a87cdd56fa34362f7a18906f4d3677cc50454eda383ae6"
+      "size_bytes": 20046645,
+      "sha256": "a2a797d6ad661ae237bae5086aef7ebaebf8ae03bdfd1788ca7efe9479be15cf"
     },
     "figures/Figure_1_Time_Budget_preview.png": {
       "size_bytes": 40698,
@@ -234,12 +234,12 @@
       "sha256": "3eaa7c0075bc1f8d82b0b63434460e69aea34e28d9446563dbf07809007ecb66"
     },
     "latex/poster.tex": {
-      "size_bytes": 70661,
-      "sha256": "6391a5082b86c5361844930767f2e93de221cf3fa9e700b0646784c518b6a859"
+      "size_bytes": 67786,
+      "sha256": "007c64ef98917bdb08dba421b29835e86d078c9799f1eac991b9e3bfd09e63e3"
     },
     "notes/Design_and_Sources.txt": {
-      "size_bytes": 9134,
-      "sha256": "845c80308bf5829899159737bcbd252eab3d0ec014086ae63bcec02d0e91fa1e"
+      "size_bytes": 9221,
+      "sha256": "379e20d5269dd526f1055ac388833abb839f3d14a4c62a4a957f32ca150e2944"
     },
     "notes/Illustration_Provenance.txt": {
       "size_bytes": 4096,
@@ -257,9 +257,9 @@
       "size_bytes": 1767,
       "sha256": "ddbe85bf2e8c4fcdc4cd4cd5f6181ef43142eae081a9bcb575c8a21ac0ad9a53"
     },
-    "notes/\u4e2d\u6587\u6c47\u62a5\u89e3\u8bfb.txt": {
-      "size_bytes": 17908,
-      "sha256": "d77ba5bc4ee379d4993d167cc62ccaf3f3ba394a2104569f382f28dc34391ac2"
+    "notes/中文汇报解读.txt": {
+      "size_bytes": 18687,
+      "sha256": "15c1e4655736f90d32f7d946ecde4fd73b4f76f36afbc07888d962d8ecb73d6a"
     },
     "requirements.txt": {
       "size_bytes": 129,
@@ -330,28 +330,28 @@
       "sha256": "d7f77e52ec8fcfd97ce705b119b04979a535a44a7cad57d203cab0ad0672c2ab"
     },
     "validation/change_scope.json": {
-      "size_bytes": 925,
-      "sha256": "f99d0ae059f94910e8811da967479ec6f251f19c69e4c77a546412f5211aff4a"
+      "size_bytes": 1519,
+      "sha256": "53ce007dcda13ee84308cf8182ea5444515ab6b96d2d2f28c1b01502a25f60d1"
     },
     "validation/figure_4_checks.json": {
       "size_bytes": 776,
       "sha256": "69b53c93b3948175394f58b5ab012e0050a3c03b80ca20cd28f15c12a05ec46f"
     },
     "validation/final_delivery_checks.json": {
-      "size_bytes": 8061,
-      "sha256": "42fb247df4ad6df2e6d33afc623d43bc437fe4cf590afa909421b2977e549607"
+      "size_bytes": 8758,
+      "sha256": "d2a2bf24b2b6e942341b90d85ad595e61da67ab0fca81e4ec5c9f2b13d02eec3"
     },
     "validation/layout_geometry_check.json": {
       "size_bytes": 759,
-      "sha256": "4faca2db71127d50c462495638812ff827d48ce203d3871c668c454cd03b7c7b"
+      "sha256": "d976fc920743a7370771f224b1ebc307ce4edec75470b1de494f85afb6e7cc3c"
     },
     "validation/methods_equation.json": {
       "size_bytes": 438,
       "sha256": "db1f5c9988fdba7634aaf86900b83f5a040a41c497b189bfe248f6615bf2c19a"
     },
     "validation/native_editability.json": {
-      "size_bytes": 16355,
-      "sha256": "d7df4660b8ccffda30e55c298f2da186ef8e7c4346ad0b52463a10757f9f6ae7"
+      "size_bytes": 15322,
+      "sha256": "4e0bfa909ffdd0adc12c400822ff4bc4464a9ccb45a41970e3599126bdaffb7a"
     },
     "validation/package_integrity.json": {
       "size_bytes": 312,

@@ -102,7 +102,7 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. All four figures are byte-identical to v28, retaining the 6.1875 mm downward
+prior edition. All four figures are byte-identical to v29, retaining the 6.1875 mm downward
 legend adjustment in Figure 2. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
@@ -123,13 +123,14 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v29 repairs crowding and three overlaps between header cartoons and body frames.
-The upper cards gain 13 mm in height. Their headings, body content and aligned
-method footers occupy separate vertical bands. Five activity names form a plain
-left-column list, with selection groups and the measured duration on the right.
-Methods text sizes are retained. The eight Questionnaire icons keep backgrounds
-and gain right-side clearance. The lower-middle character moves 7 mm down, the
-upper phone character 10 mm up, and the laptop character 3 mm right.
-All original module regions, the formula asset, scientific figures, statistical
-values, citations and the rest of the poster wording remain unchanged. The
-activity outcome is shortened to “Total phone time in bed”, with the same meaning.
+v30 moves both dashed outlines down from 198 to 208 mm and insets the analysis
+bottom from 370 to 360 mm. The full strokes are checked against a conservative
+rectangle inside the original Methods module: x 370–867 mm and y 205–362 mm.
+The upper cards are 154 by 72 mm and the lower cards 154 by 67 mm. Formula keys
+combine each symbol and its definition. The five activity names occupy two rows,
+followed by the two comparison groups. A plain 20 pt footnote replaces the former
+full-width correction banner: “Multiple-testing correction: BH-FDR [3]”.
+The left Methods character moves down to clear that footnote. The other six poses,
+original template, four figures, all numerical results and other poster text stay
+unchanged. Reference [3] supports the adjustment producing q values, not a new
+experiment or an external dataset. The Wilson interval remains pointwise.

@@ -12,11 +12,11 @@
   "header_icon_clearances": [
     {
       "card": "Sleep duration estimates",
-      "icon_to_body_gap_mm": 6.4
+      "icon_to_body_gap_mm": 4.4
     },
     {
       "card": "Bedtime activities",
-      "icon_to_body_gap_mm": 4.4
+      "icon_to_body_gap_mm": 2.4
     },
     {
       "card": "Phone use and sleep quality",
@@ -27,5 +27,34 @@
       "icon_to_body_gap_mm": 3.1
     }
   ],
-  "activity_layout": "five-row list left; two selection groups and total phone time right"
+  "activity_layout": "Five activities in two text rows; selected and not-selected groups side by side",
+  "multiple_testing_banner_removed": true,
+  "template_inset_mm": [
+    370.0,
+    205.0,
+    867.0,
+    362.0
+  ],
+  "dashed_frame_boundary_checks": [
+    {
+      "name": "Method stage frame Questionnaire",
+      "stroke_bounds_mm": [
+        373.475,
+        207.475,
+        507.525,
+        334.525
+      ],
+      "inside_original_module_inset": true
+    },
+    {
+      "name": "Method stage frame Research dimensions",
+      "stroke_bounds_mm": [
+        526.475,
+        207.475,
+        860.525,
+        360.525
+      ],
+      "inside_original_module_inset": true
+    }
+  ]
 }
