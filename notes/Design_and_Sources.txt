@@ -102,7 +102,7 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. Figures 1, 2 and 4 are byte-identical to v27; Figure 3 changes only group labels, retaining the 6.1875 mm downward
+prior edition. All four figures are byte-identical to v28, retaining the 6.1875 mm downward
 legend adjustment in Figure 2. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
@@ -123,11 +123,13 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v28 replaces the first method label with “Spearman correlation with sleep quality”,
-lists all five actual activities in the second Methods card, and uses the requested
-labels overall / undergraduate / master / doctor in both Methods and Figure 3.
-The four method footer positions and 22 pt sizes remain identical. No values,
-colors or cell geometry change in the heatmap; the first, second and fourth
-figures remain byte-identical. The original formula and all other poster text,
-source illustrations and character positions remain unchanged. A plain-language
-Chinese explanation of the four actual analyses is included in the speaking notes.
+v29 repairs crowding and three overlaps between header cartoons and body frames.
+The upper cards gain 13 mm in height. Their headings, body content and aligned
+method footers occupy separate vertical bands. Five activity names form a plain
+left-column list, with selection groups and the measured duration on the right.
+Methods text sizes are retained. The eight Questionnaire icons keep backgrounds
+and gain right-side clearance. The lower-middle character moves 7 mm down, the
+upper phone character 10 mm up, and the laptop character 3 mm right.
+All original module regions, the formula asset, scientific figures, statistical
+values, citations and the rest of the poster wording remain unchanged. The
+activity outcome is shortened to “Total phone time in bed”, with the same meaning.

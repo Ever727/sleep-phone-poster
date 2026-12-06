@@ -68,7 +68,7 @@
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
-  "methods_grouping": "Four equal 154 by 67 mm analysis cards; 22 pt centered method labels in identical bottom slots",
+  "methods_grouping": "Two 154 by 80 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical bottom offsets",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
   "motivation_font_size_pt": 36,
@@ -163,56 +163,56 @@
       "name": "Method measure Phone use",
       "size_pt": 22.5,
       "max_width_mm": 19.84375,
-      "box_width_mm": 35,
+      "box_width_mm": 22.84375,
       "height_mm": 19.78
     },
     {
       "name": "Method measure Activities",
       "size_pt": 22.5,
       "max_width_mm": 30.868937499999998,
-      "box_width_mm": 35,
+      "box_width_mm": 33.8689375,
       "height_mm": 10.89
     },
     {
       "name": "Method measure Sleep timing",
       "size_pt": 22.5,
       "max_width_mm": 20.73275,
-      "box_width_mm": 35,
+      "box_width_mm": 23.73275,
       "height_mm": 19.78
     },
     {
       "name": "Method measure Quality",
       "size_pt": 22.5,
       "max_width_mm": 23.8125,
-      "box_width_mm": 35,
+      "box_width_mm": 26.8125,
       "height_mm": 10.89
     },
     {
       "name": "Method measure Stress",
       "size_pt": 22.5,
       "max_width_mm": 18.9626875,
-      "box_width_mm": 35,
+      "box_width_mm": 21.9626875,
       "height_mm": 10.89
     },
     {
       "name": "Method measure Caffeine",
       "size_pt": 22.5,
       "max_width_mm": 27.326580078125,
-      "box_width_mm": 35,
+      "box_width_mm": 30.326580078125,
       "height_mm": 10.89
     },
     {
       "name": "Method measure Late work",
       "size_pt": 22.5,
       "max_width_mm": 16.3115625,
-      "box_width_mm": 35,
+      "box_width_mm": 19.3115625,
       "height_mm": 19.78
     },
     {
       "name": "Method measure Sleepiness",
       "size_pt": 22.5,
       "max_width_mm": 33.512125,
-      "box_width_mm": 35,
+      "box_width_mm": 36.512125,
       "height_mm": 10.89
     },
     {
@@ -220,7 +220,7 @@
       "size_pt": 21.5,
       "max_width_mm": 162.63161388888886,
       "box_width_mm": 308,
-      "height_mm": 10
+      "height_mm": 9
     },
     {
       "name": "Method analysis heading Sleep duration estimates",
@@ -296,57 +296,57 @@
       "name": "Method activity name Video",
       "size_pt": 21.5,
       "max_width_mm": 18.52995043402778,
-      "box_width_mm": 28,
+      "box_width_mm": 63,
       "height_mm": 9
     },
     {
       "name": "Method activity name Study/work",
       "size_pt": 21.5,
       "max_width_mm": 35.39789861111111,
-      "box_width_mm": 43,
+      "box_width_mm": 63,
       "height_mm": 9
     },
     {
       "name": "Method activity name Reading/browsing",
       "size_pt": 21.5,
       "max_width_mm": 55.618768055555556,
-      "box_width_mm": 61,
+      "box_width_mm": 63,
       "height_mm": 9
     },
     {
       "name": "Method activity name Social/messaging",
       "size_pt": 21.5,
       "max_width_mm": 53.09305555555555,
-      "box_width_mm": 60,
+      "box_width_mm": 63,
       "height_mm": 9
     },
     {
       "name": "Method activity name Gaming",
       "size_pt": 21.5,
       "max_width_mm": 24.437974999999998,
-      "box_width_mm": 34,
+      "box_width_mm": 63,
       "height_mm": 9
     },
     {
       "name": "Method activity Selected",
       "size_pt": 21.5,
       "max_width_mm": 26.538943055555553,
-      "box_width_mm": 51,
-      "height_mm": 10
+      "box_width_mm": 52,
+      "height_mm": 11
     },
     {
       "name": "Method activity Not selected",
       "size_pt": 21.5,
       "max_width_mm": 38.96271805555555,
-      "box_width_mm": 51,
-      "height_mm": 10
+      "box_width_mm": 52,
+      "height_mm": 11
     },
     {
       "name": "Method activity comparison",
       "size_pt": 21.5,
-      "max_width_mm": 102.17379305555556,
-      "box_width_mm": 142,
-      "height_mm": 10.49488888888889
+      "max_width_mm": 51.818111154513886,
+      "box_width_mm": 66,
+      "height_mm": 17
     },
     {
       "name": "Method association group overall",
@@ -360,42 +360,42 @@
       "size_pt": 21.5,
       "max_width_mm": 43.38247790798611,
       "box_width_mm": 52,
-      "height_mm": 20
+      "height_mm": 16
     },
     {
       "name": "Method association group master",
       "size_pt": 21.5,
       "max_width_mm": 20.220869444444443,
       "box_width_mm": 38,
-      "height_mm": 20
+      "height_mm": 16
     },
     {
       "name": "Method association group doctor",
       "size_pt": 21.5,
       "max_width_mm": 19.378965277777777,
       "box_width_mm": 38,
-      "height_mm": 20
+      "height_mm": 16
     },
     {
       "name": "Method sleepiness Sleep duration",
       "size_pt": 21.5,
       "max_width_mm": 47.82167361111111,
       "box_width_mm": 86,
-      "height_mm": 18
+      "height_mm": 17
     },
     {
       "name": "Method sleepiness Sleep quality",
       "size_pt": 21.5,
       "max_width_mm": 75.81889802517361,
       "box_width_mm": 86,
-      "height_mm": 18
+      "height_mm": 17
     },
     {
       "name": "Method sleepiness count",
       "size_pt": 21.5,
       "max_width_mm": 38.977887499999994,
       "box_width_mm": 41,
-      "height_mm": 38
+      "height_mm": 36
     },
     {
       "name": "Method statistic Sleep duration estimates",
@@ -577,8 +577,9 @@
   "questionnaire_icon_backgrounds": 8,
   "questionnaire_frame_mm": [
     133,
-    137
+    146
   ],
+  "spacing_revision": "Dedicated header clearance; five activity labels in a left column with comparison groups on the right; lower character starts below analysis content",
   "study_stage_labels": [
     "overall",
     "undergraduate",
