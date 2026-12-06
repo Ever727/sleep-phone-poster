@@ -1,5 +1,5 @@
 {
-  "version": "v30 Dashed frames inset within the template and a concise BH-FDR footnote",
+  "version": "v31 Plain-language Methods equations and comparison labels",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -7,14 +7,15 @@
     "figure2_previous_legend_spacing_retained": true,
     "figures_byte_identical": 16,
     "figure3_change": "None; all four figures, group labels, values and graphical geometry are unchanged",
-    "accepted_formula_content_preserved": true,
+    "formula_arithmetic_preserved": true,
+    "formula_uses_full_words": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true,
     "method_text_frame_overlaps": [],
     "header_icon_clearances": [
       {
         "card": "Sleep duration estimates",
-        "icon_to_body_gap_mm": 4.4
+        "icon_to_body_gap_mm": 3.4
       },
       {
         "card": "Bedtime activities",
@@ -29,7 +30,9 @@
         "icon_to_body_gap_mm": 3.1
       }
     ],
-    "activity_layout": "Five activities in two text rows; selected and not-selected groups side by side",
+    "activity_layout": "For each of five activities, compare total phone time in bed for respondents who selected it and those who did not",
+    "stage_interaction_explained_in_plain_language": true,
+    "sleepiness_threshold_explicit_once_a_week": true,
     "multiple_testing_banner_removed": true,
     "template_inset_mm": [
       370.0,
@@ -111,13 +114,13 @@
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
-    "methods_cartoon_pictograms": 15,
+    "methods_cartoon_pictograms": 12,
     "dashed_workflow_panels": 2,
     "bold_right_arrows": 1,
     "analysis_panels": 4,
     "explicit_sleep_difference_formula": true,
     "formula_equivalence_verified_rows": 62,
-    "formula_format": "LaTeX PDF and SVG; grouped vector outlines in PowerPoint",
+    "formula_format": "Full-word LaTeX PDF and SVG; grouped vector outlines in PowerPoint",
     "conceptual_diagrams_are_not_data_charts": true,
     "activity_selection_groups_explained": true,
     "total_in_bed_phone_duration_specified": true,
@@ -197,16 +200,14 @@
       "GITJYP+ArialMT",
       "GLJHLM+ArialMT",
       "GTKQZL+ArialMT",
-      "IHAIZV+CMMI12",
       "IHAIZV+TimesNewRomanPS-BoldMT",
+      "IHAIZV+TimesNewRomanPSMT",
       "IXFAWU+CMSY10",
-      "TQTHRL+CMEX10",
-      "WWJHQK+Arial-BoldMT",
-      "YEUUOC+CMR12"
+      "WWJHQK+Arial-BoldMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 44
+    "methods_prose_spans_checked": 39
   },
   "native_render": {
     "canvas_mm": [
@@ -222,8 +223,9 @@
     "embedded_fonts": [
       "ABAAAA+Arial-BoldMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+ArialMT",
+      "BBAAAA+Arial-BoldMT",
       "CAAAAA+TimesNewRomanPSMT",
+      "CBAAAA+ArialMT",
       "DAAAAA+TimesNewRomanPSMT",
       "EAAAAA+TimesNewRomanPSMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
@@ -237,20 +239,20 @@
       "NAAAAA+TimesNewRomanPS-BoldMT",
       "OAAAAA+TimesNewRomanPSMT",
       "PAAAAA+TimesNewRomanPSMT",
-      "QAAAAA+TimesNewRomanPS-BoldMT",
+      "QAAAAA+TimesNewRomanPSMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
-      "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPSMT",
-      "VAAAAA+TimesNewRomanPS-BoldMT",
-      "WAAAAA+TimesNewRomanPSMT",
+      "SAAAAA+TimesNewRomanPS-BoldMT",
+      "TAAAAA+TimesNewRomanPSMT",
+      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "VAAAAA+TimesNewRomanPSMT",
+      "WAAAAA+TimesNewRomanPS-BoldMT",
       "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+ArialMT",
-      "ZAAAAA+Arial-BoldMT"
+      "YAAAAA+TimesNewRomanPSMT",
+      "ZAAAAA+ArialMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 44
+    "methods_prose_spans_checked": 39
   },
   "package_integrity": {
     "chart_count": 0,
@@ -267,7 +269,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 190,
+      "checked_text_script_count": 185,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -275,7 +277,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 110
+        "Times New Roman": 105
       },
       "passed": true,
       "performed": true,
@@ -299,5 +301,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Print and native full-page and enlarged Methods renders were inspected. Both dashed outlines have clear margins within the original module and clear the title bar and bevel. The former full-width BH-FDR banner is replaced by a small shared footnote. All five activities remain readable. Text, icons and characters do not obstruct one another. All four scientific figures and statistics are retained."
+  "visual_review": "Inspected the final full print poster and enlarged Methods regions in both LaTeX and native PPTX renders. Full-word equations, all five activities, explicit comparison groups, the stage-interaction question and weekly-sleepiness wording fit without overlap. Both dashed frames retain v30 bounds. All figures, data and character placements are unchanged."
 }

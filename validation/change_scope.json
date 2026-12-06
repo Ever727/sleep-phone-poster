@@ -5,14 +5,15 @@
   "figure2_previous_legend_spacing_retained": true,
   "figures_byte_identical": 16,
   "figure3_change": "None; all four figures, group labels, values and graphical geometry are unchanged",
-  "accepted_formula_content_preserved": true,
+  "formula_arithmetic_preserved": true,
+  "formula_uses_full_words": true,
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": true,
   "method_text_frame_overlaps": [],
   "header_icon_clearances": [
     {
       "card": "Sleep duration estimates",
-      "icon_to_body_gap_mm": 4.4
+      "icon_to_body_gap_mm": 3.4
     },
     {
       "card": "Bedtime activities",
@@ -27,7 +28,9 @@
       "icon_to_body_gap_mm": 3.1
     }
   ],
-  "activity_layout": "Five activities in two text rows; selected and not-selected groups side by side",
+  "activity_layout": "For each of five activities, compare total phone time in bed for respondents who selected it and those who did not",
+  "stage_interaction_explained_in_plain_language": true,
+  "sleepiness_threshold_explicit_once_a_week": true,
   "multiple_testing_banner_removed": true,
   "template_inset_mm": [
     370.0,
