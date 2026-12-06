@@ -159,32 +159,32 @@ for cx,kind,var,label in [(563,'bed','T','Bed → rise'),
     item('Method formula variable '+var,var,cx+2,256.6,10,23,True,NAVY,'ctr',manual=True)
     item('Method formula label '+var,label,cx-23,267.2,46,21.5,False,INK,'ctr',manual=True)
 
-# A checkbox answer defines each comparison group. Brackets bring both groups
-# into one comparison of total in-bed phone time, not time spent on the activity.
-item('Method activity scope','Repeat for each activity',703,236,142,21.5,False,INK,'ctr',manual=True)
+# Each of the five actual multi-select answers defines a separate comparison
+# of total in-bed phone time, not time spent on that activity.
+for x,y,w,label in [(703,236,30,'Video'),(735,236,45,'Study/work'),
+                    (782,236,63,'Reading/browsing'),
+                    (724,246,62,'Social/messaging'),(788,246,36,'Gaming')]:
+    geom('Method activity category '+label,'roundRect',x,y,w,9,
+         '#F5FBF8','#A6C8BA',.25,radius=2.5)
+    item('Method activity name '+label,label,x+1,y,w-2,21.5,False,INK,'ctr',manual=True,h=9,vcenter=True)
 for x,label,selected in [(703,'Selected',True),(777,'Not selected',False)]:
-    geom('Method activity group '+label,'roundRect',x,246,68,14,
+    geom('Method activity group '+label,'roundRect',x,256,68,10,
          '#F5FBF8' if selected else '#F7F8F9','#83AA9C',.35,radius=3)
-    geom('Method activity checkbox '+label,'roundRect',x+4,249.5,7,7,
+    geom('Method activity checkbox '+label,'roundRect',x+4,257.5,7,7,
          '#A5D5CE' if selected else '#FFFFFF',BLUE,.4,radius=1.5)
     if selected:
-        geom('Method activity check mark','path',x+5.4,250.8,4.6,4.2,None,BLUE,.65,
+        geom('Method activity check mark','path',x+5.4,258.8,4.6,4.2,None,BLUE,.65,
              path=[('M',0,50),('L',35,90),('L',100,0)])
-    item('Method activity '+label,label,x+14,246,51,22.5,True,INK,'ctr',manual=True,h=14,vcenter=True)
-line('Method activity selected branch',737,260,737,263,'#6D9F8F',.5)
-line('Method activity unselected branch',811,260,811,263,'#6D9F8F',.5)
-line('Method activity shared comparison',737,263,811,263,'#6D9F8F',.5)
-geom('Method activity comparison pointer','path',772,263,4,3,'#6D9F8F',None,0,
-     path=[('M',0,0),('L',100,0),('L',50,100),('Z',)])
-item('Method activity comparison','Compare total in-bed phone time.',703,266,142,22.5,False,INK,'ctr',manual=True)
+    item('Method activity '+label,label,x+14,256,51,21.5,True,INK,'ctr',manual=True,h=10,vcenter=True)
+item('Method activity comparison','Compare total in-bed phone time.',703,267,142,21.5,False,INK,'ctr',manual=True)
 
 # Explicit strata say who contributes to each correlation. No unlabelled
 # person-to-moon arrow is needed to explain the association being calculated.
-geom('Method association stratum All students','roundRect',541,307,142,11,'#E6EDF4','#C3A482',.3,radius=2.5)
-item('Method association group All students','All students',542,307,140,22,False,INK,'ctr',manual=True,h=11,vcenter=True)
+geom('Method association stratum overall','roundRect',541,307,142,11,'#E6EDF4','#C3A482',.3,radius=2.5)
+item('Method association group overall','overall',542,307,140,22,False,INK,'ctr',manual=True,h=11,vcenter=True)
 line('Method association overall stem',612,318,612,321,'#BD986B',.45)
 line('Method association stage branch',568,321,663,321,'#BD986B',.45)
-for x,w,label in [(541,54,'Undergraduate\nstudents'),(599,40,'Master’s\nstudents'),(643,40,'Doctoral\nstudents')]:
+for x,w,label in [(541,54,'undergraduate'),(599,40,'master'),(643,40,'doctor')]:
     line('Method association link '+label.replace('\n',' '),x+w/2,321,x+w/2,323,'#BD986B',.45)
     geom('Method association stratum '+label.replace('\n',' '),'roundRect',x,323,w,20,'#F2E2CC','#C3A482',.3,radius=2.5)
     item('Method association group '+label.replace('\n',' '),label,x+1,323,w-2,21.5,False,INK,'ctr',manual=True,h=20,vcenter=True)
@@ -204,7 +204,7 @@ item('Method sleepiness count','Count those\nsleepy\nat least\nweekly',803,307,4
 # A common footer slot makes the statistical method easy to find in every card.
 METHOD_LABELS=[]
 for panel,method in zip(panels,[
-    'Spearman: D versus sleep quality','Mann–Whitney U test',
+    'Spearman correlation with sleep quality','Mann–Whitney U test',
     'Spearman correlation; interaction test','Proportion (Wilson 95% CI)']):
     x,y,w,h,title,*_=panel
     v=item('Method statistic '+title,method,x+6,y+h-12,w-12,22,True,INK,'ctr',manual=True)
@@ -479,7 +479,8 @@ audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pic
              methods_grouping='Four equal 154 by 67 mm analysis cards; 22 pt centered method labels in identical bottom slots',
              methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,137],
-             study_stage_labels=['All students','Undergraduate students','Master’s students','Doctoral students'],
+             study_stage_labels=['overall','undergraduate','master','doctor'],
+             bedtime_activity_labels=['Video','Study/work','Reading/browsing','Social/messaging','Gaming'],
              multiple_testing_note='Inside the top of the analysis frame; explicitly scoped to correlation and activity tests',
              sleepiness_criteria=['At least 7 hours of sleep','Very good or fairly good sleep quality'])
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))

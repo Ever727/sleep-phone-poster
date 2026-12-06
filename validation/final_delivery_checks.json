@@ -1,5 +1,5 @@
 {
-  "version": "v27 Consistent method labels, explicit eligibility criteria and adjusted Questionnaire artwork",
+  "version": "v28 Complete activity list and concise group labels; clearer correlation wording",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -74,10 +74,10 @@
     "activity_selection_groups_explained": true,
     "total_in_bed_phone_duration_specified": true,
     "student_group_labels": [
-      "All students",
-      "Undergraduate students",
-      "Master\u2019s students",
-      "Doctoral students"
+      "overall",
+      "undergraduate",
+      "master",
+      "doctor"
     ],
     "adjusted_model_covariates_in_notes": [
       "stress",
@@ -126,15 +126,15 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "BFHUVK+ArialMT",
+      "BKJIOE+ArialMT",
       "BZIVMZ+CMR17",
       "BZIVMZ+TimesNewRomanPSMT",
       "CBEKKC+ArialMT",
+      "CKPONZ+Arial-BoldMT",
       "DNEBWY+ArialMT",
-      "EYZZII+Arial-BoldMT",
       "GITJYP+ArialMT",
+      "GLJHLM+ArialMT",
       "GTKQZL+ArialMT",
-      "HJGOKO+ArialMT",
       "IHAIZV+CMMI12",
       "IHAIZV+TimesNewRomanPS-BoldMT",
       "IXFAWU+CMSY10",
@@ -158,9 +158,8 @@
     "embedded_fonts": [
       "ABAAAA+Arial-BoldMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+Arial-BoldMT",
+      "BBAAAA+ArialMT",
       "CAAAAA+TimesNewRomanPSMT",
-      "CBAAAA+ArialMT",
       "DAAAAA+TimesNewRomanPSMT",
       "EAAAAA+TimesNewRomanPSMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
@@ -176,14 +175,14 @@
       "PAAAAA+TimesNewRomanPSMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
-      "SAAAAA+TimesNewRomanPS-BoldMT",
-      "TAAAAA+TimesNewRomanPSMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
-      "VAAAAA+TimesNewRomanPSMT",
-      "WAAAAA+TimesNewRomanPS-BoldMT",
+      "SAAAAA+TimesNewRomanPSMT",
+      "TAAAAA+TimesNewRomanPS-BoldMT",
+      "UAAAAA+TimesNewRomanPSMT",
+      "VAAAAA+TimesNewRomanPS-BoldMT",
+      "WAAAAA+TimesNewRomanPSMT",
       "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+TimesNewRomanPSMT",
-      "ZAAAAA+ArialMT"
+      "YAAAAA+ArialMT",
+      "ZAAAAA+Arial-BoldMT"
     ],
     "lossless_original_background": true
   },
@@ -202,15 +201,15 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 195,
+      "checked_text_script_count": 193,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
         "Times New Roman"
       ],
       "observed_font_use_counts": {
-        "Arial": 83,
-        "Times New Roman": 112
+        "Arial": 80,
+        "Times New Roman": 113
       },
       "passed": true,
       "performed": true,
@@ -234,5 +233,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Print and native full-page renders and enlarged Methods region inspected. Four equal cards have consistent bottom method labels. Both sleepiness conditions and weekly frequency are written in words. Student-group labels are consistent across Methods and the Results heatmap. Eight icon backgrounds and the exchanged lower illustrations are clear of text. The BH-FDR reference is inside the analysis frame with explicit scope. Original assets and all statistical values are retained. No text clipping or character-text overlap."
+  "visual_review": "Print and native full-page renders, enlarged Methods and the heatmap were inspected. The five actual activities are legible inside the second card. The first correlation label is readable and all method footer slots remain aligned. Methods and the heatmap use overall, undergraduate, master and doctor. Original artwork and all statistical values are retained. No text clipping or character-text overlap."
 }

@@ -155,7 +155,7 @@ fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
 ax=fig.add_axes([.31,.08,.53,.69],facecolor='none')
 ax.set(xlim=(0,3),ylim=(4,0),xticks=[.5,1.5,2.5],yticks=[.5,1.5,2.5,3.5],
        xticklabels=['Daily','Before bed','After going\nto bed'],
-       yticklabels=['All students (n = 62)','Undergraduate\nstudents (n = 12)',"Master’s\nstudents (n = 13)",'Doctoral\nstudents (n = 37)'])
+       yticklabels=['overall (n = 62)','undergraduate (n = 12)','master (n = 13)','doctor (n = 37)'])
 ax.xaxis.tick_top();ax.tick_params(axis='both',length=0,pad=8,labelsize=12.5)
 for spine in ax.spines.values():spine.set_visible(False)
 ax.get_yticklabels()[0].set_weight('bold')
