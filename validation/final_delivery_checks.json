@@ -1,12 +1,14 @@
 {
-  "version": "v26 Explicit activity groups, correlation strata and select-then-count workflow",
+  "version": "v27 Consistent method labels, explicit eligibility criteria and adjusted Questionnaire artwork",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
-    "figures_byte_identical": 16,
     "data_and_statistics_unchanged": true,
     "figure2_previous_legend_spacing_retained": true,
-    "accepted_formula_card_preserved": true,
+    "figures_byte_identical": 12,
+    "figure3_scientific_paths_unchanged": true,
+    "figure3_change": "Student group labels only; estimates, colors, cell geometry and statistical tables unchanged",
+    "accepted_formula_content_preserved": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true
   },
@@ -71,7 +73,12 @@
     "conceptual_diagrams_are_not_data_charts": true,
     "activity_selection_groups_explained": true,
     "total_in_bed_phone_duration_specified": true,
-    "between_stage_comparison_explained": true,
+    "student_group_labels": [
+      "All students",
+      "Undergraduate students",
+      "Master\u2019s students",
+      "Doctoral students"
+    ],
     "adjusted_model_covariates_in_notes": [
       "stress",
       "evening caffeine",
@@ -80,17 +87,31 @@
     "daytime_sleepiness_group_definition": "At least 7 hours and very/fairly good self-rated sleep",
     "proportion_uncertainty": "Wilson 95% CI",
     "multiple_testing": "BH-FDR",
-    "methods_label_size_pt_range": [
-      20.5,
-      23
+    "aligned_method_label_size_pt": 22,
+    "method_label_offsets_from_card_bottom_mm": 12,
+    "identical_card_sizes_mm": [
+      154,
+      67
     ],
     "questionnaire_label_size_pt": 22.5,
     "motivation_font_size_pt": 36,
+    "questionnaire_icon_backgrounds": 8,
+    "questionnaire_frame_size_mm": [
+      133,
+      137
+    ],
+    "multiple_testing_note_location": "Inside analysis frame above the four cards, scoped to correlation and activity tests",
+    "sleepiness_criteria_use_words": true,
     "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn",
     "results_captions_unchanged": true,
     "original_title_unchanged": true,
-    "methods_mascot_height_mm": 50,
+    "methods_mascot_heights_mm": {
+      "presenter_lower_left": 60,
+      "questionnaire_lower_middle": 56,
+      "laptop_upper_right": 50
+    },
+    "lower_method_mascots_exchanged": true,
     "preparation_stage_removed": true
   },
   "print_pdf": {
@@ -110,7 +131,7 @@
       "BZIVMZ+TimesNewRomanPSMT",
       "CBEKKC+ArialMT",
       "DNEBWY+ArialMT",
-      "FAXMOP+Arial-BoldMT",
+      "EYZZII+Arial-BoldMT",
       "GITJYP+ArialMT",
       "GTKQZL+ArialMT",
       "HJGOKO+ArialMT",
@@ -135,37 +156,34 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "ABAAAA+TimesNewRomanPSMT",
+      "ABAAAA+Arial-BoldMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+TimesNewRomanPSMT",
+      "BBAAAA+Arial-BoldMT",
       "CAAAAA+TimesNewRomanPSMT",
       "CBAAAA+ArialMT",
       "DAAAAA+TimesNewRomanPSMT",
-      "DBAAAA+Arial-BoldMT",
       "EAAAAA+TimesNewRomanPSMT",
-      "EBAAAA+Arial-BoldMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
-      "FBAAAA+ArialMT",
       "GAAAAA+TimesNewRomanPSMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
       "JAAAAA+TimesNewRomanPS-BoldMT",
       "KAAAAA+TimesNewRomanPSMT",
-      "LAAAAA+TimesNewRomanPS-BoldMT",
+      "LAAAAA+TimesNewRomanPSMT",
       "MAAAAA+TimesNewRomanPS-BoldMT",
-      "NAAAAA+TimesNewRomanPSMT",
+      "NAAAAA+TimesNewRomanPS-BoldMT",
       "OAAAAA+TimesNewRomanPS-BoldMT",
       "PAAAAA+TimesNewRomanPSMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
-      "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPSMT",
-      "VAAAAA+TimesNewRomanPS-BoldMT",
-      "WAAAAA+TimesNewRomanPSMT",
-      "XAAAAA+TimesNewRomanPS-BoldMT",
+      "SAAAAA+TimesNewRomanPS-BoldMT",
+      "TAAAAA+TimesNewRomanPSMT",
+      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "VAAAAA+TimesNewRomanPSMT",
+      "WAAAAA+TimesNewRomanPS-BoldMT",
+      "XAAAAA+TimesNewRomanPSMT",
       "YAAAAA+TimesNewRomanPSMT",
-      "ZAAAAA+TimesNewRomanPS-BoldMT"
+      "ZAAAAA+ArialMT"
     ],
     "lossless_original_background": true
   },
@@ -184,15 +202,15 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 189,
+      "checked_text_script_count": 195,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
         "Times New Roman"
       ],
       "observed_font_use_counts": {
-        "Arial": 80,
-        "Times New Roman": 109
+        "Arial": 83,
+        "Times New Roman": 112
       },
       "passed": true,
       "performed": true,
@@ -216,5 +234,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Print and native full-page renders and enlarged Methods region inspected. The accepted formula card is unchanged. Checkbox-defined activity groups converge on the phone-time comparison; four explicitly labelled strata identify the correlation analyses; select-then-count labels identify the sleepiness denominator and numerator. All other content and original artwork retained. No text clipping or character-text overlap."
+  "visual_review": "Print and native full-page renders and enlarged Methods region inspected. Four equal cards have consistent bottom method labels. Both sleepiness conditions and weekly frequency are written in words. Student-group labels are consistent across Methods and the Results heatmap. Eight icon backgrounds and the exchanged lower illustrations are clear of text. The BH-FDR reference is inside the analysis frame with explicit scope. Original assets and all statistical values are retained. No text clipping or character-text overlap."
 }

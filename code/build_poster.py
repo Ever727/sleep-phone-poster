@@ -96,9 +96,9 @@ mascot('whale_girl_phone.png',x=796,y=92,w=94)
 mascot('whale_girl_reader.png',x=49,y=344,h=97)
 mascot('whale_girl_sleep.png',x=455,y=822,w=140)
 mascot('whale_girl_insight.png',x=809,y=829,h=94,role='insight')
-mascot('whale_girl_questionnaire.png',x=365,y=333,h=50,role='methods')
+mascot('whale_girl_questionnaire.png',cx=694,y=361,h=56,role='methods')
 mascot('whale_girl_data.png',x=847,y=207,h=50,role='methods')
-mascot('whale_girl_analysis.png',cx=694,y=361,h=50,role='methods')
+mascot('whale_girl_analysis.png',x=360,y=333,h=60,role='methods')
 
 section('intro','Motivation',180,179)
 section('methods','Methods',615,179)
@@ -113,32 +113,35 @@ bullets('Motivation body',[
 ],42,219,282,122,size=36,gap=12)
 
 # Questionnaire dimensions lead into four explicit analysis topics.
-for x,w,title in [(374,133,'Questionnaire'),(527,333,'Research dimensions')]:
-    geom('Method stage frame '+title,'roundRect',x,215,w,150,
+for x,w,h,title in [(374,133,137,'Questionnaire'),(527,333,159,'Research dimensions')]:
+    geom('Method stage frame '+title,'roundRect',x,207,w,h,
          None,BLUE,1.05,dash='dash',radius=11)
-item('Method step Questionnaire','Questionnaire',380,222,121,32,True,NAVY,'ctr',manual=True)
+item('Method step Questionnaire','Questionnaire',380,214,121,34,True,NAVY,'ctr',manual=True)
 arrow_path=[('M',0,30),('L',58,30),('L',58,0),('L',100,50),
             ('L',58,100),('L',58,70),('L',0,70),('Z',)]
-geom('Methods workflow arrow 1','path',510,278,14,13,BLUE,None,0,path=arrow_path)
+geom('Methods workflow arrow 1','path',510,274,14,13,BLUE,None,0,path=arrow_path)
 
 CARTOONS=[]
 def cartoon(name,kind,cx,cy,scale=1):
     CARTOONS.append(dict(name=name,kind=kind,cx=cx,cy=cy,scale=scale))
     cartoon_icon(geom,line,'Method cartoon '+name,kind,cx,cy,scale)
 
-for cx,cy,kind,label in [
- (392,253,'phone','Phone\nuse'),(424,253,'activity','Activities'),
- (456,253,'bed','Sleep\ntiming'),(488,253,'quality','Quality'),
- (392,298,'stress','Stress'),(424,298,'caffeine','Caffeine'),
- (456,298,'latework','Late\nwork'),(488,298,'sleepiness','Sleepiness')]:
+for cx,cy,kind,label,background in [
+ (392,245,'phone','Phone\nuse','#E8F1FB'),(424,245,'activity','Activities','#E5F3EE'),
+ (456,245,'bed','Sleep\ntiming','#E8F1FB'),(488,245,'quality','Quality','#F7EDE1'),
+ (392,296,'stress','Stress','#EEE9F6'),(424,296,'caffeine','Caffeine','#F7EDE1'),
+ (456,296,'latework','Late\nwork','#E5F3EE'),(488,296,'sleepiness','Sleepiness','#EEE9F6')]:
+    geom('Method questionnaire icon background '+kind,'ellipse',cx-14,cy-14,28,28,background,'#9DB5C7',.3,.95)
     cartoon(label.replace('\n',' '),kind,cx,cy,1.15)
     item('Method measure '+label.replace('\n',' '),label,cx-17.5,cy+12.5,35,22.5,False,INK,'ctr',manual=True)
 
+geom('Method multiple testing banner','roundRect',535,209,316,10,'#EEF4FA',None,0,.94,radius=3)
+item('Method multiple testing','Correlation and activity tests: BH-FDR correction [3]',539,209,308,21.5,False,INK,'ctr',manual=True,h=10,vcenter=True)
 panels=[
- (535,220,154,69,'Sleep duration estimates','clock','#E8F1FB','#6C91B8'),
- (697,220,154,69,'Bedtime activities','activity','#E5F3EE','#6D9F8F'),
- (535,292,154,60,'Phone use and sleep quality','context','#F7EDE1','#BD986B'),
- (697,292,154,60,'Daytime sleepiness','sleepiness','#EEE9F6','#9A87B6')]
+ (535,221,154,67,'Sleep duration estimates','clock','#E8F1FB','#6C91B8'),
+ (697,221,154,67,'Bedtime activities','activity','#E5F3EE','#6D9F8F'),
+ (535,292,154,67,'Phone use and sleep quality','context','#F7EDE1','#BD986B'),
+ (697,292,154,67,'Daytime sleepiness','sleepiness','#EEE9F6','#9A87B6')]
 for x,y,w,h,title,kind,fc,sc in panels:
     geom('Method analysis panel '+title,'roundRect',x,y,w,h,fc,sc,.45,.93,radius=6)
     cartoon('analysis '+title,kind,x+11,y+10,.85)
@@ -147,58 +150,65 @@ for x,y,w,h,title,kind,fc,sc in panels:
 # The equation is compiled with LaTeX and imported as vector paths in PowerPoint.
 # Its semantic source remains editable in latex/Methods_Sleep_Formula.tex.
 formula_info=json.loads((ROOT/'validation/methods_equation.json').read_text())
-METHOD_FORMULA=dict(stem='Methods_Sleep_Formula',x=562,y=236,w=100,
+METHOD_FORMULA=dict(stem='Methods_Sleep_Formula',x=562,y=237,w=100,
                     h=100*formula_info['height_mm']/formula_info['width_mm'])
 for cx,kind,var,label in [(563,'bed','T','Bed → rise'),
                           (612,'clock','L','Sleep latency'),
                           (661,'phone','P','Phone in bed')]:
-    cartoon('formula '+var,kind,cx-5,260.5,.55)
-    item('Method formula variable '+var,var,cx+2,255.6,10,23,True,NAVY,'ctr',manual=True)
-    item('Method formula label '+var,label,cx-23,266.2,46,21.5,False,INK,'ctr',manual=True)
-item('Method formula analysis','**Spearman:** D versus sleep quality',541,276,142,22,False,INK,'ctr',manual=True)
+    cartoon('formula '+var,kind,cx-5,261.5,.55)
+    item('Method formula variable '+var,var,cx+2,256.6,10,23,True,NAVY,'ctr',manual=True)
+    item('Method formula label '+var,label,cx-23,267.2,46,21.5,False,INK,'ctr',manual=True)
 
 # A checkbox answer defines each comparison group. Brackets bring both groups
 # into one comparison of total in-bed phone time, not time spent on the activity.
-item('Method activity scope','Repeat for each activity',703,237,142,21.5,False,INK,'ctr',manual=True)
+item('Method activity scope','Repeat for each activity',703,236,142,21.5,False,INK,'ctr',manual=True)
 for x,label,selected in [(703,'Selected',True),(777,'Not selected',False)]:
-    geom('Method activity group '+label,'roundRect',x,247,68,15,
+    geom('Method activity group '+label,'roundRect',x,246,68,14,
          '#F5FBF8' if selected else '#F7F8F9','#83AA9C',.35,radius=3)
-    geom('Method activity checkbox '+label,'roundRect',x+4,251,7,7,
+    geom('Method activity checkbox '+label,'roundRect',x+4,249.5,7,7,
          '#A5D5CE' if selected else '#FFFFFF',BLUE,.4,radius=1.5)
     if selected:
-        geom('Method activity check mark','path',x+5.4,252.3,4.6,4.2,None,BLUE,.65,
+        geom('Method activity check mark','path',x+5.4,250.8,4.6,4.2,None,BLUE,.65,
              path=[('M',0,50),('L',35,90),('L',100,0)])
-    item('Method activity '+label,label,x+14,247,51,22.5,True,INK,'ctr',manual=True,h=15,vcenter=True)
-line('Method activity selected branch',737,262,737,266,'#6D9F8F',.5)
-line('Method activity unselected branch',811,262,811,266,'#6D9F8F',.5)
-line('Method activity shared comparison',737,266,811,266,'#6D9F8F',.5)
-geom('Method activity comparison pointer','path',772,266,4,3,'#6D9F8F',None,0,
+    item('Method activity '+label,label,x+14,246,51,22.5,True,INK,'ctr',manual=True,h=14,vcenter=True)
+line('Method activity selected branch',737,260,737,263,'#6D9F8F',.5)
+line('Method activity unselected branch',811,260,811,263,'#6D9F8F',.5)
+line('Method activity shared comparison',737,263,811,263,'#6D9F8F',.5)
+geom('Method activity comparison pointer','path',772,263,4,3,'#6D9F8F',None,0,
      path=[('M',0,0),('L',100,0),('L',50,100),('Z',)])
-item('Method activity comparison','Compare total in-bed phone time.',703,269,142,22.5,False,INK,'ctr',manual=True)
-item('Method activity test','**Mann–Whitney U test**',703,279,142,21.5,False,INK,'ctr',manual=True)
+item('Method activity comparison','Compare total in-bed phone time.',703,266,142,22.5,False,INK,'ctr',manual=True)
 
 # Explicit strata say who contributes to each correlation. No unlabelled
 # person-to-moon arrow is needed to explain the association being calculated.
-item('Method association scope','Calculate Spearman correlations for:',541,308,142,21.5,False,INK,'ctr',manual=True)
-for x,y,label,fc in [(541,320,'All students','#E6EDF4'),
-                     (615,320,'Undergraduates','#F2E2CC'),
-                     (541,331,'Master’s','#F2E2CC'),
-                     (615,331,'Doctoral','#F2E2CC')]:
-    geom('Method association stratum '+label,'roundRect',x,y,68,10,fc,'#C3A482',.3,radius=2.5)
-    item('Method association group '+label,label,x+1,y,66,21.5,False,INK,'ctr',manual=True,h=10,vcenter=True)
-item('Method association comparison','Test whether associations differ by stage.',541,342,142,21,False,INK,'ctr',manual=True)
+geom('Method association stratum All students','roundRect',541,307,142,11,'#E6EDF4','#C3A482',.3,radius=2.5)
+item('Method association group All students','All students',542,307,140,22,False,INK,'ctr',manual=True,h=11,vcenter=True)
+line('Method association overall stem',612,318,612,321,'#BD986B',.45)
+line('Method association stage branch',568,321,663,321,'#BD986B',.45)
+for x,w,label in [(541,54,'Undergraduate\nstudents'),(599,40,'Master’s\nstudents'),(643,40,'Doctoral\nstudents')]:
+    line('Method association link '+label.replace('\n',' '),x+w/2,321,x+w/2,323,'#BD986B',.45)
+    geom('Method association stratum '+label.replace('\n',' '),'roundRect',x,323,w,20,'#F2E2CC','#C3A482',.3,radius=2.5)
+    item('Method association group '+label.replace('\n',' '),label,x+1,323,w-2,21.5,False,INK,'ctr',manual=True,h=20,vcenter=True)
 
 # The denominator is defined first. The next operation counts weekly sleepiness
 # inside that group; this is a descriptive workflow rather than a causal arrow.
-geom('Method sleepiness subgroup','roundRect',703,309,80,30,'#F5F1FA','#B5A4CA',.35,radius=3)
-item('Method sleepiness select','Select students with:',705,309,76,21,True,INK,'ctr',manual=True)
-item('Method sleepiness duration','≥7 h sleep and',705,319,76,22.5,False,INK,'ctr',manual=True)
-item('Method sleepiness quality','very/fairly good quality',705,329,76,20.5,False,INK,'ctr',manual=True)
-geom('Method sleepiness count arrow','path',785,321,10,6,'#9A87B6',None,0,path=arrow_path)
-geom('Method sleepiness count box','roundRect',798,309,47,30,'#F5F1FA','#B5A4CA',.35,radius=3)
-item('Method sleepiness count','Count those\nsleepy\n≥1/week',799,309,45,21.5,True,INK,'ctr',manual=True,h=30,vcenter=True)
-item('Method sleepiness test','Proportion within this group + 95% CI',703,341,142,21.5,False,INK,'ctr',manual=True)
-item('Method multiple testing','Tests: BH-FDR correction [3]',730,354,121,21.5,False,INK,'r',manual=True)
+for yy,topic,criterion in [(307,'Sleep duration','At least 7 hours'),
+                           (327,'Sleep quality','Very good or fairly good')]:
+    geom('Method sleepiness criterion '+topic,'roundRect',703,yy,90,18,'#F5F1FA','#B5A4CA',.35,radius=3)
+    item('Method sleepiness '+topic,'**'+topic+'**\n'+criterion,705,yy,86,21.5,False,INK,'ctr',manual=True,h=18,vcenter=True)
+geom('Method sleepiness condition bracket','path',795,316,4,20,None,'#9A87B6',.45,
+     path=[('M',0,0),('L',50,0),('L',50,100),('L',0,100),('M',50,50),('L',100,50)])
+geom('Method sleepiness count arrow','path',798,323,3,6,'#9A87B6',None,0,path=arrow_path)
+geom('Method sleepiness count box','roundRect',802,307,43,38,'#F5F1FA','#B5A4CA',.35,radius=3)
+item('Method sleepiness count','Count those\nsleepy\nat least\nweekly',803,307,41,21.5,True,INK,'ctr',manual=True,h=38,vcenter=True)
+
+# A common footer slot makes the statistical method easy to find in every card.
+METHOD_LABELS=[]
+for panel,method in zip(panels,[
+    'Spearman: D versus sleep quality','Mann–Whitney U test',
+    'Spearman correlation; interaction test','Proportion (Wilson 95% CI)']):
+    x,y,w,h,title,*_=panel
+    v=item('Method statistic '+title,method,x+6,y+h-12,w-12,22,True,INK,'ctr',manual=True)
+    METHOD_LABELS.append(v['name'])
 
 # Four unnumbered figure + caption units within the original phone.
 figures=[
@@ -450,7 +460,7 @@ for art in MASCOTS:
     tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={art['x']}mm,yshift=-{art['y']}mm]current page.north west) {{\\includegraphics[width={art['w']}mm,height={art['h']}mm]{{../assets/{art['asset']}}}}};")
 tex.extend([r'\end{tikzpicture}',r'\end{document}'])
 (ROOT/'latex/poster.tex').write_text('\n'.join(tex))
-(ROOT/'analysis/layout.json').write_text(json.dumps(dict(canvas_mm=[W,H],title=TITLE,text=items,geometries=geometries,headers=header_specs,figures=figures,formula=METHOD_FORMULA,cartoons=CARTOONS,logo=LOGO,mascots=MASCOTS),ensure_ascii=False,indent=2))
+(ROOT/'analysis/layout.json').write_text(json.dumps(dict(canvas_mm=[W,H],title=TITLE,text=items,geometries=geometries,headers=header_specs,figures=figures,formula=METHOD_FORMULA,method_labels=METHOD_LABELS,cartoons=CARTOONS,logo=LOGO,mascots=MASCOTS),ensure_ascii=False,indent=2))
 visible='\n'.join(n.text or '' for n in slide.findall('.//a:t',NS))
 for forbidden in ['limitation','figshare','mendeley','course project','key message','references','introduction']:
     assert forbidden not in visible.lower(),forbidden
@@ -466,7 +476,12 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=36,contact='cy-huang22@mails.tsinghua.edu.cn',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams',
              methods_formula='LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation',
-             methods_grouping='Questionnaire panel plus four illustrated analysis cards, each with short method labels')
+             methods_grouping='Four equal 154 by 67 mm analysis cards; 22 pt centered method labels in identical bottom slots',
+             methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
+             questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,137],
+             study_stage_labels=['All students','Undergraduate students','Master’s students','Doctoral students'],
+             multiple_testing_note='Inside the top of the analysis frame; explicitly scoped to correlation and activity tests',
+             sleepiness_criteria=['At least 7 hours of sleep','Very good or fairly good sleep quality'])
 (ROOT/'validation/native_editability.json').write_text(json.dumps(audit,indent=2))
 print(out)
 print('Editable elements:',COUNT)

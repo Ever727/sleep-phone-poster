@@ -1,10 +1,12 @@
 {
   "inputs_byte_identical": 8,
   "tables_byte_identical": 10,
-  "figures_byte_identical": 16,
   "data_and_statistics_unchanged": true,
   "figure2_previous_legend_spacing_retained": true,
-  "accepted_formula_card_preserved": true,
+  "figures_byte_identical": 12,
+  "figure3_scientific_paths_unchanged": true,
+  "figure3_change": "Student group labels only; estimates, colors, cell geometry and statistical tables unchanged",
+  "accepted_formula_content_preserved": true,
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": true
 }
