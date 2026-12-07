@@ -1,5 +1,5 @@
 {
-  "version": "v40 Declarative Motivation and consistent bold-heading color",
+  "version": "v41 Broader Problem, deeper Discussion and Insight heading punctuation",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 11,
@@ -58,7 +58,9 @@
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true,
     "bold_subheading_color": "#203B5D",
-    "motivation_questions_replaced_by_statements": true,
+    "motivation_broader_problem_statement": true,
+    "discussion_interpretations_are_hypotheses_not_new_results": true,
+    "insight_heading_terminal_periods_removed": 3,
     "positive_D_by_quality": {
       "good": [
         36,
@@ -223,8 +225,12 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v39": [
+    "changed_visible_text_items_from_v40": [
       "Motivation body",
+      "Discussion text Phone use in context",
+      "Discussion text What students did on their phones",
+      "Discussion text Reconstructing the night",
+      "Discussion text Daytime alertness adds a dimension",
       "Insight heading Phone duration alone gives\nan incomplete picture.",
       "Insight heading Consistent time reports support\nclearer interpretation.",
       "Insight heading Sleep health extends into the day."
@@ -233,8 +239,8 @@
       "bullets": 0,
       "paragraphs": 2,
       "font_size_pt": 41,
-      "declarative_problem_covers_four_dimensions": true,
-      "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Problem. In Tsinghua students, phone\u2013sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification."
+      "broader_declarative_research_problem": true,
+      "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Problem. For Tsinghua students, the role of bedtime phone use in sleep health remains unclear. A focus on duration alone may miss the wider context of daily routines and how students feel during the day."
     },
     "contact_group1_retained": true,
     "interaction_clause_removed_from_methods": true,
@@ -350,7 +356,9 @@
     "allowed_icon_change": "translation only"
   },
   "content": {
-    "discussion_headings_and_paragraphs_unchanged": 8,
+    "discussion_headings_unchanged": 4,
+    "discussion_paragraphs_revised": 4,
+    "insight_heading_terminal_periods_removed": 3,
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
@@ -646,5 +654,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: final LaTeX Motivation/Methods and lower-section crops plus full LibreOffice render inspected. Background and Problem remain at 41 pt in their original frame; Problem uses declarative statements. All Insight subheadings match Discussion navy. No changes to other geometry, characters or scientific figures."
+  "visual_review": "Passed: full print preview, Motivation/Methods and Discussion/Insight detail crops, and full native PowerPoint export inspected. New prose fits; no clipping, overlaps or separator collisions."
 }

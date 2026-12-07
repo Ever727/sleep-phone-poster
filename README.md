@@ -6,9 +6,9 @@
 
 Contact: **cy-huang22@mails.tsinghua.edu.cn** · **Group 1**
 
-Declarative Motivation and consistent heading color, 7 December 2026.
+Broader research Problem and deeper Discussion, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. Motivation now uses **Background and Problem**, with declarative research problems instead of consecutive questions, at the same **41 pt** size. The three Key Insight subheadings use **#203B5D**, matching Discussion. The preceding character placements, all font sizes, line wrapping outside Motivation, dividers, four figures and captions are retained. All eight analytical inputs and eleven statistical tables remain unchanged from v39.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The **Problem** now motivates a broader view of bedtime phone use and sleep health, without listing the Methods topics. **Discussion** develops possible explanations and useful next observations: study demands as a shared influence, activity stopping points, recall and perceived rest, and sleep health across day and night. These are proposed interpretations, not newly tested mechanisms. Terminal periods have been removed from the three **Key Insight** subheadings. All font sizes, frame geometry, character placements, four figures and captions are retained. All eight analytical inputs and eleven statistical tables remain unchanged from v40.
 
 ## Deliverables
 
@@ -29,9 +29,21 @@ This poster presents the **62-response student survey only** on the supplied **9
 
 **Background.** Bedtime phone use is linked to **poorer sleep quality** [1]. Its timing and activities may also matter.
 
-**Problem.** In **Tsinghua students**, phone–sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification.
+**Problem.** For **Tsinghua students**, the role of bedtime phone use in sleep health remains unclear. A focus on duration alone may miss the wider context of daily routines and how students feel during the day.
 
 [Motivation and Methods detail](delivery/Motivation_Methods_Detail.png) shows the declarative, unbulleted Motivation and unchanged Methods in the original regions.
+
+## Discussion wording
+
+**Phone use in context.** The weak overall association may reflect mixed patterns of use. Study demands could shape both phone use and sleep, making phone duration a marker of broader routines.
+
+**Activities give context.** Activity purpose and stopping points may shape whether phone use delays sleep. Future work could track intended sleep times and when phone use ends.
+
+**Interpreting the sleep estimates.** D may reflect recall and perceived rest because both estimates use self-reports. Diaries and objective monitoring could help separate perception from sleep timing.
+
+**Sleep beyond the night.** Good sleep ratings can coexist with daytime sleepiness. Sleep timing and daily demands may contribute, so sleep health should be assessed across day and night [2].
+
+The mechanistic explanations above are hypotheses motivated by the patterns, not causal findings. Reference [2] supports the multidimensional framing of sleep health. No new analyses have been added.
 
 ## Reading the Results
 

@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — DECLARATIVE MOTIVATION AND UNIFIED HEADING COLOR, 2026-12-07
+DESIGN AND SOURCE RECORD — BROADER PROBLEM AND DEEPER DISCUSSION, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -28,7 +28,7 @@ The four figures retain their unified blue, neutral and muted tan palette.
 Print PDF embeds the used fonts. Editable PPTX needs these fonts installed.
 
 Content structure
-Motivation replaces Introduction. It contains Background and Problem as two unbulleted paragraphs, with no Approach or Findings paragraph. Problem uses connected statements, not a succession of questions. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
+Motivation replaces Introduction. It contains Background and Problem as two unbulleted paragraphs, with no Approach or Findings paragraph. Problem uses connected statements about the role of bedtime phone use in sleep health and the wider context of daily routines. It does not list the four Methods topics. The empirical focus remains the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
 Methods uses a compact questionnaire panel and one expanded analysis panel, with
 four colored rounded sections inside the latter. One bold right arrow connects
 the questionnaire to the analysis topics. The original outer module is preserved.
@@ -69,16 +69,17 @@ at Results upper center (66 mm). All original alpha channels are preserved.
 Routine data organization no longer occupies a separate stage. The supplied
 Methods PDF is a proposal; final n=62 and actual wording are used. No standard
 PSQI total or completed external-data analysis is claimed.
-Motivation uses two unbulleted paragraphs at 41 pt; Problem covers study stage,
-activity, sleep estimates and daytime sleepiness in declarative prose. Its
+Motivation uses two unbulleted paragraphs at 41 pt; Problem addresses sleep
+health and everyday context beyond duration in declarative prose. Its
 text starts at y = 203 mm and remains above the reader illustration within the
 original module. The line spacing is unchanged and the paragraph gap is 6 mm.
 The user-provided contact email is followed by a middle dot and bold Group 1, at 32 pt.
 Results contains four unnumbered plots with continuous short scientific captions,
 each beginning with a bold topic phrase rather than a separate headline.
-Discussion revises the team member’s four topics into concise interpretations of
-study context, activity purpose, two self-reported sleep estimates and daytime sleepiness.
-Key Insight presents three short implications: look beyond phone duration; clarify
+Discussion develops the four topics into explanations and next research steps.
+Possible shared study demands, activity stopping points and recall processes are
+framed as hypotheses. The day-and-night assessment rationale is supported by [2].
+Key Insight subheadings have no terminal periods. They present three short implications: look beyond phone duration; clarify
 the nightly timeline; and consider sleep health across day and night. Both use
 large typography: Discussion 40 pt subheadings / 37 pt prose; Key Insight 42 pt /
 40 pt. Its wider 215 mm text area uses two natural lines per explanation. A subtle
@@ -122,7 +123,7 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition v39, including all eight inputs and eleven tables. All sixteen
+prior edition v40, including all eight inputs and eleven tables. All sixteen
 independent figure files and all four captions remain byte-for-byte identical.
 The D figure retains the accepted legend/equation/bars order and raised axis title.
 Figure labels are clearer, while the 6.1875 mm downward legend adjustment in Figure 2 remains. Eighty-four original
@@ -144,7 +145,7 @@ Publication destination
 The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
-Historical revision notes (superseded where v40 specifies a change)
+Historical revision notes (superseded where v41 specifies a change)
 v35 removes “test stage interactions” from the first Methods sentence. Motivation
 contains Background and Question only; Approach is removed. The expanded text
 is 40 pt instead of 36 pt. Section boundaries, all decorations, formula/icons,
@@ -197,9 +198,19 @@ paired pale/dark row separators provide hierarchy without additional boxes.
 All four other character placements, original module geometry, Motivation, Methods,
 plot files, captions and all numerical results remain unchanged.
 
-Current revision v40
+Historical revision v40
 Motivation retains its Background paragraph and replaces Question with Problem.
 Two connected statements identify the four research dimensions without question marks.
 Its 41 pt type, frame, eight total text lines and emphasis remain consistent.
 All three Key Insight subheadings change from #355C7D to #203B5D, matching Discussion.
 No character position, shape geometry, font size, plot, caption or statistical value changes.
+
+Current revision v41
+Problem broadens from a Methods outline to the role of bedtime phone use in
+sleep health and the context of daily routines. Background is unchanged.
+Discussion has four revised four-line paragraphs at 37 pt, with the same 40 pt
+headings. They discuss possible explanations, measurement interpretation and
+next observations; no new causal inference or subgroup-significance claim is made.
+The three Key Insight headings lose only their final periods. Navy color, 42 pt
+heading size and 40 pt body size are preserved. All geometry, characters, Results
+captions, sixteen figure files, eight analytical inputs and eleven tables stay unchanged.

@@ -109,7 +109,7 @@ section('conclusion','Key Insight',748,900)
 
 bullets('Motivation body',[
     '**Background.** Bedtime phone use is linked to **poorer sleep quality** [1]. Its timing and activities may also matter.',
-    '**Problem.** In **Tsinghua students**, phone–sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification.'
+    '**Problem.** For **Tsinghua students**, the role of bedtime phone use in sleep health remains unclear. A focus on duration alone may miss the wider context of daily routines and how students feel during the day.'
 ],42,203,282,139,size=41,gap=6,markers=False)
 
 # Questionnaire dimensions lead into four explicit analysis topics.
@@ -240,13 +240,13 @@ for top,bottom in [(456,625),(641,817)]:
 # Keep the original editable object IDs while revising the visible copy.
 for x,y,key,title,body in [
  (50,929,'Phone use in context','Phone use in context',
-  'Overall correlations were weak while subgroup directions differed. Daily routines and reasons for phone use may help explain variation across study stages.'),
+  'The weak overall association may reflect mixed patterns of use. Study demands could shape both phone use and sleep, making phone duration a marker of broader routines.'),
  (325,929,'What students did on their phones','Activities give context',
-  'Video, study/work and reading/browsing accompanied longer use in bed. Recording activities helps distinguish different purposes within total phone time.'),
+  'Activity purpose and stopping points may shape whether phone use delays sleep. Future work could track intended sleep times and when phone use ends.'),
  (50,1024,'Reconstructing the night','Interpreting the sleep estimates',
-  'Positive D was more common with good sleep quality. Both estimates rely on self-reports. A nightly diary could clarify time in bed, phone use and sleep.'),
+  'D may reflect recall and perceived rest because both estimates use self-reports. Diaries and objective monitoring could help separate perception from sleep timing.'),
  (325,1024,'Daytime alertness adds a dimension','Sleep beyond the night',
-  'Weekly sleepiness occurred with good quality and at least seven hours of sleep. Nighttime sleep and daytime sleepiness provide complementary information [2].')]:
+  'Good sleep ratings can coexist with daytime sleepiness. Sleep timing and daily demands may contribute, so sleep health should be assessed across day and night [2].')]:
     item('Discussion heading '+key,title,x,y,245,40,True,NAVY,maxh=18)
     item('Discussion text '+key,body,x,y+23,245,37,False,INK,maxh=62)
 
@@ -257,11 +257,11 @@ def prose_divider(name,x,y,w):
 prose_divider('Discussion row divider',50,1018,520)
 
 for insight_y,key,title,body in [
- (930,'Phone duration alone gives\nan incomplete picture.','Look beyond phone duration.',
+ (930,'Phone duration alone gives\nan incomplete picture.','Look beyond phone duration',
   'Interpret phone use alongside its purpose, timing and study context.'),
- (992,'Consistent time reports support\nclearer interpretation.','Clarify the nightly timeline.',
+ (992,'Consistent time reports support\nclearer interpretation.','Clarify the nightly timeline',
   'Record time in bed and separate phone use from time asleep.'),
- (1054,'Sleep health extends into the day.','Include daytime sleepiness.',
+ (1054,'Sleep health extends into the day.','Include daytime sleepiness',
   'Assess it alongside sleep duration and perceived sleep quality [2].')]:
     head=item('Insight heading '+key,title,641,insight_y,215,42,True,NAVY,maxh=20)
     para=item('Insight text '+key,body,641,insight_y+head['h']+3,215,40,False,INK,maxh=35)
@@ -490,7 +490,7 @@ audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pic
              methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Former Methods poses: laptop at Motivation upper left (68 mm), presenter at Discussion upper left (77 mm), questionnaire at Results upper center (66 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Declarative Motivation with Background and Problem; Key Insight bold headings match Discussion navy; all font sizes, geometry, characters and figures retained',
+             spacing_revision='Broader declarative Problem; Discussion develops possible mechanisms and next research steps; terminal periods removed from three Key Insight headings; all font sizes, geometry, characters and figures retained',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Read/browse','Socialize/chat','Play games'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',

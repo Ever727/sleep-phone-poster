@@ -428,7 +428,7 @@
     {
       "name": "Discussion text Phone use in context",
       "size_pt": 37.0,
-      "max_width_mm": 228.7462594618056,
+      "max_width_mm": 233.8013555555555,
       "box_width_mm": 245,
       "height_mm": 60.476444444444446
     },
@@ -442,7 +442,7 @@
     {
       "name": "Discussion text What students did on their phones",
       "size_pt": 37.0,
-      "max_width_mm": 236.38213446180555,
+      "max_width_mm": 235.6417972222222,
       "box_width_mm": 245,
       "height_mm": 60.476444444444446
     },
@@ -456,7 +456,7 @@
     {
       "name": "Discussion text Reconstructing the night",
       "size_pt": 37.0,
-      "max_width_mm": 215.30924053819444,
+      "max_width_mm": 230.21184166666666,
       "box_width_mm": 245,
       "height_mm": 60.476444444444446
     },
@@ -470,14 +470,14 @@
     {
       "name": "Discussion text Daytime alertness adds a dimension",
       "size_pt": 37.0,
-      "max_width_mm": 210.98510000000002,
+      "max_width_mm": 231.29522222222218,
       "box_width_mm": 245,
       "height_mm": 60.476444444444446
     },
     {
       "name": "Insight heading Phone duration alone gives\nan incomplete picture.",
       "size_pt": 42.0,
-      "max_width_mm": 187.72716666666668,
+      "max_width_mm": 184.023,
       "box_width_mm": 215,
       "height_mm": 18.59466666666667
     },
@@ -491,7 +491,7 @@
     {
       "name": "Insight heading Consistent time reports support\nclearer interpretation.",
       "size_pt": 42.0,
-      "max_width_mm": 175.32561666666663,
+      "max_width_mm": 171.62144999999998,
       "box_width_mm": 215,
       "height_mm": 18.59466666666667
     },
@@ -505,7 +505,7 @@
     {
       "name": "Insight heading Sleep health extends into the day.",
       "size_pt": 42.0,
-      "max_width_mm": 171.63626666666664,
+      "max_width_mm": 167.93209999999996,
       "box_width_mm": 215,
       "height_mm": 18.59466666666667
     },
@@ -544,7 +544,7 @@
     133,
     126
   ],
-  "spacing_revision": "Declarative Motivation with Background and Problem; Key Insight bold headings match Discussion navy; all font sizes, geometry, characters and figures retained",
+  "spacing_revision": "Broader declarative Problem; Discussion develops possible mechanisms and next research steps; terminal periods removed from three Key Insight headings; all font sizes, geometry, characters and figures retained",
   "study_stage_labels": [
     "overall",
     "undergraduate",

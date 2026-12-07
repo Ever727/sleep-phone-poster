@@ -56,7 +56,9 @@
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": true,
   "bold_subheading_color": "#203B5D",
-  "motivation_questions_replaced_by_statements": true,
+  "motivation_broader_problem_statement": true,
+  "discussion_interpretations_are_hypotheses_not_new_results": true,
+  "insight_heading_terminal_periods_removed": 3,
   "positive_D_by_quality": {
     "good": [
       36,
@@ -221,8 +223,12 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v39": [
+  "changed_visible_text_items_from_v40": [
     "Motivation body",
+    "Discussion text Phone use in context",
+    "Discussion text What students did on their phones",
+    "Discussion text Reconstructing the night",
+    "Discussion text Daytime alertness adds a dimension",
     "Insight heading Phone duration alone gives\nan incomplete picture.",
     "Insight heading Consistent time reports support\nclearer interpretation.",
     "Insight heading Sleep health extends into the day."
@@ -231,8 +237,8 @@
     "bullets": 0,
     "paragraphs": 2,
     "font_size_pt": 41,
-    "declarative_problem_covers_four_dimensions": true,
-    "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Problem. In Tsinghua students, phone\u2013sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification."
+    "broader_declarative_research_problem": true,
+    "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Problem. For Tsinghua students, the role of bedtime phone use in sleep health remains unclear. A focus on duration alone may miss the wider context of daily routines and how students feel during the day."
   },
   "contact_group1_retained": true,
   "interaction_clause_removed_from_methods": true,

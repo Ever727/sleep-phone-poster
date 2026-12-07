@@ -14,7 +14,7 @@ Sleep. 2014;37(1):9–17. DOI: 10.5665/sleep.3298
 https://doi.org/10.5665/sleep.3298
 Primary article PDF:
 https://www.med.upenn.edu/cbti/assets/user-content/uploads/PMF%202024/Buysse%202014%20Sleep%20Health%20Can%20we%20Define%20it.pdf
-Used in Key insight for treating alertness, duration and perceived quality
+Used in Discussion and Key Insight for treating alertness, duration and perceived quality
 as distinct dimensions of sleep health. This conceptual framing does not
 validate any clinical classification of individual respondents.
 
@@ -35,5 +35,14 @@ Reference [1], abstract Results and Discussion, reports an observational
 association between phone screen time near bedtime and poorer sleep quality.
 This supports the first Background sentence. The second sentence motivates
 attention to timing and activity rather than asserting an established causal
-explanation. The Tsinghua-specific Question is our research question.
+explanation. The Tsinghua-specific Problem states our research rationale.
 Primary source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165331
+
+Discussion wording check, 2026-12-07
+Reference [2], the section Dimensions of Sleep and Sleep Health, treats duration,
+timing, alertness/sleepiness and perceived quality as distinct dimensions. This
+supports assessment across day and night in Discussion and Key Insight.
+The comments about study demands, activity stopping points, recall and perceived
+rest are proposed explanations and future observations, explicitly worded with
+may/could. They are not reported as mechanisms demonstrated by this survey or
+as specific findings established by either cited article. No new data are added.
