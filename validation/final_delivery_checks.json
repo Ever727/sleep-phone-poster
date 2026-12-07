@@ -1,15 +1,15 @@
 {
-  "version": "v37 Fuller questions, larger type, descriptive captions and clear figure reading",
+  "version": "v38 Equation ordering, redistributed characters and larger discussion typography",
   "change_scope": {
     "inputs_byte_identical": 8,
-    "tables_byte_identical": 10,
+    "tables_byte_identical": 11,
     "data_and_statistics_unchanged": true,
     "figure2_previous_legend_spacing_retained": true,
     "figure_data_geometry": {
       "Figure_1_Time_Budget_transparent.svg": {
         "data_groups_compared": 66,
         "frozen_values_and_colors_preserved": true,
-        "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
+        "display_change": "D equation between legend and bars; x-axis title raised; axis titles and equation enlarged"
       },
       "Figure_2_Activities_transparent.svg": {
         "data_groups_compared": 72,
@@ -17,18 +17,45 @@
       },
       "Figure_3_Correlation_Heatmap_transparent.svg": {
         "data_groups_compared": 14,
-        "frozen_values_and_colors_preserved": true,
-        "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
+        "data_geometry_and_styles_identical": true
       },
       "Figure_4_Focused_Scatter_transparent.svg": {
         "data_groups_compared": 9,
         "data_geometry_and_styles_identical": true
       }
     },
-    "figure_labels_revised": true,
+    "figure_labels_revised": false,
+    "figures_2_3_4_byte_identical": true,
     "figure4_floating_count_removed": true,
     "accepted_formula_content_preserved": true,
     "v30_symbolic_formula_assets_restored": true,
+    "redistributed_characters": [
+      {
+        "asset": "whale_girl_questionnaire.png",
+        "x": 577.7148936170213,
+        "y": 998,
+        "w": 58.57021276595745,
+        "h": 74,
+        "role": "redistributed"
+      },
+      {
+        "asset": "whale_girl_data.png",
+        "x": 1,
+        "y": 570,
+        "w": 64.0,
+        "h": 64,
+        "role": "redistributed"
+      },
+      {
+        "asset": "whale_girl_analysis.png",
+        "x": 843,
+        "y": 719,
+        "w": 56.85682326621924,
+        "h": 65,
+        "role": "redistributed"
+      }
+    ],
+    "other_four_character_positions_unchanged": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": false,
     "positive_D_by_quality": {
@@ -47,8 +74,41 @@
       "Motivation": 41,
       "Questionnaire": 38,
       "method_sentences": 23,
-      "Results_captions": 30,
-      "plot_axes": 13.5
+      "Results_captions": 32,
+      "Discussion_and_Insight_headings": 38,
+      "Discussion_and_Insight_body": 36,
+      "D_axis_titles": 14.5,
+      "D_equation": 16
+    },
+    "d_figure_layout": {
+      "order_top_to_bottom": [
+        "sleep-quality legend",
+        "difference equation",
+        "participant bars",
+        "x-axis title"
+      ],
+      "formula_bounds_px": [
+        284.41485027939905,
+        215.86510840521913,
+        507.5851497206009,
+        237.88489159478075
+      ],
+      "legend_bounds_px": [
+        212.39999999999998,
+        241.33030870225696,
+        685.2333333333333,
+        272.9196912977431
+      ],
+      "axes_bounds_px": [
+        82.8,
+        38.50000000000001,
+        705.6,
+        213.125
+      ],
+      "axis_title_size_pt": 14.5,
+      "equation_size_pt": 16,
+      "xaxis_label_pad_pt": 3,
+      "data_heights_verified": 62
     },
     "sample_size_verified": 62,
     "sleepiness_proportion": {
@@ -59,24 +119,25 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v36": [
-      "Motivation body",
-      "Method step Questionnaire",
-      "Method questionnaire sample size",
-      "Method analysis heading Bedtime activities",
-      "Method activity multi-select",
-      "Method activity names 229",
-      "Method activity names 239",
-      "Method activity Selected",
-      "Method activity Not selected",
-      "Method statistic Phone use and sleep quality",
-      "Method statistic Bedtime activities",
-      "Method statistic Sleep duration estimates",
-      "Method statistic Daytime sleepiness",
+    "changed_visible_text_items_from_v37": [
       "Figure caption Time-budget mismatch",
       "Figure caption Bedtime activities",
       "Figure caption Phone use and sleep quality",
-      "Figure caption Daytime sleepiness"
+      "Figure caption Daytime sleepiness",
+      "Discussion heading Phone use in context",
+      "Discussion text Phone use in context",
+      "Discussion heading What students did on their phones",
+      "Discussion text What students did on their phones",
+      "Discussion heading Reconstructing the night",
+      "Discussion text Reconstructing the night",
+      "Discussion heading Daytime alertness adds a dimension",
+      "Discussion text Daytime alertness adds a dimension",
+      "Insight heading Phone duration alone gives\nan incomplete picture.",
+      "Insight text Phone duration alone gives\nan incomplete picture.",
+      "Insight heading Consistent time reports support\nclearer interpretation.",
+      "Insight text Consistent time reports support\nclearer interpretation.",
+      "Insight heading Sleep health extends into the day.",
+      "Insight text Sleep health extends into the day."
     ],
     "motivation_revision": {
       "bullets": 0,
@@ -93,7 +154,7 @@
       "Sleep duration estimates",
       "Daytime sleepiness"
     ],
-    "formula_icons_and_all_cartoon_positions_unchanged": true,
+    "formula_icons_and_method_pictograms_unchanged": true,
     "method_sentences": [
       "Correlate phone time with sleep quality using Spearman correlation.",
       "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
@@ -199,7 +260,7 @@
     "allowed_icon_change": "translation only"
   },
   "content": {
-    "discussion_headings_and_paragraphs_verbatim": 8,
+    "revised_discussion_headings_and_paragraphs": 8,
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
@@ -256,19 +317,19 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": false,
+    "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
-    "results_caption_wording_unchanged": false,
+    "results_caption_wording_unchanged": true,
     "title_unchanged": true,
     "core_question_first": true,
     "questionnaire_n": 62,
     "method_sentences_unified": true,
-    "methods_mascot_heights_mm": {
-      "presenter_lower_left": 60,
-      "questionnaire_lower_middle": 56,
-      "laptop_upper_right": 50
+    "redistributed_character_heights_mm": {
+      "presenter_results_right": 65,
+      "questionnaire_lower_divider": 74,
+      "laptop_results_left": 64
     },
-    "lower_method_mascots_exchanged": true,
+    "former_methods_characters_redistributed": true,
     "preparation_stage_removed": true
   },
   "print_pdf": {
@@ -277,7 +338,7 @@
       1199.998329671224
     ],
     "all_text_inside_canvas": true,
-    "discussion_verbatim": true,
+    "discussion_revised_as_requested": true,
     "approved_insight_complete": true,
     "character_text_overlaps": [],
     "methods_glyphs_inside_cards": true,
@@ -332,7 +393,24 @@
       "Figure caption Bedtime activities",
       "Figure caption Phone use and sleep quality",
       "Figure caption Daytime sleepiness"
-    ]
+    ],
+    "lower_copy_inside_assigned_regions": [
+      "Discussion heading Phone use in context",
+      "Discussion text Phone use in context",
+      "Discussion heading What students did on their phones",
+      "Discussion text What students did on their phones",
+      "Discussion heading Reconstructing the night",
+      "Discussion text Reconstructing the night",
+      "Discussion heading Daytime alertness adds a dimension",
+      "Discussion text Daytime alertness adds a dimension",
+      "Insight heading Phone duration alone gives\nan incomplete picture.",
+      "Insight text Phone duration alone gives\nan incomplete picture.",
+      "Insight heading Consistent time reports support\nclearer interpretation.",
+      "Insight text Consistent time reports support\nclearer interpretation.",
+      "Insight heading Sleep health extends into the day.",
+      "Insight text Sleep health extends into the day."
+    ],
+    "lower_copy_glyph_overlaps": []
   },
   "native_render": {
     "canvas_mm": [
@@ -340,29 +418,26 @@
       1199.9999660915798
     ],
     "all_text_inside_canvas": true,
-    "discussion_verbatim": true,
+    "discussion_revised_as_requested": true,
     "approved_insight_complete": true,
     "character_text_overlaps": [],
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "ABAAAA+Arial-BoldMT",
+      "ABAAAA+ArialMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+ArialMT",
+      "BBAAAA+Arial-BoldMT",
       "CAAAAA+TimesNewRomanPSMT",
-      "CBAAAA+Arial-BoldMT",
+      "CBAAAA+ArialMT",
       "DAAAAA+TimesNewRomanPSMT",
-      "DBAAAA+ArialMT",
+      "DBAAAA+Arial-BoldMT",
       "EAAAAA+TimesNewRomanPSMT",
-      "EBAAAA+ArialMT",
+      "EBAAAA+Arial-BoldMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
       "FBAAAA+Arial-BoldMT",
       "GAAAAA+TimesNewRomanPS-BoldMT",
-      "GBAAAA+ArialMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
-      "HBAAAA+Arial-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
-      "IBAAAA+Arial-BoldMT",
       "JAAAAA+TimesNewRomanPS-BoldMT",
       "KAAAAA+TimesNewRomanPS-BoldMT",
       "LAAAAA+TimesNewRomanPSMT",
@@ -374,12 +449,12 @@
       "RAAAAA+TimesNewRomanPS-BoldMT",
       "SAAAAA+TimesNewRomanPSMT",
       "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "UAAAAA+TimesNewRomanPSMT",
       "VAAAAA+TimesNewRomanPSMT",
-      "WAAAAA+TimesNewRomanPS-BoldMT",
-      "XAAAAA+TimesNewRomanPS-BoldMT",
-      "YAAAAA+TimesNewRomanPSMT",
-      "ZAAAAA+TimesNewRomanPSMT"
+      "WAAAAA+Arial-BoldMT",
+      "XAAAAA+ArialMT",
+      "YAAAAA+Arial-BoldMT",
+      "ZAAAAA+ArialMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
@@ -411,7 +486,24 @@
       "Figure caption Bedtime activities",
       "Figure caption Phone use and sleep quality",
       "Figure caption Daytime sleepiness"
-    ]
+    ],
+    "lower_copy_inside_assigned_regions": [
+      "Discussion heading Phone use in context",
+      "Discussion text Phone use in context",
+      "Discussion heading What students did on their phones",
+      "Discussion text What students did on their phones",
+      "Discussion heading Reconstructing the night",
+      "Discussion text Reconstructing the night",
+      "Discussion heading Daytime alertness adds a dimension",
+      "Discussion text Daytime alertness adds a dimension",
+      "Insight heading Phone duration alone gives\nan incomplete picture.",
+      "Insight text Phone duration alone gives\nan incomplete picture.",
+      "Insight heading Consistent time reports support\nclearer interpretation.",
+      "Insight text Consistent time reports support\nclearer interpretation.",
+      "Insight heading Sleep health extends into the day.",
+      "Insight text Sleep health extends into the day."
+    ],
+    "lower_copy_glyph_overlaps": []
   },
   "package_integrity": {
     "chart_count": 0,
@@ -428,7 +520,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 207,
+      "checked_text_script_count": 201,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -436,7 +528,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 81,
-        "Times New Roman": 126
+        "Times New Roman": 120
       },
       "passed": true,
       "performed": true,
@@ -460,18 +552,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": {
-    "status": "passed",
-    "reviewed": [
-      "LaTeX full poster",
-      "LaTeX Motivation and Methods detail",
-      "LaTeX Results detail",
-      "LibreOffice native full poster"
-    ],
-    "findings": "Unbulleted Motivation covers all four questions. Questionnaire and n = 62 align on one row; the Multi-select cue sits beside the activity heading. Enlarged Methods text stays inside cards with no glyph overlaps. Results captions fit in three lines, the upper D equation is intact and the sleepiness cue avoids data points. Original decorations and region sizes remain.",
-    "renderers": [
-      "LibreOffice Impress PDF export",
-      "Tectonic LaTeX and Poppler"
-    ]
-  }
+  "visual_review": "Passed: full LaTeX and LibreOffice previews plus D-figure, Results, Discussion and Key Insight crops inspected; legend/equation/bars order confirmed, original module boundaries retained, no clipped text or character/text collisions."
 }

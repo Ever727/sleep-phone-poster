@@ -1,0 +1,30 @@
+{
+  "order_top_to_bottom": [
+    "sleep-quality legend",
+    "difference equation",
+    "participant bars",
+    "x-axis title"
+  ],
+  "formula_bounds_px": [
+    284.41485027939905,
+    215.86510840521913,
+    507.5851497206009,
+    237.88489159478075
+  ],
+  "legend_bounds_px": [
+    212.39999999999998,
+    241.33030870225696,
+    685.2333333333333,
+    272.9196912977431
+  ],
+  "axes_bounds_px": [
+    82.8,
+    38.50000000000001,
+    705.6,
+    213.125
+  ],
+  "axis_title_size_pt": 14.5,
+  "equation_size_pt": 16,
+  "xaxis_label_pad_pt": 3,
+  "data_heights_verified": 62
+}

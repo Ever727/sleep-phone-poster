@@ -97,9 +97,9 @@ mascot('whale_girl_phone.png',x=796,y=82,w=94)
 mascot('whale_girl_reader.png',x=49,y=344,h=97)
 mascot('whale_girl_sleep.png',x=455,y=822,w=140)
 mascot('whale_girl_insight.png',x=809,y=829,h=94,role='insight')
-mascot('whale_girl_questionnaire.png',cx=694,y=368,h=56,role='methods')
-mascot('whale_girl_data.png',x=850,y=207,h=50,role='methods')
-mascot('whale_girl_analysis.png',x=360,y=353,h=60,role='methods')
+mascot('whale_girl_questionnaire.png',cx=607,y=998,h=74,role='redistributed')
+mascot('whale_girl_data.png',x=1,y=570,h=64,role='redistributed')
+mascot('whale_girl_analysis.png',x=843,y=719,h=65,role='redistributed')
 
 section('intro','Motivation',180,179)
 section('methods','Methods',615,179)
@@ -228,7 +228,7 @@ for x,y,name,caption in [
   '**Phone use and sleep quality.** Cells show correlations in this sample. Overall values were near zero; the undergraduate group showed positive correlations and the doctor group weak negative correlations.'),
  (478,775,'Daytime sleepiness',
   '**Daytime sleepiness.** Dark dots show weekly sleepiness in 14 of 42 good sleepers (33%; 95% CI 21–48%). **Good sleep at night** can coexist with daytime sleepiness.')]:
-    item('Figure caption '+name,caption,x+5,y+3,350,30,False,INK,maxh=39)
+    item('Figure caption '+name,caption,x+5,y+2,350,32,False,INK,maxh=40.2)
 # Light/dark paired rules echo the existing phone frame without new card borders.
 line('Results horizontal highlight',73,632,838,632,'#EFF6FC',.9)
 line('Results horizontal rule',73,632.6,838,632.6,LINE,.35)
@@ -236,32 +236,31 @@ for top,bottom in [(456,625),(641,817)]:
     line('Results vertical highlight '+str(top),453,top,453,bottom,'#EFF6FC',.9)
     line('Results vertical rule '+str(top),453.6,top,453.6,bottom,LINE,.35)
 
-# Discussion supplied by the team member, with words preserved verbatim.
-for x,y,title,body in [
- (43,934,'Phone use in context',
-  'Overall associations with sleep quality were weak.\nThe differing subgroup patterns motivate a closer\nlook at how study routines shape the context of\nbedtime phone use.'),
- (318,934,'What students did on their phones',
-  'Video viewers reported longer phone use in bed.\nRecording what students do on their phones can\nhelp distinguish patterns that total screen time\nalone combines.'),
- (43,1018,'Reconstructing the night',
-  'Reported sleep, phone use and sleep latency often exceeded time in bed. Diaries linking these activities to a nightly timeline could clarify how students describe their routines.'),
- (318,1018,'Daytime alertness adds a dimension',
-  'Weekly sleepiness occurred even among students reporting good quality and at least seven hours of sleep. Daytime alertness therefore adds useful information to the assessment of sleep [2].')]:
-    item('Discussion heading '+title,title,x+7,y+7,245,31,True,NAVY,maxh=15)
-    line('Discussion rule '+title,x+7,y+22,x+252,y+22,LINE,.25)
-    item('Discussion text '+title,body,x+7,y+27,245,30,False,INK,maxh=61)
+# Interpret the observations in shorter paragraphs, with larger type.
+# Keep the original editable object IDs while revising the visible copy.
+for x,y,key,title,body in [
+ (43,926,'Phone use in context','Phone use in context',
+  'Study-stage patterns motivate closer attention to daily routines and reasons for use, alongside total phone time.'),
+ (318,926,'What students did on their phones','Activities give context',
+  'Phone time combines study, leisure and social contact. Activities help distinguish these different forms of bedtime use.'),
+ (43,1018,'Reconstructing the night','Interpreting the sleep estimates',
+  'The gap compares two self-reported estimates. A nightly diary could clarify time in bed, phone use and sleep.'),
+ (318,1018,'Daytime alertness adds a dimension','Sleep beyond the night',
+  'Nighttime sleep and daytime sleepiness describe different aspects of sleep health. Assessing both gives a fuller picture [2].')]:
+    item('Discussion heading '+key,title,x+7,y+7,245,38,True,NAVY,maxh=18)
+    line('Discussion rule '+key,x+7,y+28,x+252,y+28,LINE,.25)
+    item('Discussion text '+key,body,x+7,y+34,245,36,False,INK,maxh=61)
 
-insight_y=934
-for title,body in [
- ('Phone duration alone gives\nan incomplete picture.',
-  'Activity and timing add context to its relationship with sleep quality.'),
- ('Consistent time reports support\nclearer interpretation.',
-  'Distinguish time in bed, actual sleep\nand phone use.'),
- ('Sleep health extends into the day.',
-  'Daytime alertness deserves attention alongside sleep duration and perceived quality [2].')]:
-    head=item('Insight heading '+title,title,645,insight_y,202,29,True,BLUE)
-    para=item('Insight text '+title,body,645,insight_y+head['h']+1,202,29,False,INK)
-    insight_y=para['y']+para['h']+6
-assert insight_y<=1114,insight_y
+for insight_y,key,title,body in [
+ (934,'Phone duration alone gives\nan incomplete picture.','Look beyond phone duration.',
+  'Consider activity, timing\nand study stage.'),
+ (994,'Consistent time reports support\nclearer interpretation.','Clarify the nightly timeline.',
+  'Distinguish time in bed,\nphone use and sleep.'),
+ (1054,'Sleep health extends into the day.','Sleep health extends into the day.',
+  'Assess daytime sleepiness alongside duration and quality [2].')]:
+    head=item('Insight heading '+key,title,645,insight_y,202,38,True,BLUE)
+    para=item('Insight text '+key,body,645,insight_y+head['h']+3,202,36,False,INK)
+    assert para['y']+para['h']<=1114,(title,para)
 
 references=[
  '[1] Christensen MA et al. Direct Measurements of Smartphone Screen-Time: Relationships with Demographics and Sleep. PLoS ONE. 2016;11:e0165331.',
@@ -478,13 +477,13 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
  native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets' and x['markers']),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=41,contact='cy-huang22@mails.tsinghua.edu.cn · Group 1',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ body_font=dict(family=BODY_FONT,size_pt=36,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three redistributed along Results edges/lower divider, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=41,contact='cy-huang22@mails.tsinghua.edu.cn · Group 1',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams',
              methods_formula='LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation',
              methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding',
-             methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
+             methods_mascot_placement='Former Methods poses: laptop at Results left (64 mm), presenter at Results right (65 mm), questionnaire at lower divider (74 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Expand Motivation to four research questions without bullets; enlarge Questionnaire and method labels; use 30 pt descriptive Results captions, matching activity names, upper vector D equation and a short sleepiness cue',
+             spacing_revision='Legend above D equation above bars; raised x-axis title; 32 pt Results captions; revised Discussion and Insight with 38 pt headings and 36 pt prose; three former Methods characters redistributed',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Read/browse','Socialize/chat','Play games'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',

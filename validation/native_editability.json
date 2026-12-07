@@ -60,16 +60,16 @@
   "logo_original_vector_paths": true,
   "body_font": {
     "family": "Times New Roman",
-    "size_pt": 30,
+    "size_pt": 36,
     "bold": false,
     "color": "#243B50"
   },
   "chart_font": "Arial",
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
-  "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
+  "optional_illustration": "Seven generated whale-girl transparent cutouts: three redistributed along Results edges/lower divider, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
   "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding",
-  "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
+  "methods_mascot_placement": "Former Methods poses: laptop at Results left (64 mm), presenter at Results right (65 mm), questionnaire at lower divider (74 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
   "motivation_font_size_pt": 41,
   "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
@@ -392,129 +392,129 @@
     },
     {
       "name": "Figure caption Time-budget mismatch",
-      "size_pt": 30.0,
-      "max_width_mm": 331.5411067708333,
+      "size_pt": 32.0,
+      "max_width_mm": 313.84239999999994,
       "box_width_mm": 350,
-      "height_mm": 37.56
+      "height_mm": 39.93066666666666
     },
     {
       "name": "Figure caption Bedtime activities",
-      "size_pt": 30.0,
-      "max_width_mm": 324.7684348958333,
+      "size_pt": 32.0,
+      "max_width_mm": 313.19893333333334,
       "box_width_mm": 350,
-      "height_mm": 37.56
+      "height_mm": 39.93066666666666
     },
     {
       "name": "Figure caption Phone use and sleep quality",
-      "size_pt": 30.0,
-      "max_width_mm": 327.78848828125,
+      "size_pt": 32.0,
+      "max_width_mm": 326.9682027777778,
       "box_width_mm": 350,
-      "height_mm": 37.56
+      "height_mm": 39.93066666666666
     },
     {
       "name": "Figure caption Daytime sleepiness",
-      "size_pt": 30.0,
-      "max_width_mm": 308.05966666666666,
+      "size_pt": 32.0,
+      "max_width_mm": 328.5969777777778,
       "box_width_mm": 350,
-      "height_mm": 37.56
+      "height_mm": 39.93066666666666
     },
     {
       "name": "Discussion heading Phone use in context",
-      "size_pt": 31.0,
-      "max_width_mm": 95.69097222222223,
+      "size_pt": 38.0,
+      "max_width_mm": 117.29861111111111,
       "box_width_mm": 245,
-      "height_mm": 14.248444444444445
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Discussion text Phone use in context",
-      "size_pt": 30.0,
-      "max_width_mm": 214.27016666666665,
+      "size_pt": 36.0,
+      "max_width_mm": 232.10520000000002,
       "box_width_mm": 245,
-      "height_mm": 49.41333333333334
+      "height_mm": 44.672
     },
     {
       "name": "Discussion heading What students did on their phones",
-      "size_pt": 31.0,
-      "max_width_mm": 160.72494921875,
+      "size_pt": 38.0,
+      "max_width_mm": 125.08723888888888,
       "box_width_mm": 245,
-      "height_mm": 14.248444444444445
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Discussion text What students did on their phones",
-      "size_pt": 30.0,
-      "max_width_mm": 205.73007812499998,
+      "size_pt": 36.0,
+      "max_width_mm": 234.56880156249997,
       "box_width_mm": 245,
-      "height_mm": 49.41333333333334
+      "height_mm": 44.672
     },
     {
       "name": "Discussion heading Reconstructing the night",
-      "size_pt": 31.0,
-      "max_width_mm": 115.43065277777777,
+      "size_pt": 38.0,
+      "max_width_mm": 179.8183519097222,
       "box_width_mm": 245,
-      "height_mm": 14.248444444444445
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Discussion text Reconstructing the night",
-      "size_pt": 30.0,
-      "max_width_mm": 234.27266666666662,
+      "size_pt": 36.0,
+      "max_width_mm": 224.67927187499998,
       "box_width_mm": 245,
-      "height_mm": 49.41333333333334
+      "height_mm": 44.672
     },
     {
       "name": "Discussion heading Daytime alertness adds a dimension",
-      "size_pt": 31.0,
-      "max_width_mm": 167.08190555555555,
+      "size_pt": 38.0,
+      "max_width_mm": 129.98026666666664,
       "box_width_mm": 245,
-      "height_mm": 14.248444444444445
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Discussion text Daytime alertness adds a dimension",
-      "size_pt": 30.0,
-      "max_width_mm": 236.32583333333332,
+      "size_pt": 36.0,
+      "max_width_mm": 209.482928125,
       "box_width_mm": 245,
-      "height_mm": 49.41333333333334
+      "height_mm": 44.672
     },
     {
       "name": "Insight heading Phone duration alone gives\nan incomplete picture.",
-      "size_pt": 29.0,
-      "max_width_mm": 117.94807499999999,
+      "size_pt": 38.0,
+      "max_width_mm": 169.84838888888888,
       "box_width_mm": 202,
-      "height_mm": 24.916444444444444
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Insight text Phone duration alone gives\nan incomplete picture.",
-      "size_pt": 29.0,
-      "max_width_mm": 152.8956527777778,
+      "size_pt": 36.0,
+      "max_width_mm": 126.6442015625,
       "box_width_mm": 202,
-      "height_mm": 24.916444444444444
+      "height_mm": 30.448
     },
     {
       "name": "Insight heading Consistent time reports support\nclearer interpretation.",
-      "size_pt": 29.0,
-      "max_width_mm": 138.94852821180555,
+      "size_pt": 38.0,
+      "max_width_mm": 158.62793888888888,
       "box_width_mm": 202,
-      "height_mm": 24.916444444444444
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Insight text Consistent time reports support\nclearer interpretation.",
-      "size_pt": 29.0,
-      "max_width_mm": 148.90573611111108,
+      "size_pt": 36.0,
+      "max_width_mm": 122.07239999999999,
       "box_width_mm": 202,
-      "height_mm": 24.916444444444444
+      "height_mm": 30.448
     },
     {
       "name": "Insight heading Sleep health extends into the day.",
-      "size_pt": 29.0,
-      "max_width_mm": 145.5003997829861,
+      "size_pt": 38.0,
+      "max_width_mm": 190.6556962673611,
       "box_width_mm": 202,
-      "height_mm": 13.458222222222222
+      "height_mm": 17.014222222222223
     },
     {
       "name": "Insight text Sleep health extends into the day.",
-      "size_pt": 29.0,
-      "max_width_mm": 191.50576944444444,
+      "size_pt": 36.0,
+      "max_width_mm": 185.1914,
       "box_width_mm": 202,
-      "height_mm": 24.916444444444444
+      "height_mm": 30.448
     },
     {
       "name": "Reference 1",
@@ -544,7 +544,7 @@
     133,
     126
   ],
-  "spacing_revision": "Expand Motivation to four research questions without bullets; enlarge Questionnaire and method labels; use 30 pt descriptive Results captions, matching activity names, upper vector D equation and a short sleepiness cue",
+  "spacing_revision": "Legend above D equation above bars; raised x-axis title; 32 pt Results captions; revised Discussion and Insight with 38 pt headings and 36 pt prose; three former Methods characters redistributed",
   "study_stage_labels": [
     "overall",
     "undergraduate",

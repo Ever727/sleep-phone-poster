@@ -67,7 +67,7 @@ np.testing.assert_allclose(gap,d.discrepancy_min)
 ordered=d.assign(gap_minutes=gap).sort_values(['gap_minutes','respondent_id'])
 assert [(gap>0).sum(),(gap<0).sum(),(gap==0).sum()]==[45,16,1]
 fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
-ax=fig.add_axes([.115,.12,.865,.67],facecolor='none')
+ax=fig.add_axes([.115,.14,.865,.635],facecolor='none')
 colors=[DEEP_BLUE,BLUE,WARM,DEEP_WARM]
 bars=ax.bar(np.arange(62),ordered.gap_minutes,width=.88,
             color=[colors[int(q)] for q in ordered.quality_bad],edgecolor='none',zorder=3)
@@ -77,23 +77,37 @@ ax.plot(z,0,'o',mfc='none',mec=colors[int(ordered.quality_bad.iloc[z])],mew=1,ms
 ax.set(xlim=(-.8,61.8),ylim=(-165,255),xticks=[],yticks=[-120,-60,0,60,120,180,240],
        xlabel='Respondents, ordered by D',ylabel='Difference, D (min)')
 ax.xaxis.label.set_weight('bold');ax.yaxis.label.set_weight('bold')
-ax.xaxis.labelpad=8;ax.yaxis.labelpad=7
+ax.xaxis.labelpad=3;ax.yaxis.labelpad=7
+ax.xaxis.label.set_size(14.5);ax.yaxis.label.set_size(14.5)
 for s in ['top','right','bottom']:ax.spines[s].set_visible(False)
 ax.spines['left'].set_color('#AFBBC3');ax.spines['left'].set_linewidth(.5)
 ax.tick_params(axis='y',length=3,width=.5)
-fig.text(.115,.86,'Sleep quality',size=13,color=INK,va='center',weight='bold')
+fig.text(.115,.935,'Sleep quality',size=13,color=INK,va='center',weight='bold')
 # Computer Modern math is emitted as vector outlines, preserving italic symbols
 # and roman subscripts in both the independent figure and the editable poster.
-formula=TextPath((0,0),r'$D = S_{\mathrm{reported}} - S_{\mathrm{calculated}}$',size=15,usetex=False)
+formula=TextPath((0,0),r'$D = S_{\mathrm{reported}} - S_{\mathrm{calculated}}$',size=16,usetex=False)
 fb=formula.get_extents()
-ft=Affine2D().translate(.55*7.2*72-fb.x0-fb.width/2,.945*2.75*72-fb.y0-fb.height/2).scale(1/72)+fig.dpi_scale_trans
+ft=Affine2D().translate(.55*7.2*72-fb.x0-fb.width/2,.825*2.75*72-fb.y0-fb.height/2).scale(1/72)+fig.dpi_scale_trans
 formula_patch=PathPatch(formula,transform=ft,facecolor=INK,edgecolor='none',clip_on=False)
 formula_patch.set_gid('time_difference_equation');fig.add_artist(formula_patch)
-fig.legend(handles=[Patch(facecolor=c,edgecolor='none',label=l) for c,l in zip(colors,
+quality_legend=fig.legend(handles=[Patch(facecolor=c,edgecolor='none',label=l) for c,l in zip(colors,
     ['Very good','Fairly good','Fairly poor','Very poor'])],loc='center left',
-    bbox_to_anchor=(.295,.86),ncol=4,frameon=False,fontsize=13,handlelength=.8,
+    bbox_to_anchor=(.295,.935),ncol=4,frameon=False,fontsize=13,handlelength=.8,
     handletextpad=.35,columnspacing=.8,borderaxespad=0)
 np.testing.assert_allclose([x.get_height() for x in bars],ordered.gap_minutes)
+renderer=check_bounds(fig)
+formula_bounds=formula_patch.get_window_extent(renderer)
+legend_bounds=quality_legend.get_window_extent(renderer)
+assert ax.get_window_extent(renderer).y1<formula_bounds.y0
+assert formula_bounds.y1<legend_bounds.y0
+assert formula_bounds.x0>0 and formula_bounds.x1<fig.bbox.width
+(ROOT/'validation/figure_1_layout.json').write_text(json.dumps({
+    'order_top_to_bottom':['sleep-quality legend','difference equation','participant bars','x-axis title'],
+    'formula_bounds_px':list(formula_bounds.extents),
+    'legend_bounds_px':list(legend_bounds.extents),
+    'axes_bounds_px':list(ax.get_window_extent(renderer).extents),
+    'axis_title_size_pt':14.5,'equation_size_pt':16,'xaxis_label_pad_pt':3,
+    'data_heights_verified':62},indent=2))
 save(fig,'Figure_1_Time_Budget')
 ordered[['respondent_id','gap_minutes','quality_bad']].to_csv(ROOT/'tables/Figure_1_Values.csv',index=False)
 results.loc[results.family.eq('B1_budget')].to_csv(ROOT/'tables/Figure_1_Statistics.csv',index=False)
@@ -103,6 +117,10 @@ for label,mask in [('Very/fairly good',d.quality_bad.le(1)),('Fairly/very poor',
     quality_summary.append(dict(quality_group=label,n=n,positive_D=k,proportion_positive_D=k/n))
 assert [(r['positive_D'],r['n']) for r in quality_summary]==[(36,46),(9,16)]
 pd.DataFrame(quality_summary).to_csv(ROOT/'tables/Figure_1_Positive_D_by_Quality.csv',index=False)
+
+# A scoped redraw avoids rewriting already accepted figures and statistics.
+if '--figure-1-only' in sys.argv:
+    raise SystemExit(0)
 
 # 2. Five activity rows, all observed points; new range contains every survey value.
 points=pd.read_csv(ROOT/'inputs/activity_display_values.csv')

@@ -3,7 +3,7 @@
   "findings": [],
   "font_policy": {
     "chart_workbook_text_uses": {},
-    "checked_text_script_count": 207,
+    "checked_text_script_count": 201,
     "native_font_rendering_verified": false,
     "observed_font_families": [
       "Arial",
@@ -11,7 +11,7 @@
     ],
     "observed_font_use_counts": {
       "Arial": 81,
-      "Times New Roman": 126
+      "Times New Roman": 120
     },
     "passed": true,
     "performed": true,
