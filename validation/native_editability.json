@@ -56,7 +56,7 @@
   "chart_marks_are_editable_native_shapes": true,
   "figure_count": 4,
   "methods_graphic_native_editable": true,
-  "native_bullet_count": 2,
+  "native_bullet_count": 0,
   "logo_original_vector_paths": true,
   "body_font": {
     "family": "Times New Roman",
@@ -68,17 +68,17 @@
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
-  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding",
+  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
-  "motivation_font_size_pt": 40,
-  "contact": "cy-huang22@mails.tsinghua.edu.cn",
+  "motivation_font_size_pt": 41,
+  "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
   "references_heading_removed": true,
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 143,
-    "path": 857,
+    "text": 146,
+    "path": 859,
     "figure_groups": 4
   },
   "text_fit": [
@@ -147,17 +147,24 @@
     },
     {
       "name": "Motivation body",
-      "size_pt": 40,
-      "native_bullets": 2,
-      "height_mm": 138.43555555555557,
+      "size_pt": 41,
+      "native_bullets": 0,
+      "height_mm": 138.59644444444444,
       "max_height_mm": 139
     },
     {
       "name": "Method step Questionnaire",
-      "size_pt": 34.0,
-      "max_width_mm": 115.11930434027778,
-      "box_width_mm": 121,
-      "height_mm": 15.433777777777777
+      "size_pt": 38.0,
+      "max_width_mm": 81.18027413194444,
+      "box_width_mm": 90,
+      "height_mm": 20
+    },
+    {
+      "name": "Method questionnaire sample size",
+      "size_pt": 26.0,
+      "max_width_mm": 24.086255555555553,
+      "box_width_mm": 29,
+      "height_mm": 20
     },
     {
       "name": "Method measure Phone use",
@@ -233,7 +240,7 @@
       "name": "Method analysis heading Bedtime activities",
       "size_pt": 27.0,
       "max_width_mm": 72.21855,
-      "box_width_mm": 124,
+      "box_width_mm": 80,
       "height_mm": 13
     },
     {
@@ -272,30 +279,37 @@
       "height_mm": 17
     },
     {
+      "name": "Method activity multi-select",
+      "size_pt": 22.0,
+      "max_width_mm": 39.22465555555555,
+      "box_width_mm": 43,
+      "height_mm": 13
+    },
+    {
       "name": "Method activity names 229",
-      "size_pt": 21.5,
-      "max_width_mm": 117.13133932291665,
+      "size_pt": 22.5,
+      "max_width_mm": 105.81530859374999,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
       "name": "Method activity names 239",
-      "size_pt": 21.5,
-      "max_width_mm": 81.32339166666665,
+      "size_pt": 22.5,
+      "max_width_mm": 84.8756875,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
       "name": "Method activity Selected",
-      "size_pt": 21.5,
-      "max_width_mm": 26.538943055555553,
+      "size_pt": 22.5,
+      "max_width_mm": 27.7733125,
       "box_width_mm": 51,
       "height_mm": 10
     },
     {
       "name": "Method activity Not selected",
-      "size_pt": 21.5,
-      "max_width_mm": 38.96271805555555,
+      "size_pt": 22.5,
+      "max_width_mm": 40.77493749999999,
       "box_width_mm": 51,
       "height_mm": 10
     },
@@ -350,59 +364,59 @@
     },
     {
       "name": "Method statistic Phone use and sleep quality",
-      "size_pt": 22.0,
-      "max_width_mm": 130.85015052083332,
+      "size_pt": 23.0,
+      "max_width_mm": 136.79788463541664,
       "box_width_mm": 142,
-      "height_mm": 17.5
+      "height_mm": 18.5
     },
     {
       "name": "Method statistic Bedtime activities",
-      "size_pt": 22.0,
-      "max_width_mm": 129.56180607638888,
+      "size_pt": 23.0,
+      "max_width_mm": 135.4509790798611,
       "box_width_mm": 142,
-      "height_mm": 17.5
+      "height_mm": 18.5
     },
     {
       "name": "Method statistic Sleep duration estimates",
-      "size_pt": 22.0,
-      "max_width_mm": 135.1675111111111,
+      "size_pt": 23.0,
+      "max_width_mm": 133.196458984375,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
       "name": "Method statistic Daytime sleepiness",
-      "size_pt": 22.0,
-      "max_width_mm": 138.8285727430556,
+      "size_pt": 23.0,
+      "max_width_mm": 136.13026371527778,
       "box_width_mm": 142,
-      "height_mm": 17.5
+      "height_mm": 18.5
     },
     {
       "name": "Figure caption Time-budget mismatch",
-      "size_pt": 28.0,
-      "max_width_mm": 326.9587659722222,
+      "size_pt": 30.0,
+      "max_width_mm": 331.5411067708333,
       "box_width_mm": 350,
-      "height_mm": 35.18933333333334
+      "height_mm": 37.56
     },
     {
       "name": "Figure caption Bedtime activities",
-      "size_pt": 28.0,
-      "max_width_mm": 327.8250779513889,
+      "size_pt": 30.0,
+      "max_width_mm": 324.7684348958333,
       "box_width_mm": 350,
-      "height_mm": 35.18933333333334
+      "height_mm": 37.56
     },
     {
       "name": "Figure caption Phone use and sleep quality",
-      "size_pt": 28.0,
-      "max_width_mm": 325.66184461805557,
+      "size_pt": 30.0,
+      "max_width_mm": 327.78848828125,
       "box_width_mm": 350,
-      "height_mm": 35.18933333333334
+      "height_mm": 37.56
     },
     {
       "name": "Figure caption Daytime sleepiness",
-      "size_pt": 28.0,
-      "max_width_mm": 323.7315107638889,
+      "size_pt": 30.0,
+      "max_width_mm": 308.05966666666666,
       "box_width_mm": 350,
-      "height_mm": 35.18933333333334
+      "height_mm": 37.56
     },
     {
       "name": "Discussion heading Phone use in context",
@@ -530,7 +544,7 @@
     133,
     126
   ],
-  "spacing_revision": "Append Group 1, retain 40 pt Motivation with selective emphasis, clarify four plot captions and labels, and remove floating sleepiness counts; preserve all data marks and section regions",
+  "spacing_revision": "Expand Motivation to four research questions without bullets; enlarge Questionnaire and method labels; use 30 pt descriptive Results captions, matching activity names, upper vector D equation and a short sleepiness cue",
   "study_stage_labels": [
     "overall",
     "undergraduate",
@@ -540,9 +554,9 @@
   "bedtime_activity_labels": [
     "Video",
     "Study/work",
-    "Reading/browsing",
-    "Social/messaging",
-    "Gaming"
+    "Read/browse",
+    "Socialize/chat",
+    "Play games"
   ],
   "multiple_testing_note": "Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families",
   "methods_safe_inset_mm": [

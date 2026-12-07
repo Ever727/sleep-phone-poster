@@ -51,13 +51,14 @@ def item(name,txt,x,y,w,size=30,bold=False,color=INK,align='l',maxh=None,manual=
     items.append(v);checks.append(dict(name=name,size_pt=size,max_width_mm=longest,box_width_mm=w,height_mm=actual_h))
     return v
 
-def bullets(name,paragraphs,x,y,w,maxh,size=30,gap=5):
-    wrapped=[wrap(t,w-9,size,False) for t in paragraphs]
+def bullets(name,paragraphs,x,y,w,maxh,size=30,gap=5,markers=True):
+    indent=9 if markers else 0
+    wrapped=[wrap(t,w-indent,size,False) for t in paragraphs]
     lh=size*25.4/72*1.12
     height=sum(len(t.split('\n'))*lh for t in wrapped)+gap*(len(wrapped)-1)+3
     assert height<=maxh,(name,height,maxh,wrapped)
-    v=dict(kind='bullets',name=name,paragraphs=wrapped,x=x,y=y,w=w,h=height,size=size,bold=False,color=INK,align='l',gap=gap,indent=9)
-    items.append(v);checks.append(dict(name=name,size_pt=size,native_bullets=len(wrapped),height_mm=height,max_height_mm=maxh))
+    v=dict(kind='bullets',name=name,paragraphs=wrapped,x=x,y=y,w=w,h=height,size=size,bold=False,color=INK,align='l',gap=gap,indent=indent,markers=markers)
+    items.append(v);checks.append(dict(name=name,size_pt=size,native_bullets=len(wrapped) if markers else 0,height_mm=height,max_height_mm=maxh))
     return v
 
 def geom(name,kind,x,y,w,h,fillcolor=None,stroke=BLUE,weight=.7,alpha=1,arrow=False,dash=None,radius=2,path=None):
@@ -107,15 +108,16 @@ section('discussion','Discussion',308,900)
 section('conclusion','Key Insight',748,900)
 
 bullets('Motivation body',[
-    '**Background.** Bedtime phone use has been associated with **poorer sleep quality** [1]. Total duration alone may miss differences in when and how phones are used.',
-    '**Question.** Among **Tsinghua students**, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?'
-],42,203,282,139,size=40,gap=9)
+    '**Background.** Bedtime phone use is linked to **poorer sleep quality** [1]. Its timing and activities may also matter.',
+    '**Question.** In **Tsinghua students**, how do phone–sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?'
+],42,203,282,139,size=41,gap=6,markers=False)
 
 # Questionnaire dimensions lead into four explicit analysis topics.
 for x,w,h,title in [(374,133,126,'Questionnaire'),(527,333,152,'Research dimensions')]:
     geom('Method stage frame '+title,'roundRect',x,208,w,h,
          None,BLUE,1.05,dash='dash',radius=11)
-item('Method step Questionnaire','Questionnaire (n = 62)',380,213,121,34,True,NAVY,'ctr',manual=True)
+item('Method step Questionnaire','Questionnaire',380,210,90,38,True,NAVY,'ctr',manual=True,h=20,vcenter=True)
+item('Method questionnaire sample size','n = 62',473,210,29,26,True,NAVY,'ctr',manual=True,h=20,vcenter=True)
 arrow_path=[('M',0,30),('L',58,30),('L',58,0),('L',100,50),
             ('L',58,100),('L',58,70),('L',0,70),('Z',)]
 geom('Methods workflow arrow 1','path',510,274,14,13,BLUE,None,0,path=arrow_path)
@@ -145,7 +147,8 @@ panels=[
 for x,y,w,h,title,kind,fc,sc in panels:
     geom('Method analysis panel '+title,'roundRect',x,y,w,h,fc,sc,.45,.93,radius=6)
     cartoon('analysis '+title,kind,x+11,y+(7.8 if title=='Sleep duration estimates' else 9),.70)
-    item('Method analysis heading '+title,title,x+24,y+2,w-30,27,True,NAVY,manual=True,h=13,vcenter=True)
+    heading_w=80 if title=='Bedtime activities' else w-30
+    item('Method analysis heading '+title,title,x+24,y+2,heading_w,27,True,NAVY,manual=True,h=13,vcenter=True)
 
 # The equation is compiled with LaTeX and imported as vector paths in PowerPoint.
 # Its semantic source remains editable in latex/Methods_Sleep_Formula.tex.
@@ -160,9 +163,10 @@ for cx,kind,var,label,x,w in [(563,'bed','T','Time\nin bed',541,46),
 
 # Each of the five actual multi-select answers defines a separate comparison
 # of total in-bed phone time, not time spent on that activity.
-for y,label in [(229,'Video, Study/work, Reading/browsing'),
-                 (239,'Social/messaging, Gaming')]:
-    item('Method activity names '+str(y),label,703,y,142,21.5,False,INK,'ctr',manual=True,h=8.5,vcenter=True)
+item('Method activity multi-select','Multi-select',806,214,43,22,True,BLUE,'ctr',manual=True,h=13,vcenter=True)
+for key,y,label in [(229,229,'Video, Study/work, Read/browse'),
+                   (239,239,'Socialize/chat, Play games')]:
+    item('Method activity names '+str(key),label,703,y,142,22.5,False,INK,'ctr',manual=True,h=8.5,vcenter=True)
 for x,label,selected in [(703,'Selected',True),(777,'Not selected',False)]:
     y=249.5
     geom('Method activity group '+label,'roundRect',x,y,68,10,
@@ -172,7 +176,7 @@ for x,label,selected in [(703,'Selected',True),(777,'Not selected',False)]:
     if selected:
         geom('Method activity check mark','path',x+5.4,y+2.8,4.6,4.2,None,BLUE,.65,
              path=[('M',0,50),('L',35,90),('L',100,0)])
-    item('Method activity '+label,label,x+14,y,51,21.5,True,INK,'ctr',manual=True,h=10,vcenter=True)
+    item('Method activity '+label,label,x+14,y,51,22.5,True,INK,'ctr',manual=True,h=10,vcenter=True)
 
 # Explicit strata say who contributes to each correlation. No unlabelled
 # person-to-moon arrow is needed to explain the association being calculated.
@@ -202,11 +206,11 @@ METHOD_LABELS=[]
 for panel,method in zip(panels,[
     'Correlate phone time with sleep quality\nusing Spearman correlation.',
     'Compare in-bed phone time by activity\nusing Mann–Whitney U tests.',
-    'Relate D to sleep quality with Spearman.',
-    'Estimate the weekly sleepiness proportion\nwith a Wilson 95% confidence interval.']):
+    'Use Spearman for D and sleep quality.',
+    'Estimate weekly sleepiness prevalence\nwith a Wilson 95% confidence interval.']):
     x,y,w,h,title,*_=panel
-    label_h=17.5 if '\n' in method else 8.5
-    v=item('Method statistic '+title,method,x+6,y+h-label_h-1.5,w-12,22,True,INK,'ctr',manual=True,h=label_h,vcenter=True)
+    label_h=18.5 if '\n' in method else 8.5
+    v=item('Method statistic '+title,method,x+6,y+h-label_h-1.5,w-12,23,True,INK,'ctr',manual=True,h=label_h,vcenter=True)
     METHOD_LABELS.append(v['name'])
 
 # Four unnumbered figure + caption units within the original phone.
@@ -217,14 +221,14 @@ figures=[
  dict(stem='Figure_4_Focused_Scatter',x=478,y=637,w=360)]
 for x,y,name,caption in [
  (72,775,'Time-budget mismatch',
-  '**Sleep duration estimates.** Positive bars mean reported sleep exceeds the questionnaire estimate. Larger differences accompanied better perceived sleep, but the association did not pass FDR.'),
+  '**Sleep duration estimates.** Positive bars mean reported sleep exceeds calculated sleep. **Positive D was more common** among respondents reporting good sleep quality.'),
  (478,588,'Bedtime activities',
-  '**Bedtime activities.** Boxes compare total phone time in bed for respondents who selected each activity and those who did not. **Video showed the clearest contrast**; only this contrast passed FDR.'),
+  '**Bedtime activities.** Boxes compare selected and not-selected groups. Video, Study/work and Read/browse showed longer phone use; Socialize/chat and Play games differed less.'),
  (72,588,'Phone use and sleep quality',
-  '**Phone use and sleep quality.** Cells compare phone–sleep correlations overall and by study stage. **Overall links were weak**; undergraduates showed positive correlations, but none passed FDR.'),
+  '**Phone use and sleep quality.** Cells show correlations in this sample. Overall values were near zero; the undergraduate group showed positive correlations and the doctor group weak negative correlations.'),
  (478,775,'Daytime sleepiness',
-  '**Daytime sleepiness.** Each dot is a respondent. Dark dots show weekly sleepiness despite at least 7 hours of sleep and good self-rated quality: **14 of 42 respondents** (33%; 95% CI 21–48%).')]:
-    item('Figure caption '+name,caption,x+5,y+3,350,28,False,INK,maxh=36)
+  '**Daytime sleepiness.** Dark dots show weekly sleepiness in 14 of 42 good sleepers (33%; 95% CI 21–48%). **Good sleep at night** can coexist with daytime sleepiness.')]:
+    item('Figure caption '+name,caption,x+5,y+3,350,30,False,INK,maxh=39)
 # Light/dark paired rules echo the existing phone frame without new card borders.
 line('Results horizontal highlight',73,632,838,632,'#EFF6FC',.9)
 line('Results horizontal rule',73,632.6,838,632.6,LINE,.35)
@@ -338,10 +342,12 @@ for v in items:
         body=s.find('p:txBody',NS)
         for p in body.findall('a:p',NS):body.remove(p)
         for j,paragraph in enumerate(v['paragraphs']):
-            p=el('a:p',body);pp=el('a:pPr',p,algn='l',marL=9*MM,marR=0,indent=-6*MM)
+            p=el('a:p',body);pp=el('a:pPr',p,algn='l',marL=v['indent']*MM,marR=0,indent=-6*MM if v['markers'] else 0)
             sp=el('a:lnSpc',pp);el('a:spcPts',sp,val=round(v['size']*1.12*100))
             after=el('a:spcAft',pp);el('a:spcPts',after,val=round(v['gap']*72/25.4*100) if j+1<len(v['paragraphs']) else 0)
-            el('a:buSzPct',pp,val=110000);el('a:buFont',pp,typeface=BODY_FONT);el('a:buChar',pp,char='•')
+            if v['markers']:
+                el('a:buSzPct',pp,val=110000);el('a:buFont',pp,typeface=BODY_FONT);el('a:buChar',pp,char='•')
+            else:el('a:buNone',pp)
             for k,line_text in enumerate(paragraph.split('\n')):
                 if k:el('a:br',p)
                 for phrase,isbold in rich_runs(line_text,v['bold']):
@@ -451,8 +457,8 @@ for v in items:
     else:
         yy=v['y'];lh=v['size']*25.4/72*1.12
         for paragraph in v['paragraphs']:
-            tex_text('•',v['x']+2,yy,5,v['size'],False,v['color'])
-            tex_text(paragraph,v['x']+9,yy,v['w']-9,v['size'],False,v['color'])
+            if v['markers']:tex_text('•',v['x']+2,yy,5,v['size'],False,v['color'])
+            tex_text(paragraph,v['x']+v['indent'],yy,v['w']-v['indent'],v['size'],False,v['color'])
             yy+=len(paragraph.split('\n'))*lh+v['gap']
 tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={LOGO['x']}mm,yshift=-{LOGO['y']}mm]current page.north west) {{\\includegraphics[width={LOGO['w']}mm]{{../assets/tsinghua_official_logo_source_excerpt.pdf}}}};")
 for art in MASCOTS:
@@ -471,16 +477,16 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  original_picture_count=7,original_picture_xml_preserved=True,original_image_bytes_preserved=True,original_icon_shapes=65,
  icon_changes='Translation only, ahead of centered section labels',icon_moves=icon_moves,all_body_text_native_editable=True,
  chart_marks_are_editable_native_shapes=True,figure_count=4,methods_graphic_native_editable=True,
- native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets'),logo_original_vector_paths=True,
- body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=40,contact='cy-huang22@mails.tsinghua.edu.cn',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
+ native_bullet_count=sum(len(x['paragraphs']) for x in items if x['kind']=='bullets' and x['markers']),logo_original_vector_paths=True,
+ body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=41,contact='cy-huang22@mails.tsinghua.edu.cn · Group 1',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams',
              methods_formula='LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation',
-             methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding',
+             methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Append Group 1, retain 40 pt Motivation with selective emphasis, clarify four plot captions and labels, and remove floating sleepiness counts; preserve all data marks and section regions',
+             spacing_revision='Expand Motivation to four research questions without bullets; enlarge Questionnaire and method labels; use 30 pt descriptive Results captions, matching activity names, upper vector D equation and a short sleepiness cue',
              study_stage_labels=['overall','undergraduate','master','doctor'],
-             bedtime_activity_labels=['Video','Study/work','Reading/browsing','Social/messaging','Gaming'],
+             bedtime_activity_labels=['Video','Study/work','Read/browse','Socialize/chat','Play games'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',
              methods_safe_inset_mm=[370,205,867,362],
              sleepiness_criteria=['At least 7 hours of sleep','Very good or fairly good sleep quality'])

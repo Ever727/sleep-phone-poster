@@ -7,7 +7,9 @@ os.environ['MPLCONFIGDIR']=str(ROOT/'validation/matplotlib')
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from matplotlib.patches import Patch, Rectangle
+from matplotlib.patches import Patch, Rectangle, PathPatch
+from matplotlib.textpath import TextPath
+from matplotlib.transforms import Affine2D
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.colorbar import ColorbarBase
 from matplotlib.cbook import boxplot_stats
@@ -23,10 +25,10 @@ WARM='#C29B87'; DEEP_WARM='#9C5A4D'; INK='#27343E'; MUTED='#66747E'; LINE='#4651
 PALETTE=dict(primary=BLUE,reference=GREY,very_good=DEEP_BLUE,fairly_good=BLUE,
              fairly_poor=WARM,very_poor=DEEP_WARM,ink=INK,outline=LINE)
 (ROOT/'code/palette.json').write_text(json.dumps(PALETTE,indent=2))
-plt.rcParams.update({'font.family':'Arial','font.size':12.5,'text.color':INK,
-    'axes.labelcolor':INK,'xtick.color':INK,'ytick.color':INK,'axes.labelsize':12.5,
-    'xtick.labelsize':12.5,'ytick.labelsize':12.5,'axes.edgecolor':LINE,'axes.linewidth':.65,
-    'svg.fonttype':'none','pdf.fonttype':42,'axes.unicode_minus':False})
+plt.rcParams.update({'font.family':'Arial','font.size':13.5,'text.color':INK,
+    'axes.labelcolor':INK,'xtick.color':INK,'ytick.color':INK,'axes.labelsize':13.5,
+    'xtick.labelsize':13.5,'ytick.labelsize':13.5,'axes.edgecolor':LINE,'axes.linewidth':.65,
+    'svg.fonttype':'none','pdf.fonttype':42,'axes.unicode_minus':False,'mathtext.fontset':'cm'})
 d=pd.read_csv(ROOT/'inputs/own62.csv')
 results=pd.read_csv(ROOT/'inputs/own_results_frozen.csv')
 a=results
@@ -65,7 +67,7 @@ np.testing.assert_allclose(gap,d.discrepancy_min)
 ordered=d.assign(gap_minutes=gap).sort_values(['gap_minutes','respondent_id'])
 assert [(gap>0).sum(),(gap<0).sum(),(gap==0).sum()]==[45,16,1]
 fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
-ax=fig.add_axes([.115,.22,.865,.64],facecolor='none')
+ax=fig.add_axes([.115,.12,.865,.67],facecolor='none')
 colors=[DEEP_BLUE,BLUE,WARM,DEEP_WARM]
 bars=ax.bar(np.arange(62),ordered.gap_minutes,width=.88,
             color=[colors[int(q)] for q in ordered.quality_bad],edgecolor='none',zorder=3)
@@ -79,16 +81,28 @@ ax.xaxis.labelpad=8;ax.yaxis.labelpad=7
 for s in ['top','right','bottom']:ax.spines[s].set_visible(False)
 ax.spines['left'].set_color('#AFBBC3');ax.spines['left'].set_linewidth(.5)
 ax.tick_params(axis='y',length=3,width=.5)
-fig.text(.115,.942,'Sleep quality',size=12.5,color=INK,va='center',weight='bold')
-fig.text(.54,.012,'D = reported sleep − calculated sleep',size=11,color=INK,ha='center',va='bottom')
+fig.text(.115,.86,'Sleep quality',size=13,color=INK,va='center',weight='bold')
+# Computer Modern math is emitted as vector outlines, preserving italic symbols
+# and roman subscripts in both the independent figure and the editable poster.
+formula=TextPath((0,0),r'$D = S_{\mathrm{reported}} - S_{\mathrm{calculated}}$',size=15,usetex=False)
+fb=formula.get_extents()
+ft=Affine2D().translate(.55*7.2*72-fb.x0-fb.width/2,.945*2.75*72-fb.y0-fb.height/2).scale(1/72)+fig.dpi_scale_trans
+formula_patch=PathPatch(formula,transform=ft,facecolor=INK,edgecolor='none',clip_on=False)
+formula_patch.set_gid('time_difference_equation');fig.add_artist(formula_patch)
 fig.legend(handles=[Patch(facecolor=c,edgecolor='none',label=l) for c,l in zip(colors,
     ['Very good','Fairly good','Fairly poor','Very poor'])],loc='center left',
-    bbox_to_anchor=(.295,.942),ncol=4,frameon=False,fontsize=12.5,handlelength=.85,
-    handletextpad=.45,columnspacing=1.1,borderaxespad=0)
+    bbox_to_anchor=(.295,.86),ncol=4,frameon=False,fontsize=13,handlelength=.8,
+    handletextpad=.35,columnspacing=.8,borderaxespad=0)
 np.testing.assert_allclose([x.get_height() for x in bars],ordered.gap_minutes)
 save(fig,'Figure_1_Time_Budget')
 ordered[['respondent_id','gap_minutes','quality_bad']].to_csv(ROOT/'tables/Figure_1_Values.csv',index=False)
 results.loc[results.family.eq('B1_budget')].to_csv(ROOT/'tables/Figure_1_Statistics.csv',index=False)
+quality_summary=[]
+for label,mask in [('Very/fairly good',d.quality_bad.le(1)),('Fairly/very poor',d.quality_bad.ge(2))]:
+    n=int(mask.sum());k=int((mask&gap.gt(0)).sum())
+    quality_summary.append(dict(quality_group=label,n=n,positive_D=k,proportion_positive_D=k/n))
+assert [(r['positive_D'],r['n']) for r in quality_summary]==[(36,46),(9,16)]
+pd.DataFrame(quality_summary).to_csv(ROOT/'tables/Figure_1_Positive_D_by_Quality.csv',index=False)
 
 # 2. Five activity rows, all observed points; new range contains every survey value.
 points=pd.read_csv(ROOT/'inputs/activity_display_values.csv')
@@ -106,13 +120,13 @@ ax.tick_params(axis='x',length=3,width=.65)
 fig.legend(handles=[Patch(facecolor=matplotlib.colors.to_rgba(BLUE,.48),edgecolor=LINE,lw=.7,
                           label='Selected activity'),
                     Patch(facecolor=GREY,edgecolor=LINE,lw=.7,label='Not selected')],
-           loc='center',bbox_to_anchor=(.65,.920),ncol=2,frameon=False,fontsize=12.5,
+           loc='center',bbox_to_anchor=(.65,.920),ncol=2,frameon=False,fontsize=13.5,
            handlelength=1.1,handletextpad=.5,columnspacing=1.3)
 row_labels=[]; n_labels=[]; sizes=[]
 for activity,label,y in [('video','Video',4),('work','Study/work',3.15),
-                         ('read','Reading/browsing',2.3),('social','Social/messaging',1.45),
-                         ('game','Gaming',.6)]:
-    row_labels.append(fig.text(.018,.22+.66*(y-.12)/4.36,label,ha='left',va='center',size=12.5))
+                         ('read','Read/browse',2.3),('social','Socialize/chat',1.45),
+                         ('game','Play games',.6)]:
+    row_labels.append(fig.text(.018,.22+.66*(y-.12)/4.36,label,ha='left',va='center',size=13.5))
     for present,off in [(1,.155),(0,-.155)]:
         q=points.loc[points.activity.eq(activity)&points.with_activity.eq(present)]
         vals=q.minutes.to_numpy(); ys=q.display_y.to_numpy()-1
@@ -135,7 +149,7 @@ for activity,label,y in [('video','Video',4),('work','Study/work',3.15),
                         edgecolors='none',zorder=3,clip_on=False)
         np.testing.assert_allclose(np.asarray(dots.get_offsets())[:,0],vals)
         n_labels.append(ax.annotate(f'n = {len(q)}',xy=(0,y+off),xytext=(-8,0),
-                         textcoords='offset points',ha='right',va='center',fontsize=12.5,
+                         textcoords='offset points',ha='right',va='center',fontsize=13.5,
                          color=LINE,annotation_clip=False))
         sizes.append(len(q))
 renderer=check_bounds(fig)
@@ -157,16 +171,16 @@ def luminance(color):
 CMAP=LinearSegmentedColormap.from_list('sleep_correlations',[DEEP_BLUE,'#F7F6F2',WARM],N=257)
 NORM=Normalize(vmin=-1,vmax=1)
 fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
-ax=fig.add_axes([.31,.08,.53,.69],facecolor='none')
+ax=fig.add_axes([.31,.175,.53,.69],facecolor='none')
 ax.set(xlim=(0,3),ylim=(4,0),xticks=[.5,1.5,2.5],yticks=[.5,1.5,2.5,3.5],
        xticklabels=['All day','Before bed','In bed'],
        yticklabels=['overall (n = 62)','undergraduate (n = 12)','master (n = 13)','doctor (n = 37)'])
-ax.xaxis.tick_top();ax.tick_params(axis='both',length=0,pad=8,labelsize=12.5)
+ax.xaxis.tick_top();ax.tick_params(axis='both',length=0,pad=6,labelsize=13.5)
 for spine in ax.spines.values():spine.set_visible(False)
 ax.get_yticklabels()[0].set_weight('bold')
 for label in ax.get_xticklabels():label.set_weight('bold')
-fig.text(.575,.98,'Phone use duration',ha='center',va='top',size=12.5,weight='bold')
-fig.text(.31,.008,'Positive ρ = longer use with poorer sleep',ha='left',va='bottom',size=11)
+fig.text(.575,.105,'Phone use duration',ha='center',va='center',size=13.5,weight='bold')
+fig.text(.31,.005,'Positive ρ = longer phone use with poorer sleep',ha='left',va='bottom',size=11.5)
 rows=[]
 for i,stage in enumerate([None,'Undergraduate','Master','Doctoral']):
     g=d if stage is None else d.loc[d.stage.eq(stage)]
@@ -185,7 +199,7 @@ for i,stage in enumerate([None,'Undergraduate','Master','Doctoral']):
         contrast=(luminance(color)+.05)/(luminance(INK)+.05)
         assert contrast>=4.5,contrast
         label='0.00' if abs(v)<.005 else f'{v:+.2f}'
-        ax.text(j+.5,i+.5,label,ha='center',va='center',size=14,color=INK,
+        ax.text(j+.5,i+.5,label,ha='center',va='center',size=15,color=INK,
                 weight='bold' if stage is None else 'normal')
         r.update(display_group='Overall' if stage is None else stage,
                  display_window=['Daily','Before bed','After going to bed'][j],display_value=label,
@@ -194,13 +208,13 @@ for i,stage in enumerate([None,'Undergraduate','Master','Doctoral']):
         rows.append(r)
 # A slightly wider seam distinguishes the pooled row from subgroup rows.
 ax.axhline(1,color='white',lw=2.6)
-cax=fig.add_axes([.878,.08,.023,.69],facecolor='none')
+cax=fig.add_axes([.878,.175,.023,.69],facecolor='none')
 cb=ColorbarBase(cax,cmap=CMAP,norm=NORM,orientation='vertical',ticks=[-1,-.5,0,.5,1])
 cb.solids.set_rasterized(False)
 cb.solids.set_edgecolor('face')
-cb.outline.set_visible(False);cax.tick_params(length=2,width=.5,pad=3,labelsize=12.5)
+cb.outline.set_visible(False);cax.tick_params(length=2,width=.5,pad=3,labelsize=13)
 cax.set_yticklabels(['-1','-0.5','0','+0.5','+1'])
-cax.set_title('Spearman ρ',fontsize=11,pad=8,weight='bold')
+cax.set_title('Spearman ρ',fontsize=12,pad=6,weight='bold')
 assert len(rows)==12 and all(r['q_bh']>.05 for r in rows)
 save(fig,'Figure_3_Correlation_Heatmap')
 pd.DataFrame(rows).to_csv(ROOT/'tables/Figure_3_Heatmap_Statistics.csv',index=False)

@@ -22,9 +22,9 @@ from statsmodels.stats.proportion import proportion_confint
 
 BLUE='#355C7D';PALE_BLUE='#D7E4EB';PALE_EDGE='#66869B'
 GREY='#6F8291';INK='#27343E';MUTED='#66747E'
-plt.rcParams.update({'font.family':'Arial','font.size':12.5,'text.color':INK,
-    'axes.labelcolor':INK,'xtick.color':INK,'ytick.color':INK,'axes.labelsize':12.5,
-    'xtick.labelsize':12.5,'ytick.labelsize':12.5,'axes.edgecolor':MUTED,'axes.linewidth':.6,
+plt.rcParams.update({'font.family':'Arial','font.size':13.5,'text.color':INK,
+    'axes.labelcolor':INK,'xtick.color':INK,'ytick.color':INK,'axes.labelsize':13.5,
+    'xtick.labelsize':13.5,'ytick.labelsize':13.5,'axes.edgecolor':MUTED,'axes.linewidth':.6,
     'svg.fonttype':'none','pdf.fonttype':42,'axes.unicode_minus':False})
 d=pd.read_csv(ROOT/'inputs/own62.csv').sort_values('respondent_id').copy()
 old=pd.read_csv(ROOT/'inputs/reference_scatter_values.csv').set_index('respondent_id')
@@ -116,17 +116,22 @@ for group,face,edge,z in [('Other respondents','none',GREY,2),
     np.testing.assert_allclose(np.asarray(points.get_offsets())[:,0],g.sleep_hours)
     np.testing.assert_allclose(np.asarray(points.get_offsets())[:,1],g.display_y)
 
-# The 14/42 result belongs in the caption; the plot highlights respondents only.
-fig.text(.025,.52,'Daytime sleepiness',rotation=90,ha='center',va='center',size=12.5,weight='bold')
-fig.text(.57,.062,'Reported sleep duration (h)',ha='center',va='center',size=12.5,weight='bold')
-fig.text(.17,.95,'n = 62',ha='left',va='center',size=12.5)
+# A short reading cue directs attention to the highlighted respondents. The
+# fraction, percentage and interval remain in the caption rather than the plot.
+cue=ax.annotate('Good sleep,\nstill sleepy',xy=(8.20,2.12),xytext=(9.12,2.35),
+    ha='center',va='center',size=14,weight='bold',color=BLUE,linespacing=1.1,
+    arrowprops=dict(arrowstyle='-',color=BLUE,lw=.75,shrinkA=4,shrinkB=3))
+cue.set_gid('sleepiness_callout');cue.arrow_patch.set_gid('sleepiness_callout_leader')
+fig.text(.025,.52,'Daytime sleepiness',rotation=90,ha='center',va='center',size=13.5,weight='bold')
+fig.text(.57,.062,'Reported sleep duration (h)',ha='center',va='center',size=13.5,weight='bold')
+fig.text(.17,.95,'n = 62',ha='left',va='center',size=13.5)
 cohort_handle=(Line2D([],[],ls='none',marker='o',ms=3.6,mfc=PALE_BLUE,mec=PALE_EDGE,mew=.35),
                Line2D([],[],ls='none',marker='o',ms=4.6,mfc=BLUE,mec=INK,mew=.5))
 other_handle=Line2D([],[],ls='none',marker='o',ms=3.6,mfc='none',mec=GREY,mew=.7)
 fig.legend(handles=[cohort_handle,other_handle],
            labels=['≥7 h and good sleep quality','Other respondents'],
            handler_map={tuple:HandlerTuple(ndivide=None,pad=.25)},
-           loc='center right',bbox_to_anchor=(.985,.95),ncol=2,frameon=False,fontsize=12.5,
+           loc='center right',bbox_to_anchor=(.985,.95),ncol=2,frameon=False,fontsize=13,
            handlelength=1.65,handletextpad=.5,columnspacing=1.1,borderaxespad=0)
 
 fig.canvas.draw();renderer=fig.canvas.get_renderer();w,h=fig.canvas.get_width_height()
@@ -134,7 +139,11 @@ for t in fig.findobj(match=matplotlib.text.Text):
     if t.get_visible() and t.get_text():
         b=t.get_window_extent(renderer)
         assert b.x0>=-.5 and b.y0>=-.5 and b.x1<=w+.5 and b.y1<=h+.5,t.get_text()
-assert len(ax.texts)==0
+assert len(ax.texts)==1
+cue_box=cue.get_window_extent(renderer)
+for _,row in d.iterrows():
+    x,y=ax.transData.transform([row.sleep_hours,row.display_y]);r=row.radius_pt*fig.dpi/72
+    assert not (cue_box.x0-r<=x<=cue_box.x1+r and cue_box.y0-r<=y<=cue_box.y1+r)
 
 stem='Figure_4_Focused_Scatter'
 for ext in ['svg','pdf','png']:
@@ -167,6 +176,7 @@ audit=dict(n=62,highlighted=14,other_in_cohort=28,outside_cohort=20,cohort_n=42,
     all_marker_extents_within_frequency_category=True,
     minimum_marker_clearance_pt=min(clearances),labels_cover_zero_points=True,
     floating_count_annotation_removed=True,subgroup_count_reported_in_caption=True,
+    qualitative_annotation='Good sleep, still sleepy',annotation_covers_zero_points=True,
     canvas_inches=FIGSIZE,old_scatter_canvas_inches=[7.2,4.25],
     old_category_spacing_inches=4.25*.655/(3.4-(-.4)),
     new_category_spacing_inches=FIGSIZE[1]*AXPOS[3]/(YLIM[1]-YLIM[0]),

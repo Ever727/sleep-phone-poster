@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — GROUP 1 AND CLEARER FIGURE READING, 2026-12-07
+DESIGN AND SOURCE RECORD — FULLER QUESTIONS, LARGER TYPE AND DESCRIPTIVE RESULTS, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -17,16 +17,16 @@ university/conference logos, authors, claims and mascot are not reused.
 Typography at full physical size
 Times New Roman for poster title, section headings and prose; Arial for
 scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt;
-section headings 44 pt; body 30–31 pt; continuous captions 28 pt with bold topic
-leads; Methods questionnaire heading 34 pt; analysis headings 27 pt; diagram
-labels 21.5–23 pt; common bottom method labels 22 pt; LaTeX vector formula 90 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
+section headings 44 pt; body 30–31 pt; continuous captions 30 pt with bold topic
+leads; Methods questionnaire heading 38 pt, with n = 62 at 26 pt; analysis headings 27 pt; diagram
+labels 21.5–23 pt; common bottom method labels 23 pt; LaTeX vector formula 90 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
 References are 16 pt in three full-width lines, with no References heading.
 Main prose is regular weight in #243B50; headings use #203B5D or #355C7D.
 The four figures retain their unified blue, neutral and muted tan palette.
 Print PDF embeds the used fonts. Editable PPTX needs these fonts installed.
 
 Content structure
-Motivation replaces Introduction. It contains expanded Background and Question bullets only, with no Approach or Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
+Motivation replaces Introduction. It contains Background and a fuller Question as two unbulleted paragraphs, with no Approach or Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
 Methods uses a compact questionnaire panel and one expanded analysis panel, with
 four colored rounded sections inside the latter. One bold right arrow connects
 the questionnaire to the analysis topics. The original outer module is preserved.
@@ -46,19 +46,19 @@ The combined sentence reads “Compare in-bed phone time by activity using
 Mann–Whitney U tests.” This is total phone time, not minutes spent on one activity.
 The sleep-estimate card retains D = S_reported - (T - L - P), the underbrace,
 and all three original bed, clock and phone icons. T means Time in bed, L means
-Time to fall asleep and P means Phone time in bed. Its method sentence reads “Relate D to sleep quality with Spearman.”
+Time to fall asleep and P means Phone time in bed. Its method sentence reads “Use Spearman for D and sleep quality.”
 The vector asset is unchanged; it is displayed at 90 mm wide to fit the shorter lower card. The original-size
 cartoon keys and text remain, with internal spacing adjusted to the new location.
 Upper analysis cards remain 154 by 72 mm and lower cards 154 by 67 mm. All
-method sentences are 22 pt and have 1.5 mm bottom padding. Three use two lines;
+method sentences are 23 pt and have 1.5 mm bottom padding. Three use two lines;
 the short sentence referencing D uses one. Each starts with an action verb and
 ends with a full stop; none uses quotation marks, a colon or parentheses.
 The Questionnaire frame remains 133 by 126 mm, with eight 28-mm icon backgrounds
 and a shared 20 pt BH-FDR footnote below it.
 The fourth retains both sleep criteria: “At least 7 hours of sleep” and
 “Very good or fairly good sleep quality”. Their two boxes and connecting bracket
-are compacted internally to fit a two-line method sentence: “Estimate the weekly
-sleepiness proportion with a Wilson 95% confidence interval.” Its right-hand box
+are compacted internally to fit a two-line method sentence: “Estimate weekly
+sleepiness prevalence with a Wilson 95% confidence interval.” Its right-hand box
 still reads “Sleepy at least once a week”. The point estimate and interval are unchanged.
 These icons are conceptual diagrams and do not depict invented participant counts.
 The lower Methods poses exchange places: the presenter sits at lower left at
@@ -67,9 +67,10 @@ pose stays at upper right at 50 mm. All three retain their alpha channels.
 Routine data organization no longer occupies a separate stage. The supplied
 Methods PDF is a proposal; final n=62 and actual wording are used. No standard
 PSQI total or completed external-data analysis is claimed.
-Motivation is rewritten as two fuller bullets and enlarged from 36 to 40 pt. Its
+Motivation uses two unbulleted paragraphs at 41 pt; the Question covers study stage,
+activity, sleep estimates and daytime sleepiness. Its
 text starts at y = 203 mm and remains above the reader illustration within the
-original module. The line spacing is unchanged and the inter-bullet gap is 9 mm.
+original module. The line spacing is unchanged and the paragraph gap is 6 mm.
 The user-provided contact email is followed by a middle dot and bold Group 1, at 32 pt.
 Results contains four unnumbered plots with continuous short scientific captions,
 each beginning with a bold topic phrase rather than a separate headline.
@@ -114,7 +115,8 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. All plotted marks retain their coordinates, sizes and styles from v35.
+prior edition. All original values and encodings remain. D bars use a 4.7% taller display area;
+the heatmap shifts upward. Boxplot and scatter data geometry is identical to v36.
 Figure labels are clearer, while the 6.1875 mm downward legend adjustment in Figure 2 remains. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
@@ -143,15 +145,25 @@ The factual Background claim retains reference [1], checked against the primary
 article again on 2026-12-07. The observation about total duration and the research
 question are study rationale, not claimed causal or empirical findings.
 
-Current revision v36
-Group 1 follows the contact email. Motivation remains two 40 pt bullets with
-identical wording; poorer sleep quality and Tsinghua students receive bold emphasis.
-Figure axes and selected caption phrases are bold. Captions state how to read the
-plot and its main result, with FDR context retained where necessary. The heatmap
-names Spearman rho and explains its positive direction. The activity legend says
-Selected activity / Not selected. Sleep-estimate labels define D without claiming
-an objective sleep error. The scatter x-axis specifies reported sleep duration;
-14/42 and its percentage appear only in the caption and supporting tables, not
-as floating text over the data. All analytical inputs and all ten tables are
-byte-identical to v35; SVG data-mark geometry and styles are compared directly.
-Methods, Discussion, Key Insight, original template regions and decorations stay exact.
+Current revision v37
+Motivation has no bullet dots and uses 41 pt type. The full Question addresses all
+four analyses. Questionnaire is a 38 pt bold word plus an independently aligned
+26 pt n = 62 label, preventing an unwanted line break over the icons. Method
+sentences use 23 pt with consistent bottom padding; the D sentence is shortened
+to “Use Spearman for D and sleep quality.” Results captions use 30 pt. Plot axes
+and most labels increase to 13.5 pt in the 7.2-inch source figures.
+Activities use Video, Study/work, Read/browse, Socialize/chat and Play games in
+Methods and Results; “Multi-select” makes multi-select status explicit.
+The heatmap caption includes the doctor group's weak negative correlations;
+Phone use duration appears below, and the directional key says longer phone use.
+The D equation above its bars uses Computer Modern vector math, with italic D/S
+and roman reported/calculated subscripts. The D area grows 4.7% in height. Its
+caption describes positive D as more common in the good-quality group; independently
+checked counts are 36/46 versus 9/16. This adds a descriptive table, not a new test.
+The sleepiness plot uses “Good sleep, still sleepy” with a fine leader clear of all
+respondent markers. The caption ends with an intuitive coexistence conclusion.
+FDR clauses are removed from Results prose at the user's request. Full effects,
+intervals, p and q remain unchanged in supplementary tables and notes; the Methods
+correction footnote remains. No result is described as statistically significant
+or causal. Original template regions, Methods formula and icons, seven characters,
+team Discussion, Key Insight, author order, email and Group 1 are preserved.

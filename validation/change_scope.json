@@ -6,7 +6,8 @@
   "figure_data_geometry": {
     "Figure_1_Time_Budget_transparent.svg": {
       "data_groups_compared": 66,
-      "data_geometry_and_styles_identical": true
+      "frozen_values_and_colors_preserved": true,
+      "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
     },
     "Figure_2_Activities_transparent.svg": {
       "data_groups_compared": 72,
@@ -14,7 +15,8 @@
     },
     "Figure_3_Correlation_Heatmap_transparent.svg": {
       "data_groups_compared": 14,
-      "data_geometry_and_styles_identical": true
+      "frozen_values_and_colors_preserved": true,
+      "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
     },
     "Figure_4_Focused_Scatter_transparent.svg": {
       "data_groups_compared": 9,
@@ -27,6 +29,25 @@
   "v30_symbolic_formula_assets_restored": true,
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": false,
+  "positive_D_by_quality": {
+    "good": [
+      36,
+      46
+    ],
+    "poor": [
+      9,
+      16
+    ],
+    "descriptive_only": true
+  },
+  "results_formula": "Computer Modern math with italic variables and roman subscripts; vector paths above bars",
+  "larger_type_pt": {
+    "Motivation": 41,
+    "Questionnaire": 38,
+    "method_sentences": 23,
+    "Results_captions": 30,
+    "plot_axes": 13.5
+  },
   "sample_size_verified": 62,
   "sleepiness_proportion": {
     "n": "42",
@@ -36,22 +57,33 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v35": [
-    "Contact",
+  "changed_visible_text_items_from_v36": [
     "Motivation body",
+    "Method step Questionnaire",
+    "Method questionnaire sample size",
+    "Method analysis heading Bedtime activities",
+    "Method activity multi-select",
+    "Method activity names 229",
+    "Method activity names 239",
+    "Method activity Selected",
+    "Method activity Not selected",
+    "Method statistic Phone use and sleep quality",
+    "Method statistic Bedtime activities",
+    "Method statistic Sleep duration estimates",
+    "Method statistic Daytime sleepiness",
     "Figure caption Time-budget mismatch",
     "Figure caption Bedtime activities",
     "Figure caption Phone use and sleep quality",
     "Figure caption Daytime sleepiness"
   ],
   "motivation_revision": {
-    "bullets": 2,
-    "font_size_pt": 40,
-    "wording_preserved": true,
-    "selective_bold_added": true,
-    "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
+    "bullets": 0,
+    "paragraphs": 2,
+    "font_size_pt": 41,
+    "questions_cover_four_dimensions": true,
+    "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Question. In Tsinghua students, how do phone\u2013sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?"
   },
-  "contact_group1_appended": true,
+  "contact_group1_retained": true,
   "interaction_clause_removed_from_methods": true,
   "reading_order": [
     "Phone use and sleep quality",
@@ -63,10 +95,10 @@
   "method_sentences": [
     "Correlate phone time with sleep quality using Spearman correlation.",
     "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
-    "Relate D to sleep quality with Spearman.",
-    "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
+    "Use Spearman for D and sleep quality.",
+    "Estimate weekly sleepiness prevalence with a Wilson 95% confidence interval."
   ],
-  "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 22 pt bold with 1.5 mm bottom padding",
+  "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 23 pt bold with 1.5 mm bottom padding",
   "unrelated_text_and_geometry_unchanged": true,
   "method_text_frame_overlaps": [],
   "header_icon_clearances": [

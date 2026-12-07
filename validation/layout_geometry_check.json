@@ -3,14 +3,14 @@
   "findings": [],
   "font_policy": {
     "chart_workbook_text_uses": {},
-    "checked_text_script_count": 206,
+    "checked_text_script_count": 207,
     "native_font_rendering_verified": false,
     "observed_font_families": [
       "Arial",
       "Times New Roman"
     ],
     "observed_font_use_counts": {
-      "Arial": 80,
+      "Arial": 81,
       "Times New Roman": 126
     },
     "passed": true,

@@ -1,5 +1,5 @@
 {
-  "version": "v36 Group 1, selective emphasis, explanatory labels and captions, clean sleepiness scatter",
+  "version": "v37 Fuller questions, larger type, descriptive captions and clear figure reading",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -8,7 +8,8 @@
     "figure_data_geometry": {
       "Figure_1_Time_Budget_transparent.svg": {
         "data_groups_compared": 66,
-        "data_geometry_and_styles_identical": true
+        "frozen_values_and_colors_preserved": true,
+        "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
       },
       "Figure_2_Activities_transparent.svg": {
         "data_groups_compared": 72,
@@ -16,7 +17,8 @@
       },
       "Figure_3_Correlation_Heatmap_transparent.svg": {
         "data_groups_compared": 14,
-        "data_geometry_and_styles_identical": true
+        "frozen_values_and_colors_preserved": true,
+        "display_change": "D bars 4.7% taller with equation above; heatmap shifted upward for bottom axis title"
       },
       "Figure_4_Focused_Scatter_transparent.svg": {
         "data_groups_compared": 9,
@@ -29,6 +31,25 @@
     "v30_symbolic_formula_assets_restored": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": false,
+    "positive_D_by_quality": {
+      "good": [
+        36,
+        46
+      ],
+      "poor": [
+        9,
+        16
+      ],
+      "descriptive_only": true
+    },
+    "results_formula": "Computer Modern math with italic variables and roman subscripts; vector paths above bars",
+    "larger_type_pt": {
+      "Motivation": 41,
+      "Questionnaire": 38,
+      "method_sentences": 23,
+      "Results_captions": 30,
+      "plot_axes": 13.5
+    },
     "sample_size_verified": 62,
     "sleepiness_proportion": {
       "n": "42",
@@ -38,22 +59,33 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v35": [
-      "Contact",
+    "changed_visible_text_items_from_v36": [
       "Motivation body",
+      "Method step Questionnaire",
+      "Method questionnaire sample size",
+      "Method analysis heading Bedtime activities",
+      "Method activity multi-select",
+      "Method activity names 229",
+      "Method activity names 239",
+      "Method activity Selected",
+      "Method activity Not selected",
+      "Method statistic Phone use and sleep quality",
+      "Method statistic Bedtime activities",
+      "Method statistic Sleep duration estimates",
+      "Method statistic Daytime sleepiness",
       "Figure caption Time-budget mismatch",
       "Figure caption Bedtime activities",
       "Figure caption Phone use and sleep quality",
       "Figure caption Daytime sleepiness"
     ],
     "motivation_revision": {
-      "bullets": 2,
-      "font_size_pt": 40,
-      "wording_preserved": true,
-      "selective_bold_added": true,
-      "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
+      "bullets": 0,
+      "paragraphs": 2,
+      "font_size_pt": 41,
+      "questions_cover_four_dimensions": true,
+      "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Question. In Tsinghua students, how do phone\u2013sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?"
     },
-    "contact_group1_appended": true,
+    "contact_group1_retained": true,
     "interaction_clause_removed_from_methods": true,
     "reading_order": [
       "Phone use and sleep quality",
@@ -65,10 +97,10 @@
     "method_sentences": [
       "Correlate phone time with sleep quality using Spearman correlation.",
       "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
-      "Relate D to sleep quality with Spearman.",
-      "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
+      "Use Spearman for D and sleep quality.",
+      "Estimate weekly sleepiness prevalence with a Wilson 95% confidence interval."
     ],
-    "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 22 pt bold with 1.5 mm bottom padding",
+    "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 23 pt bold with 1.5 mm bottom padding",
     "unrelated_text_and_geometry_unchanged": true,
     "method_text_frame_overlaps": [],
     "header_icon_clearances": [
@@ -195,7 +227,7 @@
     "daytime_sleepiness_group_definition": "At least 7 hours and very/fairly good self-rated sleep",
     "proportion_uncertainty": "Wilson 95% CI",
     "multiple_testing": "BH-FDR",
-    "aligned_method_label_size_pt": 22,
+    "aligned_method_label_size_pt": 23,
     "method_label_bottom_padding_mm": 1.5,
     "card_sizes_mm": [
       [
@@ -216,7 +248,7 @@
       ]
     ],
     "questionnaire_label_size_pt": 22.5,
-    "motivation_font_size_pt": 40,
+    "motivation_font_size_pt": 41,
     "questionnaire_icon_backgrounds": 8,
     "questionnaire_frame_size_mm": [
       133,
@@ -224,7 +256,7 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": true,
+    "motivation_wording_unchanged": false,
     "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
     "results_caption_wording_unchanged": false,
     "title_unchanged": true,
@@ -251,13 +283,12 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "BWQWKE+ArialMT",
       "BZIVMZ+CMR17",
       "BZIVMZ+TimesNewRomanPSMT",
-      "CECFXM+ArialMT",
-      "DUDBUB+Arial-BoldMT",
+      "CWODZG+Arial-BoldMT",
       "EKKDVS+Arial-BoldMT",
-      "FKNJBF+ArialMT",
+      "ELVBNP+ArialMT",
+      "EOMHNY+ArialMT",
       "FVGEOS+ArialMT",
       "GITJYP+ArialMT",
       "GLJHLM+Arial-BoldMT",
@@ -273,7 +304,7 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 47,
+    "methods_prose_spans_checked": 49,
     "method_sentence_bounds": [
       {
         "name": "Method statistic Phone use and sleep quality",
@@ -323,31 +354,36 @@
       "DAAAAA+TimesNewRomanPSMT",
       "DBAAAA+ArialMT",
       "EAAAAA+TimesNewRomanPSMT",
+      "EBAAAA+ArialMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
+      "FBAAAA+Arial-BoldMT",
       "GAAAAA+TimesNewRomanPS-BoldMT",
-      "HAAAAA+TimesNewRomanPSMT",
-      "IAAAAA+TimesNewRomanPS-BoldMT",
+      "GBAAAA+ArialMT",
+      "HAAAAA+TimesNewRomanPS-BoldMT",
+      "HBAAAA+Arial-BoldMT",
+      "IAAAAA+TimesNewRomanPSMT",
+      "IBAAAA+Arial-BoldMT",
       "JAAAAA+TimesNewRomanPS-BoldMT",
-      "KAAAAA+TimesNewRomanPSMT",
+      "KAAAAA+TimesNewRomanPS-BoldMT",
       "LAAAAA+TimesNewRomanPSMT",
-      "MAAAAA+TimesNewRomanPS-BoldMT",
+      "MAAAAA+TimesNewRomanPSMT",
       "NAAAAA+TimesNewRomanPS-BoldMT",
-      "OAAAAA+TimesNewRomanPSMT",
+      "OAAAAA+TimesNewRomanPS-BoldMT",
       "PAAAAA+TimesNewRomanPSMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
       "RAAAAA+TimesNewRomanPS-BoldMT",
       "SAAAAA+TimesNewRomanPSMT",
       "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPSMT",
-      "VAAAAA+TimesNewRomanPS-BoldMT",
-      "WAAAAA+TimesNewRomanPSMT",
-      "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+Arial-BoldMT",
-      "ZAAAAA+ArialMT"
+      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "VAAAAA+TimesNewRomanPSMT",
+      "WAAAAA+TimesNewRomanPS-BoldMT",
+      "XAAAAA+TimesNewRomanPS-BoldMT",
+      "YAAAAA+TimesNewRomanPSMT",
+      "ZAAAAA+TimesNewRomanPSMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 47,
+    "methods_prose_spans_checked": 49,
     "method_sentence_bounds": [
       {
         "name": "Method statistic Phone use and sleep quality",
@@ -392,14 +428,14 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 206,
+      "checked_text_script_count": 207,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
         "Times New Roman"
       ],
       "observed_font_use_counts": {
-        "Arial": 80,
+        "Arial": 81,
         "Times New Roman": 126
       },
       "passed": true,
@@ -427,11 +463,12 @@
   "visual_review": {
     "status": "passed",
     "reviewed": [
-      "LaTeX full poster preview",
+      "LaTeX full poster",
+      "LaTeX Motivation and Methods detail",
       "LaTeX Results detail",
-      "LibreOffice full native poster preview"
+      "LibreOffice native full poster"
     ],
-    "findings": "Contact with Group 1 and selective bold render correctly. Four captions fit without clipping. Added plot labels remain clear. Floating scatter count and weekly-sleepiness text are absent. Original section regions, characters, Methods, Discussion and Key Insight are preserved.",
+    "findings": "Unbulleted Motivation covers all four questions. Questionnaire and n = 62 align on one row; the Multi-select cue sits beside the activity heading. Enlarged Methods text stays inside cards with no glyph overlaps. Results captions fit in three lines, the upper D equation is intact and the sleepiness cue avoids data points. Original decorations and region sizes remain.",
     "renderers": [
       "LibreOffice Impress PDF export",
       "Tectonic LaTeX and Poppler"
