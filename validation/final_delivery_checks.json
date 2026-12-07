@@ -1,5 +1,5 @@
 {
-  "version": "v33 Core phone\u2013sleep question first, revised title and explicit Methods labels",
+  "version": "v34 Parallel analysis-method sentences and explicit sleepiness proportion",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -12,31 +12,38 @@
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true,
     "sample_size_verified": 62,
-    "changed_visible_text_items_from_v32": [
-      "Title",
-      "Method step Questionnaire",
-      "Method analysis heading Phone use and sleep quality",
-      "Method analysis heading Sleep duration estimates",
-      "Method formula label T",
-      "Method formula label L",
-      "Method formula label P",
-      "Method association group overall",
-      "Method association group undergraduate",
-      "Method association group master",
-      "Method association group doctor",
+    "sleepiness_proportion": {
+      "n": "42",
+      "k": "14",
+      "proportion": "0.3333333333333333",
+      "ci_low": "0.2101246707235726",
+      "ci_high": "0.48447492623166205",
+      "CI_method": "Wilson 95%"
+    },
+    "changed_visible_text_items_from_v33": [
+      "Method sleepiness Sleep duration",
+      "Method sleepiness Sleep quality",
+      "Method sleepiness count",
       "Method statistic Phone use and sleep quality",
+      "Method statistic Bedtime activities",
       "Method statistic Sleep duration estimates",
-      "Figure caption Time-budget mismatch",
-      "Figure caption Phone use and sleep quality"
+      "Method statistic Daytime sleepiness"
     ],
+    "activity_description_merged_into_method_sentence": true,
     "reading_order": [
       "Phone use and sleep quality",
       "Bedtime activities",
       "Sleep duration estimates",
       "Daytime sleepiness"
     ],
-    "original_formula_icons_preserved_at_original_size": 3,
-    "interaction_method_named_explicitly": true,
+    "formula_icons_and_all_cartoon_positions_unchanged": true,
+    "method_sentences": [
+      "Correlate phone time with sleep quality using Spearman; test stage interactions.",
+      "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
+      "Relate D to sleep quality with Spearman.",
+      "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
+    ],
+    "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 22 pt bold with 1.5 mm bottom padding",
     "unrelated_text_and_geometry_unchanged": true,
     "method_text_frame_overlaps": [],
     "header_icon_clearances": [
@@ -195,9 +202,10 @@
     "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn",
     "results_caption_wording_unchanged": true,
-    "title_updated": true,
+    "title_unchanged": true,
     "core_question_first": true,
     "questionnaire_n": 62,
+    "method_sentences_unified": true,
     "methods_mascot_heights_mm": {
       "presenter_lower_left": 60,
       "questionnaire_lower_middle": 56,
@@ -236,7 +244,29 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 47
+    "methods_prose_spans_checked": 47,
+    "method_sentence_bounds": [
+      {
+        "name": "Method statistic Phone use and sleep quality",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Bedtime activities",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Sleep duration estimates",
+        "glyph_rectangles": 1,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Daytime sleepiness",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      }
+    ]
   },
   "native_render": {
     "canvas_mm": [
@@ -280,7 +310,29 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 47
+    "methods_prose_spans_checked": 47,
+    "method_sentence_bounds": [
+      {
+        "name": "Method statistic Phone use and sleep quality",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Bedtime activities",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Sleep duration estimates",
+        "glyph_rectangles": 1,
+        "inside_card": true
+      },
+      {
+        "name": "Method statistic Daytime sleepiness",
+        "glyph_rectangles": 2,
+        "inside_card": true
+      }
+    ]
   },
   "package_integrity": {
     "chart_count": 0,
@@ -329,5 +381,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: full poster and Methods detail inspected in LaTeX print rendering and the LibreOffice rendering of the native editable PPTX. Correct title, n = 62, explicit Spearman variables and the shared phone\u2013sleep-first reading order; formula retained; no clipping, overlapping prose or character/text collisions observed."
+  "visual_review": "Passed: full poster and enlarged Methods inspected in the print PDF and native PPTX rendering. All four complete action-led descriptions remain within their cards; uniform size, punctuation and bottom alignment; formula and original illustrations preserved. The D sentence was shortened to prevent a LaTeX-only line wrap."
 }

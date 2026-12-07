@@ -1,5 +1,5 @@
 {
-  "version": "v33",
+  "version": "v34",
   "title": "Bedtime Smartphone Use and Sleep Quality",
   "file_count": 92,
   "files": [
@@ -10,8 +10,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 12926,
-      "sha256": "a5ede45a2bf89c7fae15606231ad70cba14cdaa0732b85930215f5af6d2104d6"
+      "size_bytes": 13875,
+      "sha256": "2cb227c4983a881f3a439efe4229d8b3e1aad1f6266f6e19b17bbbb231132a61"
     },
     {
       "path": "assets/Methods_Sleep_Formula.pdf",
@@ -36,7 +36,7 @@
     {
       "path": "assets/template_decorations_lossless.pdf",
       "size_bytes": 1920762,
-      "sha256": "6f10e9cec836f8e485231d5df202b55ca0e0180516d730f19a4851f5868d46d9"
+      "sha256": "4ce3c4a2e88fe2a60f4bc644e82a42d4fe31fdd142e36fad7eb08f11d59e2b87"
     },
     {
       "path": "assets/tsinghua_official_logo_source_excerpt.pdf",
@@ -90,8 +90,8 @@
     },
     {
       "path": "code/build_poster.py",
-      "size_bytes": 35501,
-      "sha256": "ba21a4e36762f35cc55f02e8c5997e0679b23cc671de4faea99983ea89964804"
+      "size_bytes": 35707,
+      "sha256": "3f8bc44f07e7f3dbb8bf686e4a8491228f7cab7df2c10d0aca04368f79c2a01f"
     },
     {
       "path": "code/cartoon_icons.py",
@@ -150,23 +150,23 @@
     },
     {
       "path": "delivery/Methods_Detail.png",
-      "size_bytes": 721007,
-      "sha256": "4db8188823721d317d30ff161dfe1201710c4abd2928fbcd3dc5830322fbfff8"
+      "size_bytes": 728955,
+      "sha256": "cfea8ddd8a15a49ddc4d3dd79957873bf1c9ce5e23d29304559da238778d96d3"
     },
     {
       "path": "delivery/Sleep_Poster_Preview.png",
-      "size_bytes": 1897252,
-      "sha256": "c46070e8fac02316f8858a259043d5bb6d047ba41a08befb040d3476cf703f04"
+      "size_bytes": 1901356,
+      "sha256": "1591371fde47798fd9fd37e75823f95562a1657ce2ed0d4fa4c2a8a9afc4e93a"
     },
     {
       "path": "delivery/Sleep_Poster_Print.pdf",
-      "size_bytes": 12041495,
-      "sha256": "bc09273c15123cfef3c43fd212f121e06abca95031eab2d81c0b879d3e4bda7a"
+      "size_bytes": 12042386,
+      "sha256": "0b3da519e76f37addf2a4ff08cec7219984755fbd85da433323c2acb73841719"
     },
     {
       "path": "exports/Sleep_Poster_Editable.pptx",
-      "size_bytes": 20046914,
-      "sha256": "b6bdb7229b4c8cb258f59f3791d59bdbb7001023a565aea54fe8426b1100722b"
+      "size_bytes": 20047033,
+      "sha256": "a86a854847ecb7f5734ddc3c9c814c0952ceb7c821936ca7bf1d4e0f4426ed6c"
     },
     {
       "path": "figures/Figure_1_Time_Budget_preview.png",
@@ -295,13 +295,13 @@
     },
     {
       "path": "latex/poster.tex",
-      "size_bytes": 67927,
-      "sha256": "343c15f5647eda9bc89ac99c8357ce4d2c7efdeae1f6b8a22d6ebeb3de87c91e"
+      "size_bytes": 67669,
+      "sha256": "9a6d6ed77ea48ffc8ab7b492314ffb01812c1500110020d2fdad674c785f1a92"
     },
     {
       "path": "notes/Design_and_Sources.txt",
-      "size_bytes": 9173,
-      "sha256": "67f7769149daec309f83ff1b8c444ea70a49f9bf4fb2ac8fe0e693d6d64cda66"
+      "size_bytes": 9458,
+      "sha256": "d230ad219a736e9770ebed36ea34a7302c957cd1e6f120a88337e507d912ed13"
     },
     {
       "path": "notes/Illustration_Provenance.txt",
@@ -325,8 +325,8 @@
     },
     {
       "path": "notes/中文汇报解读.txt",
-      "size_bytes": 21278,
-      "sha256": "0a2fc1d845e0e060cb53d28cfecdc6836d74491585f1d354ba21572593b1e7fa"
+      "size_bytes": 22017,
+      "sha256": "c6b21ccb542f8c69244fd09fba10e086158fea6a01d70c5b103a8c81ec8c76ff"
     },
     {
       "path": "requirements.txt",
@@ -415,8 +415,8 @@
     },
     {
       "path": "validation/change_scope.json",
-      "size_bytes": 2551,
-      "sha256": "9abc73745ea024a3d069b6f0272947530cb341785648961e44867c6f19ad6149"
+      "size_bytes": 2940,
+      "sha256": "708e1c274260061fb8d4cdf8ab8b43881d8cb185378bcb9f7c9c6a1d8dff23d7"
     },
     {
       "path": "validation/figure_4_checks.json",
@@ -425,8 +425,8 @@
     },
     {
       "path": "validation/final_delivery_checks.json",
-      "size_bytes": 9828,
-      "sha256": "7a8a9021c430a1f9fecefd568afa2001bb17f50cb30c2cff575ed16e1228c15b"
+      "size_bytes": 11412,
+      "sha256": "a5c50951b7b4bed6b8e011a284836e894ec5740798a42e94ea18358415996d17"
     },
     {
       "path": "validation/layout_geometry_check.json",
@@ -440,8 +440,8 @@
     },
     {
       "path": "validation/native_editability.json",
-      "size_bytes": 15390,
-      "sha256": "f85b33f9b723d7f11b977846556e3f3e36ce3c78167dbf7ba348a128f245de2f"
+      "size_bytes": 15233,
+      "sha256": "f22277e98f8eaa370cb229f3e9ba5ca36f11bb5055e05ac5fb00b5ca0d8e9132"
     },
     {
       "path": "validation/package_integrity.json",

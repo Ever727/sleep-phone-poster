@@ -1,14 +1,9 @@
-当前版本 v33（2026-12-07）
+当前版本 v34（2026-12-07）
 标题：Bedtime Smartphone Use and Sleep Quality
-海报按从左到右、从上到下的顺序，先看手机使用与睡眠质量，再看睡前活动、
-睡眠时长估计、白天困倦。Methods、Results、Discussion保持这一顺序。
-Questionnaire已明确标注n = 62，对应62个不重复的答卷编号。
-Spearman的两个变量是手机使用时长与主观睡眠质量；分别分析全天、上床前、
-上床后三种时长，以及整体和各学习阶段。Interaction test是另外的调整回归
-检验，不能把它当作“分组计算”的另一个名称；原结果p约0.171保持不变。
-下文“图1—图4”指原始分析文件编号，文件名没有重编号；其在当前海报中的
-位置依次为图3（左上）、图2（右上）、图1（左下）、图4（右下）。
-以下保留原统计解读及历次版本说明，最后一节概括当前修改。
+本轮仅统一Methods底部四句分析方法，均采用“分析动作、对象和方法”的
+完整句子，使用相同字号、句号和底部对齐。上轮的n = 62、标题及阅读顺序保留。
+D直接引用图中的睡眠估计差值公式；第四项明确估计每周困倦者比例及Wilson
+95%置信区间。下面保留完整统计解读和版本记录。
 
 Smartphone Use Before Bedtime and Sleep Quality
 睡前智能手机使用与睡眠质量：Group 1 课程项目汇报解读
@@ -287,3 +282,19 @@ v33 核心问题优先（2026-12-07）
 Questionnaire显示n = 62。第一项方法明确标注Spearman: phone time and
 sleep quality，并补回Interaction test by study stage。公式、图标和所有
 分析结果保留；结果图只换位置，图注文字本轮未改。
+
+
+v34 方法句式统一与Wilson区间解释（2026-12-07）
+1. Correlate phone time with sleep quality using Spearman; test stage interactions.
+   计算手机时长与主观睡眠质量的Spearman相关，另做学习阶段交互检验。
+2. Compare in-bed phone time by activity using Mann–Whitney U tests.
+   每种活动分别比较选择与未选择者的床上手机总时长，使用Mann–Whitney U检验。
+3. Relate D to sleep quality with Spearman.
+   将上方公式中的差值D与主观睡眠质量做Spearman相关。
+4. Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval.
+   在至少7小时睡眠且自评睡眠质量非常好或较好的组内，估计每周至少一次
+   难以保持清醒者的比例。14/42 = 33.3%，Wilson 95% CI为21.0%–48.4%。
+Wilson是一种计算比例置信区间的方法。区间表达比例估计的不确定性；它不是
+个体困倦概率、不是相关性检验，也不意味着“样本中95%的人落在这个区间”。
+在相应重复抽样模型下，该区间构造方法以约95%的覆盖率为目标。便利样本
+的代表性问题不会因为报告了区间而自动解决，原项目仍保持探索性解释。

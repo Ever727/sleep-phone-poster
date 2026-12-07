@@ -6,9 +6,9 @@
 
 Contact: **cy-huang22@mails.tsinghua.edu.cn**
 
-Core research question first, 7 December 2026.
+Consistent, explicit analysis-method sentences, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The current title is **Bedtime Smartphone Use and Sleep Quality**. Methods, Results and Discussion now follow the same reading order: phone use and sleep quality, bedtime activities, sleep-duration estimates, then daytime sleepiness. The two left-hand Methods cards and Results figure-caption units exchange places; the team Discussion already begins with the phone–sleep association. Questionnaire explicitly states **n = 62**. The first analysis card identifies **Spearman: phone time and sleep quality** and the distinct **Interaction test by study stage**. The original formula, 15 cartoon icons, official transparent logo, seven characters and section regions remain. Data, figures, caption wording, Discussion and Key Insight are unchanged.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The current title is **Bedtime Smartphone Use and Sleep Quality**. Methods, Results and Discussion now follow the same reading order: phone use and sleep quality, bedtime activities, sleep-duration estimates, then daytime sleepiness. The two left-hand Methods cards and Results figure-caption units exchange places; the team Discussion already begins with the phone–sleep association. Questionnaire explicitly states **n = 62**. All four analysis cards now use action-led sentences, sentence case and a full stop, rather than mixing bare method names, a colon and parentheses. The activity description and its test are combined into one sentence. D refers to the displayed sleep-estimate difference. The last card explicitly estimates the weekly-sleepiness proportion with a Wilson 95% confidence interval; both subgroup criteria remain clear. The original formula, 15 cartoon icons, official transparent logo, seven characters and section regions remain. Data, figures, caption wording, Discussion and Key Insight are unchanged.
 
 ## Deliverables
 
@@ -58,7 +58,7 @@ Analysis writes only `validation/recomputed/` and verifies frozen results. Drawi
 
 ## Verification and sources
 
-The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs, statistical tables and all four figures byte-for-byte from v32. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
+The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs, statistical tables and all four figures byte-for-byte from v33. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
 
 Reports: [exact reproduction](validation/recomputed/exact_reproduction.json), [native editability](validation/native_editability.json), [background audit](validation/background_source_audit.json), [final checks](validation/final_delivery_checks.json). Visual review uses LibreOffice and LaTeX PDF rendering, not an interactive Microsoft PowerPoint session.
 
@@ -72,6 +72,15 @@ The supplied [Methods document](sources/Smartphone_Use_and_Sleep_Method.pdf) con
 - **Bedtime activities:** compare total phone use in bed between students selecting each activity and those not selecting it, using Mann–Whitney U tests. The five activities are Video, Study/work, Reading/browsing, Social/messaging and Gaming. Respondents could select multiple activities; not selecting an activity does not mean reporting no phone use.
 - **Sleep duration estimates:** D = reported sleep − calculated sleep. Calculated sleep is time in bed minus time to fall asleep and total phone use in bed. Time in bed is the overnight interval between bedtime (Q12) and the next rise time (Q13), independent of the sleep-duration answer (Q15). All durations are converted to minutes. Spearman correlation assesses whether the sleep-estimate difference is associated with sleep quality. This is a consistency comparison of self-reports, not an objective sleep measurement. The equality to the plotted difference is checked for all 62 rows.
 - **Daytime sleepiness:** among students reporting at least 7 hours and very/fairly good quality, count those reporting difficulty staying awake at least weekly. Report the proportion and Wilson 95% confidence interval. The 7-hour threshold describes the subgroup and is not an individual clinical assessment.
+
+The poster uses these four parallel method sentences:
+
+- Correlate phone time with sleep quality using Spearman; test stage interactions.
+- Compare in-bed phone time by activity using Mann–Whitney U tests.
+- Relate D to sleep quality with Spearman.
+- Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval.
+
+The fourth sentence describes the proportion reporting difficulty staying awake at least weekly among the subgroup defined above it: 14/42, or 33.3%, with a Wilson 95% interval of 21.0–48.4%. The interval quantifies uncertainty in this proportion; it is not a second outcome or an additional correlation test.
 
 The small footnote below Questionnaire identifies the BH-FDR correction [3] used for the original correlation and activity test families. Reference [3] is Benjamini and Hochberg (1995). The Wilson interval is pointwise; its placement does not imply an FDR-adjusted proportion interval. Routine response organization and unit coding are retained in the analysis material rather than occupying a separate poster stage. Full definitions and detailed estimates remain in the inputs, code and tables.
 

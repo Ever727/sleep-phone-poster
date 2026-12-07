@@ -77,7 +77,7 @@
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 144,
+    "text": 143,
     "path": 857,
     "figure_groups": 4
   },
@@ -300,13 +300,6 @@
       "height_mm": 10
     },
     {
-      "name": "Method activity comparison",
-      "size_pt": 21.5,
-      "max_width_mm": 134.4088625,
-      "box_width_mm": 142,
-      "height_mm": 8.5
-    },
-    {
       "name": "Method association group overall",
       "size_pt": 22.0,
       "max_width_mm": 21.552605555555555,
@@ -337,9 +330,9 @@
     {
       "name": "Method sleepiness Sleep duration",
       "size_pt": 21.5,
-      "max_width_mm": 47.82167361111111,
+      "max_width_mm": 73.51871249999999,
       "box_width_mm": 86,
-      "height_mm": 17
+      "height_mm": 10
     },
     {
       "name": "Method sleepiness Sleep quality",
@@ -353,35 +346,35 @@
       "size_pt": 21.5,
       "max_width_mm": 39.59983472222222,
       "box_width_mm": 41,
-      "height_mm": 36
+      "height_mm": 29
     },
     {
       "name": "Method statistic Phone use and sleep quality",
       "size_pt": 22.0,
-      "max_width_mm": 133.46006666666665,
+      "max_width_mm": 131.71381666666667,
       "box_width_mm": 142,
       "height_mm": 17.5
     },
     {
       "name": "Method statistic Bedtime activities",
       "size_pt": 22.0,
-      "max_width_mm": 73.29593333333334,
+      "max_width_mm": 129.56180607638888,
       "box_width_mm": 142,
-      "height_mm": 8.5
+      "height_mm": 17.5
     },
     {
       "name": "Method statistic Sleep duration estimates",
       "size_pt": 22.0,
-      "max_width_mm": 132.7981894097222,
+      "max_width_mm": 135.1675111111111,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
     {
       "name": "Method statistic Daytime sleepiness",
       "size_pt": 22.0,
-      "max_width_mm": 95.06924548611113,
+      "max_width_mm": 138.8285727430556,
       "box_width_mm": 142,
-      "height_mm": 8.5
+      "height_mm": 17.5
     },
     {
       "name": "Figure caption Time-budget mismatch",
@@ -537,7 +530,7 @@
     133,
     126
   ],
-  "spacing_revision": "Swap the two left Methods cards and Results units to lead with phone\u2013sleep associations; retain all formula symbols and icons, fit the formula at 90 mm in its lower card, state Spearman variables and interaction, and add Questionnaire (n = 62)",
+  "spacing_revision": "Four action-led method sentences with consistent punctuation and bottom alignment; merge the activity comparison with its test, reference D directly, and compact the same sleepiness criteria to spell out the proportion and Wilson 95% confidence interval",
   "study_stage_labels": [
     "overall",
     "undergraduate",

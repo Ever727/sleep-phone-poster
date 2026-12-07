@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — CORE QUESTION FIRST AND EXPLICIT METHODS, 2026-12-07
+DESIGN AND SOURCE RECORD — PARALLEL ANALYSIS-METHOD SENTENCES, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -37,24 +37,28 @@ The reading order is phone use and sleep quality, bedtime activities, sleep-dura
 estimates, and daytime sleepiness. This matches Results and Discussion.
 Questionnaire explicitly reports n = 62, verified from 62 unique respondent IDs.
 The first card retains the overall / undergraduate / master / doctor branches.
-Its method lines read “Spearman: phone time and sleep quality” and “Interaction
-test by study stage”, naming two distinct analyses. The latter is the existing
+Its method sentence reads “Correlate phone time with sleep quality using
+Spearman; test stage interactions.” This names two distinct analyses. The latter is the existing
 adjusted joint Wald test; no statistical analysis is added or changed.
 The activity lists, checkboxes and Selected / Not selected groups are unchanged.
-“Compare total in-bed phone time by activity” identifies the outcome, which is
-not the duration of the individual activity.
+The combined sentence reads “Compare in-bed phone time by activity using
+Mann–Whitney U tests.” This is total phone time, not minutes spent on one activity.
 The sleep-estimate card retains D = S_reported - (T - L - P), the underbrace,
 and all three original bed, clock and phone icons. T means Time in bed, L means
-Time to fall asleep and P means Phone time in bed. The vector asset is unchanged;
-it is displayed at 90 mm wide to fit the shorter lower card. The original-size
+Time to fall asleep and P means Phone time in bed. Its method sentence reads “Relate D to sleep quality with Spearman.”
+The vector asset is unchanged; it is displayed at 90 mm wide to fit the shorter lower card. The original-size
 cartoon keys and text remain, with internal spacing adjusted to the new location.
 Upper analysis cards remain 154 by 72 mm and lower cards 154 by 67 mm. All
-method labels are 22 pt and have 1.5 mm bottom padding; the first has two lines.
+method sentences are 22 pt and have 1.5 mm bottom padding. Three use two lines;
+the short sentence referencing D uses one. Each starts with an action verb and
+ends with a full stop; none uses quotation marks, a colon or parentheses.
 The Questionnaire frame remains 133 by 126 mm, with eight 28-mm icon backgrounds
 and a shared 20 pt BH-FDR footnote below it.
-The fourth retains both sleep criteria and its original connector. Its right-hand
-box keeps the requested simpler phrase “Sleepy at least once a week”. The
-proportion and pointwise Wilson 95% confidence interval are unchanged.
+The fourth retains both sleep criteria: “At least 7 hours of sleep” and
+“Very good or fairly good sleep quality”. Their two boxes and connecting bracket
+are compacted internally to fit a two-line method sentence: “Estimate the weekly
+sleepiness proportion with a Wilson 95% confidence interval.” Its right-hand box
+still reads “Sleepy at least once a week”. The point estimate and interval are unchanged.
 These icons are conceptual diagrams and do not depict invented participant counts.
 The lower Methods poses exchange places: the presenter sits at lower left at
 60 mm high and the questionnaire pose at lower middle at 56 mm. The laptop
@@ -128,10 +132,8 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v33 updates the title, states the Questionnaire sample size and the Spearman
-variable pair, and names the distinct interaction method. The two left Methods
-cards and Results figure-caption units exchange positions to lead with the core
-phone–sleep question. Discussion already starts with this topic and is retained
-verbatim. All data, statistics and independent figure assets remain byte-identical
-to v32. The formula assets, icon sizes, module sizes, seven characters and all
-other approved text remain. Formula display spacing adapts to the lower card.
+v34 changes the four method descriptions to parallel, explicit sentences. The
+activity comparison is merged into its test sentence; the fourth card retains
+the same two criteria with more compact internal wording and spacing. No outer
+regions, fonts, formula assets, icons, figures, values or other poster text change.
+The title, n = 62 and phone–sleep-first reading order remain from v33.

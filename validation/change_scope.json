@@ -10,31 +10,38 @@
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": true,
   "sample_size_verified": 62,
-  "changed_visible_text_items_from_v32": [
-    "Title",
-    "Method step Questionnaire",
-    "Method analysis heading Phone use and sleep quality",
-    "Method analysis heading Sleep duration estimates",
-    "Method formula label T",
-    "Method formula label L",
-    "Method formula label P",
-    "Method association group overall",
-    "Method association group undergraduate",
-    "Method association group master",
-    "Method association group doctor",
+  "sleepiness_proportion": {
+    "n": "42",
+    "k": "14",
+    "proportion": "0.3333333333333333",
+    "ci_low": "0.2101246707235726",
+    "ci_high": "0.48447492623166205",
+    "CI_method": "Wilson 95%"
+  },
+  "changed_visible_text_items_from_v33": [
+    "Method sleepiness Sleep duration",
+    "Method sleepiness Sleep quality",
+    "Method sleepiness count",
     "Method statistic Phone use and sleep quality",
+    "Method statistic Bedtime activities",
     "Method statistic Sleep duration estimates",
-    "Figure caption Time-budget mismatch",
-    "Figure caption Phone use and sleep quality"
+    "Method statistic Daytime sleepiness"
   ],
+  "activity_description_merged_into_method_sentence": true,
   "reading_order": [
     "Phone use and sleep quality",
     "Bedtime activities",
     "Sleep duration estimates",
     "Daytime sleepiness"
   ],
-  "original_formula_icons_preserved_at_original_size": 3,
-  "interaction_method_named_explicitly": true,
+  "formula_icons_and_all_cartoon_positions_unchanged": true,
+  "method_sentences": [
+    "Correlate phone time with sleep quality using Spearman; test stage interactions.",
+    "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
+    "Relate D to sleep quality with Spearman.",
+    "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
+  ],
+  "method_sentence_style": "Action-led, sentence case, terminal full stop, no quotation marks/parentheses; 22 pt bold with 1.5 mm bottom padding",
   "unrelated_text_and_geometry_unchanged": true,
   "method_text_frame_overlaps": [],
   "header_icon_clearances": [
