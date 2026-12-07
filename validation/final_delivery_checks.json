@@ -1,5 +1,5 @@
 {
-  "version": "v34 Parallel analysis-method sentences and explicit sleepiness proportion",
+  "version": "v35 Expanded Motivation at 40 pt; interaction-test clause removed",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -20,16 +20,18 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v33": [
-      "Method sleepiness Sleep duration",
-      "Method sleepiness Sleep quality",
-      "Method sleepiness count",
-      "Method statistic Phone use and sleep quality",
-      "Method statistic Bedtime activities",
-      "Method statistic Sleep duration estimates",
-      "Method statistic Daytime sleepiness"
+    "changed_visible_text_items_from_v34": [
+      "Motivation body",
+      "Method statistic Phone use and sleep quality"
     ],
-    "activity_description_merged_into_method_sentence": true,
+    "motivation_revision": {
+      "bullets": 2,
+      "font_size_pt": 40,
+      "previous_font_size_pt": 36,
+      "approach_removed": true,
+      "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
+    },
+    "interaction_clause_removed_from_methods": true,
     "reading_order": [
       "Phone use and sleep quality",
       "Bedtime activities",
@@ -38,7 +40,7 @@
     ],
     "formula_icons_and_all_cartoon_positions_unchanged": true,
     "method_sentences": [
-      "Correlate phone time with sleep quality using Spearman; test stage interactions.",
+      "Correlate phone time with sleep quality using Spearman correlation.",
       "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
       "Relate D to sleep quality with Spearman.",
       "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
@@ -191,7 +193,7 @@
       ]
     ],
     "questionnaire_label_size_pt": 22.5,
-    "motivation_font_size_pt": 36,
+    "motivation_font_size_pt": 40,
     "questionnaire_icon_backgrounds": 8,
     "questionnaire_frame_size_mm": [
       133,
@@ -199,7 +201,7 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": true,
+    "motivation_wording_unchanged": false,
     "contact": "cy-huang22@mails.tsinghua.edu.cn",
     "results_caption_wording_unchanged": true,
     "title_unchanged": true,
@@ -280,32 +282,31 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "ABAAAA+Arial-BoldMT",
+      "ABAAAA+ArialMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
-      "BBAAAA+ArialMT",
       "CAAAAA+TimesNewRomanPSMT",
       "DAAAAA+TimesNewRomanPSMT",
       "EAAAAA+TimesNewRomanPSMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
       "GAAAAA+TimesNewRomanPSMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
-      "IAAAAA+TimesNewRomanPSMT",
-      "JAAAAA+TimesNewRomanPS-BoldMT",
+      "IAAAAA+TimesNewRomanPS-BoldMT",
+      "JAAAAA+TimesNewRomanPSMT",
       "KAAAAA+TimesNewRomanPSMT",
-      "LAAAAA+TimesNewRomanPSMT",
+      "LAAAAA+TimesNewRomanPS-BoldMT",
       "MAAAAA+TimesNewRomanPS-BoldMT",
-      "NAAAAA+TimesNewRomanPS-BoldMT",
+      "NAAAAA+TimesNewRomanPSMT",
       "OAAAAA+TimesNewRomanPSMT",
-      "PAAAAA+TimesNewRomanPSMT",
+      "PAAAAA+TimesNewRomanPS-BoldMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
-      "RAAAAA+TimesNewRomanPS-BoldMT",
-      "SAAAAA+TimesNewRomanPSMT",
-      "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPSMT",
-      "VAAAAA+TimesNewRomanPS-BoldMT",
+      "RAAAAA+TimesNewRomanPSMT",
+      "SAAAAA+TimesNewRomanPS-BoldMT",
+      "TAAAAA+TimesNewRomanPSMT",
+      "UAAAAA+TimesNewRomanPS-BoldMT",
+      "VAAAAA+TimesNewRomanPSMT",
       "WAAAAA+TimesNewRomanPSMT",
-      "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+ArialMT",
+      "XAAAAA+ArialMT",
+      "YAAAAA+Arial-BoldMT",
       "ZAAAAA+Arial-BoldMT"
     ],
     "lossless_original_background": true,
@@ -349,7 +350,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 193,
+      "checked_text_script_count": 194,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -357,7 +358,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 113
+        "Times New Roman": 114
       },
       "passed": true,
       "performed": true,
@@ -381,5 +382,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: full poster and enlarged Methods inspected in the print PDF and native PPTX rendering. All four complete action-led descriptions remain within their cards; uniform size, punctuation and bottom alignment; formula and original illustrations preserved. The D sentence was shortened to prevent a LaTeX-only line wrap."
+  "visual_review": "Passed: full print poster and enlarged Motivation/Methods reviewed; native PPTX rendering reviewed at detail size. Motivation is 40 pt, two bullets, within the original region with no illustration overlap. Approach and the first method interaction clause are removed. All other poster text, geometry, figures and illustrations are unchanged."
 }

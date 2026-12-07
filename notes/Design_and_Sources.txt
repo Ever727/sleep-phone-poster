@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — PARALLEL ANALYSIS-METHOD SENTENCES, 2026-12-07
+DESIGN AND SOURCE RECORD — EXPANDED MOTIVATION AND SIMPLIFIED FIRST METHOD, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -26,7 +26,7 @@ The four figures retain their unified blue, neutral and muted tan palette.
 Print PDF embeds the used fonts. Editable PPTX needs these fonts installed.
 
 Content structure
-Motivation replaces Introduction. It contains the approved Background, Question and Approach only, with no Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
+Motivation replaces Introduction. It contains expanded Background and Question bullets only, with no Approach or Findings paragraph. The research question is the association between bedtime phone duration and sleep quality; use before bed and in bed is examined separately.
 Methods uses a compact questionnaire panel and one expanded analysis panel, with
 four colored rounded sections inside the latter. One bold right arrow connects
 the questionnaire to the analysis topics. The original outer module is preserved.
@@ -38,8 +38,9 @@ estimates, and daytime sleepiness. This matches Results and Discussion.
 Questionnaire explicitly reports n = 62, verified from 62 unique respondent IDs.
 The first card retains the overall / undergraduate / master / doctor branches.
 Its method sentence reads “Correlate phone time with sleep quality using
-Spearman; test stage interactions.” This names two distinct analyses. The latter is the existing
-adjusted joint Wald test; no statistical analysis is added or changed.
+Spearman correlation.” The requested interaction-test clause is removed. The
+existing supplementary joint Wald test remains in the table, notes and unchanged
+Results caption; no statistical analysis is added or changed.
 The activity lists, checkboxes and Selected / Not selected groups are unchanged.
 The combined sentence reads “Compare in-bed phone time by activity using
 Mann–Whitney U tests.” This is total phone time, not minutes spent on one activity.
@@ -66,7 +67,9 @@ pose stays at upper right at 50 mm. All three retain their alpha channels.
 Routine data organization no longer occupies a separate stage. The supplied
 Methods PDF is a proposal; final n=62 and actual wording are used. No standard
 PSQI total or completed external-data analysis is claimed.
-Motivation wording is preserved while its font increases from 30 to 36 pt.
+Motivation is rewritten as two fuller bullets and enlarged from 36 to 40 pt. Its
+text starts at y = 203 mm and remains above the reader illustration within the
+original module. The line spacing is unchanged and the inter-bullet gap is 9 mm.
 The user-provided contact email replaces the Group 1 line at 32 pt.
 Results contains four unnumbered plots with continuous short scientific captions,
 each beginning with a bold topic phrase rather than a separate headline.
@@ -132,8 +135,10 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v34 changes the four method descriptions to parallel, explicit sentences. The
-activity comparison is merged into its test sentence; the fourth card retains
-the same two criteria with more compact internal wording and spacing. No outer
-regions, fonts, formula assets, icons, figures, values or other poster text change.
-The title, n = 62 and phone–sleep-first reading order remain from v33.
+v35 removes “test stage interactions” from the first Methods sentence. Motivation
+contains Background and Question only; Approach is removed. The expanded text
+is 40 pt instead of 36 pt. Section boundaries, all decorations, formula/icons,
+figures, statistical values and all other poster text remain unchanged.
+The factual Background claim retains reference [1], checked against the primary
+article again on 2026-12-07. The observation about total duration and the research
+question are study rationale, not claimed causal or empirical findings.

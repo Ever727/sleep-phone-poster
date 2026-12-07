@@ -41,6 +41,7 @@ with fitz.open(ROOT / "delivery/Sleep_Poster_Print.pdf") as document:
     page = document[0]
     for name, bounds, width in [
         ("Methods_Detail", (350, 196, 900, 425), 2300),
+        ("Motivation_Methods_Detail", (30, 151, 900, 425), 2600),
         ("Footer_Detail", (30, 1139, 875, 1180), 2200),
         ("Discussion_Insight_Detail", (30, 880, 875, 1120), 2400),
         ("Insight_Detail", (630, 802, 895, 1120), 1400),

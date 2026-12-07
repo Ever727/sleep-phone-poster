@@ -1,9 +1,9 @@
-当前版本 v34（2026-12-07）
+当前版本 v35（2026-12-07）
 标题：Bedtime Smartphone Use and Sleep Quality
-本轮仅统一Methods底部四句分析方法，均采用“分析动作、对象和方法”的
-完整句子，使用相同字号、句号和底部对齐。上轮的n = 62、标题及阅读顺序保留。
-D直接引用图中的睡眠估计差值公式；第四项明确估计每周困倦者比例及Wilson
-95%置信区间。下面保留完整统计解读和版本记录。
+本轮删除Methods第一句中的test stage interactions，保留明确的Spearman相关
+对象与方法。Motivation删除Approach，扩写Background和Question，并由36 pt
+放大至40 pt。原区域、图表、数值、Discussion和Key Insight保持不变。
+以下保留原统计解读和历次版本说明；文末为本轮Motivation文本与中文说明。
 
 Smartphone Use Before Bedtime and Sleep Quality
 睡前智能手机使用与睡眠质量：Group 1 课程项目汇报解读
@@ -298,3 +298,18 @@ Wilson是一种计算比例置信区间的方法。区间表达比例估计的�
 个体困倦概率、不是相关性检验，也不意味着“样本中95%的人落在这个区间”。
 在相应重复抽样模型下，该区间构造方法以约95%的覆盖率为目标。便利样本
 的代表性问题不会因为报告了区间而自动解决，原项目仍保持探索性解释。
+
+
+v35 Motivation扩写与方法句精简（2026-12-07）
+Background. Bedtime phone use has been associated with poorer sleep quality [1].
+Total duration alone may miss differences in when and how phones are used.
+背景：已有研究观察到睡前手机使用与较差的睡眠质量相关；但仅看总时长，
+可能忽略何时使用、进行什么活动的差别。前半句有文献[1]支持，后半句是
+本研究的问题动机，不是声称活动导致睡眠变差。
+Question. Among Tsinghua students, is longer bedtime phone use linked to poorer
+sleep quality, and do patterns vary by activity or study stage?
+问题：在清华学生中，睡前手机使用越久是否对应较差的睡眠质量？这些模式
+是否随活动和学习阶段而变化？这里提出问题，不提前宣称分组差异成立。
+Approach及其62人问卷说明从Motivation移除，样本量继续由Questionnaire标注。
+Methods第一句为Correlate phone time with sleep quality using Spearman correlation.
+仅删除方法图中的交互检验短语；原统计表、备注和Results说明的数值保持不变。

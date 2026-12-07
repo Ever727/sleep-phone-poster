@@ -6,9 +6,9 @@
 
 Contact: **cy-huang22@mails.tsinghua.edu.cn**
 
-Consistent, explicit analysis-method sentences, 7 December 2026.
+Expanded Motivation and a simpler first Methods sentence, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The current title is **Bedtime Smartphone Use and Sleep Quality**. Methods, Results and Discussion now follow the same reading order: phone use and sleep quality, bedtime activities, sleep-duration estimates, then daytime sleepiness. The two left-hand Methods cards and Results figure-caption units exchange places; the team Discussion already begins with the phone–sleep association. Questionnaire explicitly states **n = 62**. All four analysis cards now use action-led sentences, sentence case and a full stop, rather than mixing bare method names, a colon and parentheses. The activity description and its test are combined into one sentence. D refers to the displayed sleep-estimate difference. The last card explicitly estimates the weekly-sleepiness proportion with a Wilson 95% confidence interval; both subgroup criteria remain clear. The original formula, 15 cartoon icons, official transparent logo, seven characters and section regions remain. Data, figures, caption wording, Discussion and Key Insight are unchanged.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The current title is **Bedtime Smartphone Use and Sleep Quality**. Methods, Results and Discussion now follow the same reading order: phone use and sleep quality, bedtime activities, sleep-duration estimates, then daytime sleepiness. The two left-hand Methods cards and Results figure-caption units exchange places; the team Discussion already begins with the phone–sleep association. Questionnaire explicitly states **n = 62**. Motivation now contains **Background** and **Question** only. Its text is enlarged from **36 to 40 pt**, uses more of the original region, and explains the established sleep association plus the Tsinghua-specific question about duration, activities and study stage. The redundant Approach bullet is removed. The first Methods sentence now reads **Correlate phone time with sleep quality using Spearman correlation.** The interaction-test clause is removed from that sentence. Other Methods sentences, the formula, 15 icons, official logo, seven characters, figures, caption wording, Discussion and Key Insight remain unchanged.
 
 ## Deliverables
 
@@ -23,6 +23,14 @@ This poster presents the **62-response student survey only** on the supplied **9
 
 ![Poster preview](delivery/Sleep_Poster_Preview.png)
 
+## Motivation wording
+
+**Background.** Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used.
+
+**Question.** Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?
+
+[Motivation and Methods detail](delivery/Motivation_Methods_Detail.png) shows the enlarged text in the original section regions.
+
 ## Findings
 
 1. Overall phone-duration associations with quality are close to zero. Subgroup directions differ, but all 12 heatmap cells fail their original FDR thresholds; the adjusted after-bed phone × stage interaction has p = 0.171.
@@ -36,7 +44,7 @@ Figure filenames retain their original analysis IDs for reproducibility; the pos
 
 Poster text, Methods labels and connectors, figure captions and plotted marks are native editable PowerPoint objects. Ungroup figures to edit individual labels, colors or marks. These are grouped vectors, not Excel-linked charts; regenerate from code for data changes. The official transparent Tsinghua emblem uses original vector paths in both PPTX and print PDF. Seven generated whale-girl illustrations are independent transparent pictures: three interact with the workflow panel edges (presenter at lower left, questionnaire at lower middle, laptop at upper right), three retain the preceding frame-edge poses (the upper phone pose moves 10 mm upward for clearance), and an enlarged magnifying-glass pose looks inward from the upper-right Key Insight edge. Fifteen colored cartoon pictograms are native editable vector objects covering measured dimensions, topic headings and analytical diagrams. The two dashed rounded panels, workflow arrow, four analysis cards and diagram connectors are editable native shapes. The formula is compiled with LaTeX, then included as grouped vector outlines in PPTX and vector PDF in print. It stays sharp when enlarged, but is not a native PowerPoint equation: edit `latex/Methods_Sleep_Formula.tex` and rerun its renderer to change the formula.
 
-Typography: Times New Roman for the poster narrative and headings, Arial for scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt; module headings 44 pt; Motivation 36 pt, other main prose 30–31 pt, Key Insight 29 pt; continuous figure captions 28 pt with bold topic leads; Methods questionnaire heading 34 pt, analysis headings 27 pt, short diagram labels 21.5–23 pt and 22 pt method labels with consistent bottom padding, questionnaire labels 22.5 pt and the shared BH-FDR footnote 20 pt. The LaTeX formula occupies 90 mm in width in its lower Methods card, with conventional mathematical subscripts and three cartoon keys. The former Methods footer is removed. References remain 16 pt, one full-width line per entry, without a References heading. These sizes refer to the original 900 × 1200 mm print size. Printing smaller also reduces all type proportionally.
+Typography: Times New Roman for the poster narrative and headings, Arial for scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt; module headings 44 pt; Motivation 40 pt, other main prose 30–31 pt, Key Insight 29 pt; continuous figure captions 28 pt with bold topic leads; Methods questionnaire heading 34 pt, analysis headings 27 pt, short diagram labels 21.5–23 pt and 22 pt method labels with consistent bottom padding, questionnaire labels 22.5 pt and the shared BH-FDR footnote 20 pt. The LaTeX formula occupies 90 mm in width in its lower Methods card, with conventional mathematical subscripts and three cartoon keys. The former Methods footer is removed. References remain 16 pt, one full-width line per entry, without a References heading. These sizes refer to the original 900 × 1200 mm print size. Printing smaller also reduces all type proportionally.
 
 The original SVG and PDF **contain a 1086 × 1448 px bitmap illustration**. This revision fixes the earlier JPEG conversion: original background pixels are embedded with lossless compression, with equality checked against the source. Preserving them does not create missing detail; the decoration remains about 31 ppi at full poster size. Text, plots, diagrams and the university emblem remain vector. The generated whale-girl decorations are high-resolution transparent PNGs; see its [provenance and prompt](notes/Illustration_Provenance.txt).
 
@@ -58,7 +66,7 @@ Analysis writes only `validation/recomputed/` and verifies frozen results. Drawi
 
 ## Verification and sources
 
-The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs, statistical tables and all four figures byte-for-byte from v33. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
+The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs, statistical tables and all four figures byte-for-byte from v34. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
 
 Reports: [exact reproduction](validation/recomputed/exact_reproduction.json), [native editability](validation/native_editability.json), [background audit](validation/background_source_audit.json), [final checks](validation/final_delivery_checks.json). Visual review uses LibreOffice and LaTeX PDF rendering, not an interactive Microsoft PowerPoint session.
 
@@ -75,7 +83,7 @@ The supplied [Methods document](sources/Smartphone_Use_and_Sleep_Method.pdf) con
 
 The poster uses these four parallel method sentences:
 
-- Correlate phone time with sleep quality using Spearman; test stage interactions.
+- Correlate phone time with sleep quality using Spearman correlation.
 - Compare in-bed phone time by activity using Mann–Whitney U tests.
 - Relate D to sleep quality with Spearman.
 - Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval.
@@ -95,4 +103,4 @@ Discussion wording is taken verbatim from [the supplied team member deck](source
 
 ### Two distinct analyses
 
-Spearman correlation estimates the phone-duration/quality association overall and within each study stage, as shown in the heatmap. The supplementary interaction is a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study/work. It asks whether adjusted regression associations differ by stage; it is not a second name for Spearman or a direct equality test of the heatmap coefficients. The joint p is 0.170676. The diagram names both methods separately. Spearman uses phone-use duration and sleep quality; the interaction is the additional adjusted regression test described here and in the speaker notes.
+Spearman correlation estimates the phone-duration/quality association overall and within each study stage, as shown in the heatmap. The supplementary interaction is a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study/work. It asks whether adjusted regression associations differ by stage; it is not a second name for Spearman or a direct equality test of the heatmap coefficients. The joint p is 0.170676. The diagram now names only the Spearman correlation, as requested. The existing supplementary interaction remains documented here, in the statistical table, speaker notes and unchanged Results caption; its numerical result is unchanged.

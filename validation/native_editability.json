@@ -56,7 +56,7 @@
   "chart_marks_are_editable_native_shapes": true,
   "figure_count": 4,
   "methods_graphic_native_editable": true,
-  "native_bullet_count": 3,
+  "native_bullet_count": 2,
   "logo_original_vector_paths": true,
   "body_font": {
     "family": "Times New Roman",
@@ -71,7 +71,7 @@
   "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
-  "motivation_font_size_pt": 36,
+  "motivation_font_size_pt": 40,
   "contact": "cy-huang22@mails.tsinghua.edu.cn",
   "references_heading_removed": true,
   "reference_entries_retained": 3,
@@ -147,10 +147,10 @@
     },
     {
       "name": "Motivation body",
-      "size_pt": 36,
-      "native_bullets": 3,
-      "height_mm": 112.344,
-      "max_height_mm": 122
+      "size_pt": 40,
+      "native_bullets": 2,
+      "height_mm": 138.43555555555557,
+      "max_height_mm": 139
     },
     {
       "name": "Method step Questionnaire",
@@ -351,7 +351,7 @@
     {
       "name": "Method statistic Phone use and sleep quality",
       "size_pt": 22.0,
-      "max_width_mm": 131.71381666666667,
+      "max_width_mm": 130.85015052083332,
       "box_width_mm": 142,
       "height_mm": 17.5
     },
@@ -530,7 +530,7 @@
     133,
     126
   ],
-  "spacing_revision": "Four action-led method sentences with consistent punctuation and bottom alignment; merge the activity comparison with its test, reference D directly, and compact the same sleepiness criteria to spell out the proportion and Wilson 95% confidence interval",
+  "spacing_revision": "Remove the interaction-test clause from the first method sentence; expand Motivation into Background and Question only, enlarge it to 40 pt and use the original region without changing its boundaries",
   "study_stage_labels": [
     "overall",
     "undergraduate",

@@ -5,7 +5,7 @@ Pletcher MJ, Marcus GM. Direct Measurements of Smartphone Screen-Time:
 Relationships with Demographics and Sleep. PLoS ONE. 2016;11(11):e0165331.
 DOI: 10.1371/journal.pone.0165331
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165331
-Used in Introduction for the observational association between bedtime
+Used in Motivation for the observational association between bedtime
 smartphone use and poorer sleep. It does not establish causation. Its data
 are not combined with this survey or presented as an equivalent replication.
 
@@ -29,3 +29,11 @@ poster-selected test families or estimates of an individual claim's truth.
 
 Primary sources checked on 2026-12-03. Full study statistics are in tables/;
 their original analysis seeds and test families remain unchanged.
+
+Motivation wording check, 2026-12-07
+Reference [1], abstract Results and Discussion, reports an observational
+association between phone screen time near bedtime and poorer sleep quality.
+This supports the first Background sentence. The second sentence motivates
+attention to timing and activity rather than asserting an established causal
+explanation. The Tsinghua-specific Question is our research question.
+Primary source: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0165331

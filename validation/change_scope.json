@@ -18,16 +18,18 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v33": [
-    "Method sleepiness Sleep duration",
-    "Method sleepiness Sleep quality",
-    "Method sleepiness count",
-    "Method statistic Phone use and sleep quality",
-    "Method statistic Bedtime activities",
-    "Method statistic Sleep duration estimates",
-    "Method statistic Daytime sleepiness"
+  "changed_visible_text_items_from_v34": [
+    "Motivation body",
+    "Method statistic Phone use and sleep quality"
   ],
-  "activity_description_merged_into_method_sentence": true,
+  "motivation_revision": {
+    "bullets": 2,
+    "font_size_pt": 40,
+    "previous_font_size_pt": 36,
+    "approach_removed": true,
+    "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
+  },
+  "interaction_clause_removed_from_methods": true,
   "reading_order": [
     "Phone use and sleep quality",
     "Bedtime activities",
@@ -36,7 +38,7 @@
   ],
   "formula_icons_and_all_cartoon_positions_unchanged": true,
   "method_sentences": [
-    "Correlate phone time with sleep quality using Spearman; test stage interactions.",
+    "Correlate phone time with sleep quality using Spearman correlation.",
     "Compare in-bed phone time by activity using Mann\u2013Whitney U tests.",
     "Relate D to sleep quality with Spearman.",
     "Estimate the weekly sleepiness proportion with a Wilson 95% confidence interval."
