@@ -75,10 +75,21 @@ ax.axhline(0,color=INK,lw=1,zorder=4)
 z=int(np.flatnonzero(ordered.gap_minutes.to_numpy()==0)[0])
 ax.plot(z,0,'o',mfc='none',mec=colors[int(ordered.quality_bad.iloc[z])],mew=1,ms=3.7,zorder=5)
 ax.set(xlim=(-.8,61.8),ylim=(-165,255),xticks=[],yticks=[-120,-60,0,60,120,180,240],
-       xlabel='Respondents, ordered by D',ylabel='Difference, D (min)')
+       xlabel=r'Respondents, ordered by $D$',ylabel=r'Difference, $D$ (min)')
 ax.xaxis.label.set_weight('bold');ax.yaxis.label.set_weight('bold')
 ax.xaxis.labelpad=3;ax.yaxis.labelpad=7
 ax.xaxis.label.set_size(14.5);ax.yaxis.label.set_size(14.5)
+# Outline only these mixed text/math labels in SVG so the native PowerPoint
+# conversion preserves the Computer Modern D without a math-font dependency.
+def outline_math_label(label,gid):
+    label.set_gid(gid)
+    original_draw=label.draw
+    def draw(renderer):
+        with matplotlib.rc_context({'svg.fonttype':'path'}):
+            return original_draw(renderer)
+    label.draw=draw
+outline_math_label(ax.xaxis.label,'xaxis_math_D')
+outline_math_label(ax.yaxis.label,'yaxis_math_D')
 for s in ['top','right','bottom']:ax.spines[s].set_visible(False)
 ax.spines['left'].set_color('#AFBBC3');ax.spines['left'].set_linewidth(.5)
 ax.tick_params(axis='y',length=3,width=.5)
@@ -107,6 +118,7 @@ assert formula_bounds.x0>0 and formula_bounds.x1<fig.bbox.width
     'legend_bounds_px':list(legend_bounds.extents),
     'axes_bounds_px':list(ax.get_window_extent(renderer).extents),
     'axis_title_size_pt':14.5,'equation_size_pt':16,'xaxis_label_pad_pt':3,
+    'axis_variable_style':'Computer Modern mathematical italic D; vector SVG labels',
     'data_heights_verified':62},indent=2))
 save(fig,'Figure_1_Time_Budget')
 ordered[['respondent_id','gap_minutes','quality_bad']].to_csv(ROOT/'tables/Figure_1_Values.csv',index=False)

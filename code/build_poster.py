@@ -23,6 +23,14 @@ items=[];geometries=[];header_specs=[];checks=[]
 def rich_runs(txt,bold=False):
     return [(part.replace('**',''),True if part.startswith('**') else bold) for part in re.split(r'(\*\*.*?\*\*)',txt) if part]
 
+def styled_runs(txt,bold=False,math_variables=()):
+    for phrase,isbold in rich_runs(txt,bold):
+        pieces=re.split(r'(\bD\b)',phrase) if 'D' in math_variables else [phrase]
+        for piece in pieces:
+            if piece:
+                ismath=piece in math_variables
+                yield piece,False if ismath else isbold,ismath
+
 def width(txt,size,bold):
     return sum(SERIF_FONTS[b].getlength(t) for t,b in rich_runs(txt,bold))/1000*size*25.4/72
 
@@ -277,6 +285,11 @@ references=[
 for j,txt in enumerate(references):
     item('Reference '+str(j+1),txt,45,1151+j*7,810,16,False,'#FFFFFF',manual=True,maxh=9)
 
+# Variables stay editable text in PowerPoint and use math mode in the print PDF.
+for v in items:
+    if v['name'] in ['Figure caption Time-budget mismatch','Discussion text Reconstructing the night']:
+        v['math_variables']=['D']
+
 # Keep the source package, layout, original artwork and original icon shapes.
 with zipfile.ZipFile(SRC) as z:files={n:z.read(n) for n in z.namelist()}
 slide=E.fromstring(files['ppt/slides/slide1.xml']);original=copy.deepcopy(slide)
@@ -333,8 +346,9 @@ for v in items:
             prototype=copy.deepcopy(paragraph.find('a:r/a:rPr',NS))
             for run in paragraph.findall('a:r',NS):paragraph.remove(run)
             end=paragraph.find('a:endParaRPr',NS);paragraph.remove(end)
-            for phrase,isbold in rich_runs(line_text,v['bold']):
+            for phrase,isbold,isitalic in styled_runs(line_text,v['bold'],v.get('math_variables',())):
                 run=el('a:r',paragraph);rp=copy.deepcopy(prototype);rp.set('b','1' if isbold else '0');run.append(rp)
+                if isitalic:rp.set('i','1')
                 el('a:t',run).text=phrase
             paragraph.append(end)
         for key in ['latin','ea','cs']:
@@ -409,7 +423,7 @@ def esc(s):
     s=s.replace('\\',r'\textbackslash{}')
     for a,b in [('&',r'\&'),('%',r'\%'),('_',r'\_'),('#',r'\#')]:s=s.replace(a,b)
     return s
-tex=[r'\documentclass{article}',r'\usepackage[paperwidth=900mm,paperheight=1200mm,margin=0mm]{geometry}',
+tex=[r'\RequirePackage{fix-cm}',r'\documentclass{article}',r'\usepackage[paperwidth=900mm,paperheight=1200mm,margin=0mm]{geometry}',
  r'\usepackage{fontspec,graphicx,xcolor,tikz}',r'\setmainfont{Times New Roman}',r'\pagestyle{empty}',r'\setlength{\parindent}{0pt}',
  r'\hyphenpenalty=10000',r'\exhyphenpenalty=10000',r'\begin{document}',r'\null',r'\begin{tikzpicture}[remember picture,overlay]',
  r'\node[anchor=north west,inner sep=0pt] at (current page.north west) {\includegraphics[width=900mm,height=1200mm]{../assets/template_decorations_lossless.pdf}};']
@@ -447,11 +461,12 @@ for f in figures:
     tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={f['x']}mm,yshift=-{f['y']}mm]current page.north west) {{\\includegraphics[width={f['w']}mm]{{../figures/{f['stem']}_transparent.pdf}}}};")
 tex.append(f"\\node[anchor=north west,inner sep=0pt] at ([xshift={METHOD_FORMULA['x']}mm,yshift=-{METHOD_FORMULA['y']}mm]current page.north west) {{\\includegraphics[width={METHOD_FORMULA['w']}mm]{{../assets/Methods_Sleep_Formula.pdf}}}};")
 
-def tex_text(txt,x,y,w,size,bold,color,align='l',center=False,h=0):
+def tex_text(txt,x,y,w,size,bold,color,align='l',center=False,h=0,math_variables=()):
     tex.append(f"\\definecolor{{txtcol}}{{HTML}}{{{color[1:]}}}")
     weight=r'\bfseries' if bold else r'\mdseries';alignment='center' if align=='ctr' else 'right' if align=='r' else 'left'
     content=esc(txt).replace('\n',r'\\')
     content=re.sub(r'\*\*(.*?)\*\*',lambda m:r'\textbf{'+m.group(1)+'}',content)
+    if 'D' in math_variables:content=re.sub(r'\bD\b',lambda m:r'\ensuremath{D}',content)
     if center:
         anchor='center';x+=w/2;y+=h/2
         metrics='' if '\n' in txt else f",text height={size*.75:.3f}bp,text depth={size*.22:.3f}bp"
@@ -459,7 +474,7 @@ def tex_text(txt,x,y,w,size,bold,color,align='l',center=False,h=0):
         anchor='north west';y+=size*.10;metrics=''
     tex.append(f"\\node[anchor={anchor},inner sep=0pt,text=txtcol,align={alignment},text width={w}mm{metrics},font=\\fontsize{{{size}bp}}{{{size*1.12:.3f}bp}}\\selectfont{weight}] at ([xshift={x}mm,yshift=-{y:.3f}mm]current page.north west) {{{content}}};")
 for v in items:
-    if v['kind']=='text':tex_text(v['text'],v['x'],v['y'],v['w'],v['size'],v['bold'],v['color'],v['align'],v['vcenter'],v['h'])
+    if v['kind']=='text':tex_text(v['text'],v['x'],v['y'],v['w'],v['size'],v['bold'],v['color'],v['align'],v['vcenter'],v['h'],v.get('math_variables',()))
     else:
         yy=v['y'];lh=v['size']*25.4/72*1.12
         for paragraph in v['paragraphs']:
@@ -490,7 +505,7 @@ audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pic
              methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Former Methods poses: laptop at Motivation upper left (68 mm), presenter at Discussion upper left (77 mm), questionnaire at Results upper center (66 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Broader declarative Problem; Discussion develops possible mechanisms and next research steps; terminal periods removed from three Key Insight headings; all font sizes, geometry, characters and figures retained',
+             spacing_revision='Mathematical italic D in the Results axis labels and caption and Discussion; all wording, font sizes, geometry, characters and numerical values retained',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Read/browse','Socialize/chat','Play games'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',

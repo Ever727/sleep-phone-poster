@@ -21,8 +21,8 @@
       "data_geometry_and_styles_identical": true
     }
   },
-  "figure_labels_revised": false,
-  "all_four_figures_byte_identical": true,
+  "figure_labels_revised": "Only Figure 1 axis variables D: upright text to mathematical italic",
+  "unaffected_figure_files_byte_identical": 12,
   "figure4_floating_count_removed": true,
   "accepted_formula_content_preserved": true,
   "v30_symbolic_formula_assets_restored": true,
@@ -54,11 +54,20 @@
   ],
   "all_seven_character_positions_unchanged": true,
   "formula_equivalence_verified_rows": 62,
-  "results_captions_preserved": true,
+  "results_caption_wording_preserved": true,
+  "mathematical_D": {
+    "axis_labels": "Computer Modern mathtext vector paths",
+    "editable_prose": "Times New Roman italic D runs",
+    "print_prose": "LaTeX math mode",
+    "prose_locations": [
+      "Discussion text Reconstructing the night",
+      "Figure caption Time-budget mismatch"
+    ]
+  },
   "bold_subheading_color": "#203B5D",
   "motivation_broader_problem_statement": true,
   "discussion_interpretations_are_hypotheses_not_new_results": true,
-  "insight_heading_terminal_periods_removed": 3,
+  "insight_heading_periods_absent": true,
   "positive_D_by_quality": {
     "good": [
       36,
@@ -111,6 +120,7 @@
     "axis_title_size_pt": 14.5,
     "equation_size_pt": 16,
     "xaxis_label_pad_pt": 3,
+    "axis_variable_style": "Computer Modern mathematical italic D; vector SVG labels",
     "data_heights_verified": 62
   },
   "bottom_section_dividers": [
@@ -223,15 +233,9 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v40": [
-    "Motivation body",
-    "Discussion text Phone use in context",
-    "Discussion text What students did on their phones",
-    "Discussion text Reconstructing the night",
-    "Discussion text Daytime alertness adds a dimension",
-    "Insight heading Phone duration alone gives\nan incomplete picture.",
-    "Insight heading Consistent time reports support\nclearer interpretation.",
-    "Insight heading Sleep health extends into the day."
+  "changed_formatting_items_from_v41": [
+    "Figure caption Time-budget mismatch",
+    "Discussion text Reconstructing the night"
   ],
   "motivation_revision": {
     "bullets": 0,

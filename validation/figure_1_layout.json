@@ -26,5 +26,6 @@
   "axis_title_size_pt": 14.5,
   "equation_size_pt": 16,
   "xaxis_label_pad_pt": 3,
+  "axis_variable_style": "Computer Modern mathematical italic D; vector SVG labels",
   "data_heights_verified": 62
 }

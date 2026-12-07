@@ -3,15 +3,15 @@
   "findings": [],
   "font_policy": {
     "chart_workbook_text_uses": {},
-    "checked_text_script_count": 205,
+    "checked_text_script_count": 206,
     "native_font_rendering_verified": false,
     "observed_font_families": [
       "Arial",
       "Times New Roman"
     ],
     "observed_font_use_counts": {
-      "Arial": 81,
-      "Times New Roman": 124
+      "Arial": 79,
+      "Times New Roman": 127
     },
     "passed": true,
     "performed": true,

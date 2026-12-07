@@ -77,8 +77,8 @@
   "reference_entries_retained": 3,
   "background_lossless_export_required": true,
   "shape_counts": {
-    "text": 146,
-    "path": 859,
+    "text": 144,
+    "path": 898,
     "figure_groups": 4
   },
   "text_fit": [
@@ -544,7 +544,7 @@
     133,
     126
   ],
-  "spacing_revision": "Broader declarative Problem; Discussion develops possible mechanisms and next research steps; terminal periods removed from three Key Insight headings; all font sizes, geometry, characters and figures retained",
+  "spacing_revision": "Mathematical italic D in the Results axis labels and caption and Discussion; all wording, font sizes, geometry, characters and numerical values retained",
   "study_stage_labels": [
     "overall",
     "undergraduate",

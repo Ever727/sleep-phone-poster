@@ -6,9 +6,9 @@
 
 Contact: **cy-huang22@mails.tsinghua.edu.cn** · **Group 1**
 
-Broader research Problem and deeper Discussion, 7 December 2026.
+Consistent mathematical notation for D, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The **Problem** now motivates a broader view of bedtime phone use and sleep health, without listing the Methods topics. **Discussion** develops possible explanations and useful next observations: study demands as a shared influence, activity stopping points, recall and perceived rest, and sleep health across day and night. These are proposed interpretations, not newly tested mechanisms. Terminal periods have been removed from the three **Key Insight** subheadings. All font sizes, frame geometry, character placements, four figures and captions are retained. All eight analytical inputs and eleven statistical tables remain unchanged from v40.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. Variable **$D$** is now typeset as mathematical italic in the Results axis labels and caption and in Discussion. The PDF uses math mode; the PowerPoint prose retains an editable italic variable, while the two plot labels use vector outlines to preserve their mathematical glyph. All wording, font sizes, frame geometry, character placements and data marks are unchanged from v41. The other three figures remain byte-identical, as do all eight analytical inputs and eleven statistical tables.
 
 ## Deliverables
 
@@ -39,7 +39,7 @@ This poster presents the **62-response student survey only** on the supplied **9
 
 **Activities give context.** Activity purpose and stopping points may shape whether phone use delays sleep. Future work could track intended sleep times and when phone use ends.
 
-**Interpreting the sleep estimates.** D may reflect recall and perceived rest because both estimates use self-reports. Diaries and objective monitoring could help separate perception from sleep timing.
+**Interpreting the sleep estimates.** $D$ may reflect recall and perceived rest because both estimates use self-reports. Diaries and objective monitoring could help separate perception from sleep timing.
 
 **Sleep beyond the night.** Good sleep ratings can coexist with daytime sleepiness. Sleep timing and daily demands may contribute, so sleep health should be assessed across day and night [2].
 

@@ -1,5 +1,5 @@
 {
-  "version": "v41 Broader Problem, deeper Discussion and Insight heading punctuation",
+  "version": "v42 Mathematical D in Results and Discussion",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 11,
@@ -23,8 +23,8 @@
         "data_geometry_and_styles_identical": true
       }
     },
-    "figure_labels_revised": false,
-    "all_four_figures_byte_identical": true,
+    "figure_labels_revised": "Only Figure 1 axis variables D: upright text to mathematical italic",
+    "unaffected_figure_files_byte_identical": 12,
     "figure4_floating_count_removed": true,
     "accepted_formula_content_preserved": true,
     "v30_symbolic_formula_assets_restored": true,
@@ -56,11 +56,20 @@
     ],
     "all_seven_character_positions_unchanged": true,
     "formula_equivalence_verified_rows": 62,
-    "results_captions_preserved": true,
+    "results_caption_wording_preserved": true,
+    "mathematical_D": {
+      "axis_labels": "Computer Modern mathtext vector paths",
+      "editable_prose": "Times New Roman italic D runs",
+      "print_prose": "LaTeX math mode",
+      "prose_locations": [
+        "Discussion text Reconstructing the night",
+        "Figure caption Time-budget mismatch"
+      ]
+    },
     "bold_subheading_color": "#203B5D",
     "motivation_broader_problem_statement": true,
     "discussion_interpretations_are_hypotheses_not_new_results": true,
-    "insight_heading_terminal_periods_removed": 3,
+    "insight_heading_periods_absent": true,
     "positive_D_by_quality": {
       "good": [
         36,
@@ -113,6 +122,7 @@
       "axis_title_size_pt": 14.5,
       "equation_size_pt": 16,
       "xaxis_label_pad_pt": 3,
+      "axis_variable_style": "Computer Modern mathematical italic D; vector SVG labels",
       "data_heights_verified": 62
     },
     "bottom_section_dividers": [
@@ -225,15 +235,9 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v40": [
-      "Motivation body",
-      "Discussion text Phone use in context",
-      "Discussion text What students did on their phones",
-      "Discussion text Reconstructing the night",
-      "Discussion text Daytime alertness adds a dimension",
-      "Insight heading Phone duration alone gives\nan incomplete picture.",
-      "Insight heading Consistent time reports support\nclearer interpretation.",
-      "Insight heading Sleep health extends into the day."
+    "changed_formatting_items_from_v41": [
+      "Figure caption Time-budget mismatch",
+      "Discussion text Reconstructing the night"
     ],
     "motivation_revision": {
       "bullets": 0,
@@ -356,9 +360,9 @@
     "allowed_icon_change": "translation only"
   },
   "content": {
-    "discussion_headings_unchanged": 4,
-    "discussion_paragraphs_revised": 4,
-    "insight_heading_terminal_periods_removed": 3,
+    "discussion_wording_unchanged": true,
+    "insight_wording_unchanged": true,
+    "mathematical_D_prose_locations": 2,
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
@@ -415,7 +419,7 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": false,
+    "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
     "results_caption_wording_unchanged": true,
     "title_unchanged": true,
@@ -444,6 +448,7 @@
     "embedded_fonts": [
       "BZIVMZ+CMR17",
       "BZIVMZ+TimesNewRomanPSMT",
+      "CKZOGX+Cmmi10",
       "CWODZG+Arial-BoldMT",
       "EKKDVS+Arial-BoldMT",
       "ELVBNP+ArialMT",
@@ -456,6 +461,7 @@
       "HJNIEU+Arial-BoldMT",
       "IHAIZV+CMMI12",
       "IHAIZV+TimesNewRomanPS-BoldMT",
+      "IXFAWU+CMMI12",
       "IXFAWU+CMSY10",
       "RSMJFW+Arial-BoldMT",
       "TQTHRL+CMEX10",
@@ -527,18 +533,19 @@
       "BAAAAA+TimesNewRomanPS-BoldMT",
       "BBAAAA+ArialMT",
       "CAAAAA+TimesNewRomanPSMT",
-      "CBAAAA+ArialMT",
+      "CBAAAA+Arial-BoldMT",
       "DAAAAA+TimesNewRomanPSMT",
-      "DBAAAA+Arial-BoldMT",
+      "DBAAAA+ArialMT",
       "EAAAAA+TimesNewRomanPSMT",
       "EBAAAA+ArialMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
       "FBAAAA+Arial-BoldMT",
       "GAAAAA+TimesNewRomanPS-BoldMT",
-      "GBAAAA+Arial-BoldMT",
+      "GBAAAA+ArialMT",
       "HAAAAA+TimesNewRomanPS-BoldMT",
       "HBAAAA+Arial-BoldMT",
       "IAAAAA+TimesNewRomanPSMT",
+      "IBAAAA+Arial-BoldMT",
       "JAAAAA+TimesNewRomanPS-BoldMT",
       "KAAAAA+TimesNewRomanPS-BoldMT",
       "LAAAAA+TimesNewRomanPSMT",
@@ -550,12 +557,12 @@
       "RAAAAA+TimesNewRomanPS-BoldMT",
       "SAAAAA+TimesNewRomanPSMT",
       "TAAAAA+TimesNewRomanPS-BoldMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
-      "VAAAAA+TimesNewRomanPSMT",
-      "WAAAAA+TimesNewRomanPS-BoldMT",
-      "XAAAAA+TimesNewRomanPSMT",
-      "YAAAAA+Arial-BoldMT",
-      "ZAAAAA+ArialMT"
+      "UAAAAA+TimesNewRomanPS-ItalicMT",
+      "VAAAAA+TimesNewRomanPS-BoldMT",
+      "WAAAAA+TimesNewRomanPSMT",
+      "XAAAAA+TimesNewRomanPS-ItalicMT",
+      "YAAAAA+TimesNewRomanPS-BoldMT",
+      "ZAAAAA+TimesNewRomanPSMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
@@ -622,15 +629,15 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 205,
+      "checked_text_script_count": 206,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
         "Times New Roman"
       ],
       "observed_font_use_counts": {
-        "Arial": 81,
-        "Times New Roman": 124
+        "Arial": 79,
+        "Times New Roman": 127
       },
       "passed": true,
       "performed": true,
@@ -654,5 +661,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: full print preview, Motivation/Methods and Discussion/Insight detail crops, and full native PowerPoint export inspected. New prose fits; no clipping, overlaps or separator collisions."
+  "visual_review": "Passed: mathematical D inspected in the independent plot, final Results and Discussion detail crops, and full native PPTX export. Prose math sizes verified at 32 and 37 pt; no clipping or overlaps."
 }
