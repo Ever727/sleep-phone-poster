@@ -1,4 +1,4 @@
-DESIGN AND SOURCE RECORD — EQUATION ORDER, DISTRIBUTED CHARACTERS AND LARGER DISCUSSION, 2026-12-07
+DESIGN AND SOURCE RECORD — SPECIFIED CHARACTER PLACEMENTS AND LOWER-SECTION TYPOGRAPHY, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
@@ -17,7 +17,8 @@ university/conference logos, authors, claims and mascot are not reused.
 Typography at full physical size
 Times New Roman for poster title, section headings and prose; Arial for
 scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt;
-section headings 44 pt; Discussion/Insight subheadings 38 pt and body 36 pt; continuous captions 32 pt with bold topic
+section headings 44 pt; Discussion subheadings 40 pt and body 37 pt; Key Insight
+subheadings 42 pt and body 40 pt; continuous captions 32 pt with bold topic
 leads; Methods questionnaire heading 38 pt, with n = 62 at 26 pt; analysis headings 27 pt; diagram
 labels 21.5–23 pt; common bottom method labels 23 pt; LaTeX vector formula 90 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
 References are 16 pt in three full-width lines, with no References heading.
@@ -61,9 +62,9 @@ are compacted internally to fit a two-line method sentence: “Estimate weekly
 sleepiness prevalence with a Wilson 95% confidence interval.” Its right-hand box
 still reads “Sleepy at least once a week”. The point estimate and interval are unchanged.
 These icons are conceptual diagrams and do not depict invented participant counts.
-The three former Methods poses are redistributed: laptop at the left Results edge
-(64 mm high), presenter at the right Results edge (65 mm), and questionnaire on
-the divider between Discussion and Key Insight (74 mm). Alpha channels are preserved.
+The three former Methods poses follow the requested placements: laptop at Motivation
+upper left (68 mm high), presenter at Discussion upper left (77 mm), and questionnaire
+at Results upper center (66 mm). All original alpha channels are preserved.
 Routine data organization no longer occupies a separate stage. The supplied
 Methods PDF is a proposal; final n=62 and actual wording are used. No standard
 PSQI total or completed external-data analysis is claimed.
@@ -78,7 +79,10 @@ Discussion revises the team member’s four topics into concise interpretations 
 study context, activity purpose, two self-reported sleep estimates and daytime sleepiness.
 Key Insight presents three short implications: look beyond phone duration; clarify
 the nightly timeline; and consider sleep health across day and night. Both use
-38 pt subheadings and 36 pt prose. Original region sizes remain fixed. References
+large typography: Discussion 40 pt subheadings / 37 pt prose; Key Insight 42 pt /
+40 pt. Its wider 215 mm text area uses two natural lines per explanation. A subtle
+paired rule separates Discussion rows, with the same treatment between insights.
+Original region sizes remain fixed. References
 are three primary sources, with full metadata and claim mapping in References.txt.
 
 Background source audit and correction
@@ -100,7 +104,8 @@ and print PDF use vector geometry. Provenance and source excerpt are in assets/.
 Illustrations interacting with frames
 Seven generated whale-girl poses follow the user-specified community library:
 https://treapgogo.github.io/deepseek-whale-girl/
-The questionnaire, laptop and presenter poses are redistributed around Results and the lower panels.
+The questionnaire, laptop and presenter poses occupy Results upper center, Motivation
+upper left and Discussion upper left, respectively.
 The reading pose sits across the left Results edge. The magnifying-glass pose
 is enlarged from 78 to 94 mm high and lowered by 21 mm, occupying the right
 edge above Key Insight and looking inward. The existing phone pose
@@ -116,9 +121,9 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition v37, including all eight inputs and eleven tables. The D figure has a
-legend, then equation, then bars, and an upward x-axis title. All 62 values and
-colors remain. Figures 2, 3 and 4 are byte-identical to v37.
+prior edition v38, including all eight inputs and eleven tables. All sixteen
+independent figure files and all four captions remain byte-for-byte identical.
+The D figure retains the accepted legend/equation/bars order and raised axis title.
 Figure labels are clearer, while the 6.1875 mm downward legend adjustment in Figure 2 remains. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
@@ -138,7 +143,7 @@ Publication destination
 The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
-Historical revision notes (superseded where v38 specifies a change)
+Historical revision notes (superseded where v39 specifies a change)
 v35 removes “test stage interactions” from the first Methods sentence. Motivation
 contains Background and Question only; Approach is removed. The expanded text
 is 40 pt instead of 36 pt. Section boundaries, all decorations, formula/icons,
@@ -170,7 +175,7 @@ correction footnote remains. No result is described as statistically significant
 or causal. Original template regions, Methods formula and icons, seven characters,
 team Discussion, Key Insight, author order, email and Group 1 are preserved.
 
-Current revision v38
+Historical revision v38
 The D equation is below the sleep-quality legend and above the bars. Its source
 figure uses a 16 pt Computer Modern equation, 14.5 pt axis titles and a 3 pt
 x-axis-title padding. The caption is 32 pt, matching the other three captions.
@@ -180,3 +185,13 @@ and 36 pt body text. Key Insight uses the same sizes and three equally spaced
 points. Both are reviewed for exported glyph containment and character collisions
 in the LaTeX print PDF and LibreOffice rendering of the editable PowerPoint.
 No analytical values, samples, p values, q values or confidence intervals change.
+
+Current revision v39
+The laptop character moves from Results left to Motivation upper left. The presenter
+moves to Discussion upper left, and the questionnaire character to Results upper center.
+Discussion retains four themes, now with four-line interpretations at 37 pt and 40 pt
+headings. Key Insight uses 42 pt headings and 40 pt body type across 215 mm. Early
+manual line breaks are removed; each body paragraph fills two natural lines. Three
+paired pale/dark row separators provide hierarchy without additional boxes.
+All four other character placements, original module geometry, Motivation, Methods,
+plot files, captions and all numerical results remain unchanged.

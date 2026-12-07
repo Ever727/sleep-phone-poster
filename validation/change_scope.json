@@ -6,8 +6,7 @@
   "figure_data_geometry": {
     "Figure_1_Time_Budget_transparent.svg": {
       "data_groups_compared": 66,
-      "frozen_values_and_colors_preserved": true,
-      "display_change": "D equation between legend and bars; x-axis title raised; axis titles and equation enlarged"
+      "data_geometry_and_styles_identical": true
     },
     "Figure_2_Activities_transparent.svg": {
       "data_groups_compared": 72,
@@ -23,39 +22,39 @@
     }
   },
   "figure_labels_revised": false,
-  "figures_2_3_4_byte_identical": true,
+  "all_four_figures_byte_identical": true,
   "figure4_floating_count_removed": true,
   "accepted_formula_content_preserved": true,
   "v30_symbolic_formula_assets_restored": true,
   "redistributed_characters": [
     {
       "asset": "whale_girl_questionnaire.png",
-      "x": 577.7148936170213,
-      "y": 998,
-      "w": 58.57021276595745,
-      "h": 74,
+      "x": 426.88085106382977,
+      "y": 352,
+      "w": 52.238297872340425,
+      "h": 66,
       "role": "redistributed"
     },
     {
       "asset": "whale_girl_data.png",
-      "x": 1,
-      "y": 570,
-      "w": 64.0,
-      "h": 64,
+      "x": 7,
+      "y": 133,
+      "w": 68.0,
+      "h": 68,
       "role": "redistributed"
     },
     {
       "asset": "whale_girl_analysis.png",
-      "x": 843,
-      "y": 719,
-      "w": 56.85682326621924,
-      "h": 65,
+      "x": 10,
+      "y": 846,
+      "w": 67.35346756152126,
+      "h": 77,
       "role": "redistributed"
     }
   ],
   "other_four_character_positions_unchanged": true,
   "formula_equivalence_verified_rows": 62,
-  "results_captions_preserved": false,
+  "results_captions_preserved": true,
   "positive_D_by_quality": {
     "good": [
       36,
@@ -73,8 +72,10 @@
     "Questionnaire": 38,
     "method_sentences": 23,
     "Results_captions": 32,
-    "Discussion_and_Insight_headings": 38,
-    "Discussion_and_Insight_body": 36,
+    "Discussion_headings": 40,
+    "Discussion_body": 37,
+    "Insight_headings": 42,
+    "Insight_body": 40,
     "D_axis_titles": 14.5,
     "D_equation": 16
   },
@@ -108,6 +109,107 @@
     "xaxis_label_pad_pt": 3,
     "data_heights_verified": 62
   },
+  "bottom_section_dividers": [
+    {
+      "name": "Discussion row divider highlight",
+      "kind": "line",
+      "x": 50,
+      "y": 1018,
+      "w": 520,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#E8F3FC",
+      "weight": 0.65,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    },
+    {
+      "name": "Discussion row divider rule",
+      "kind": "line",
+      "x": 50,
+      "y": 1018.55,
+      "w": 520,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#91ADC4",
+      "weight": 0.25,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    },
+    {
+      "name": "Insight divider 1 highlight",
+      "kind": "line",
+      "x": 641,
+      "y": 989,
+      "w": 215,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#E8F3FC",
+      "weight": 0.65,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    },
+    {
+      "name": "Insight divider 1 rule",
+      "kind": "line",
+      "x": 641,
+      "y": 989.55,
+      "w": 215,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#91ADC4",
+      "weight": 0.25,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    },
+    {
+      "name": "Insight divider 2 highlight",
+      "kind": "line",
+      "x": 641,
+      "y": 1051,
+      "w": 215,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#E8F3FC",
+      "weight": 0.65,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    },
+    {
+      "name": "Insight divider 2 rule",
+      "kind": "line",
+      "x": 641,
+      "y": 1051.55,
+      "w": 215,
+      "h": 0.001,
+      "fill": null,
+      "stroke": "#91ADC4",
+      "weight": 0.25,
+      "alpha": 1,
+      "arrow": false,
+      "dash": null,
+      "radius": 2,
+      "path": null
+    }
+  ],
+  "insight_width_mm": 215,
+  "insight_body_line_count": 2,
+  "discussion_body_line_count": 4,
   "sample_size_verified": 62,
   "sleepiness_proportion": {
     "n": "42",
@@ -117,11 +219,7 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v37": [
-    "Figure caption Time-budget mismatch",
-    "Figure caption Bedtime activities",
-    "Figure caption Phone use and sleep quality",
-    "Figure caption Daytime sleepiness",
+  "changed_visible_text_items_from_v38": [
     "Discussion heading Phone use in context",
     "Discussion text Phone use in context",
     "Discussion heading What students did on their phones",
