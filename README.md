@@ -6,9 +6,9 @@
 
 Contact: **cy-huang22@mails.tsinghua.edu.cn** · **Group 1**
 
-Specified character placements, fuller Discussion and larger, separated Key Insight, 7 December 2026.
+Declarative Motivation and consistent heading color, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. Three former Methods characters now sit at **Motivation upper left**, **Discussion upper left** and **Results upper center**. Discussion expands each interpretation into four lines at **37 pt**, with **40 pt subheadings**. Key Insight uses **42 pt subheadings and 40 pt body text**, with two naturally wrapped lines per point across a wider 215 mm text area. Subtle paired rules separate the two Discussion rows and three Key Insight points. All four figures and their captions, original module sizes, transparent official logo, all seven illustration assets, Motivation and Methods are preserved. All eight analytical input files and eleven statistical tables are unchanged from v38.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. Motivation now uses **Background and Problem**, with declarative research problems instead of consecutive questions, at the same **41 pt** size. The three Key Insight subheadings use **#203B5D**, matching Discussion. The preceding character placements, all font sizes, line wrapping outside Motivation, dividers, four figures and captions are retained. All eight analytical inputs and eleven statistical tables remain unchanged from v39.
 
 ## Deliverables
 
@@ -29,9 +29,9 @@ This poster presents the **62-response student survey only** on the supplied **9
 
 **Background.** Bedtime phone use is linked to **poorer sleep quality** [1]. Its timing and activities may also matter.
 
-**Question.** In **Tsinghua students**, how do phone–sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?
+**Problem.** In **Tsinghua students**, phone–sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification.
 
-[Motivation and Methods detail](delivery/Motivation_Methods_Detail.png) shows the enlarged, unbulleted paragraphs and multi-select cue in the original regions.
+[Motivation and Methods detail](delivery/Motivation_Methods_Detail.png) shows the declarative, unbulleted Motivation and unchanged Methods in the original regions.
 
 ## Reading the Results
 
@@ -75,7 +75,7 @@ Analysis writes only `validation/recomputed/` and verifies frozen results. Drawi
 
 ## Verification and sources
 
-The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all eight analytical input files and all eleven statistical tables byte-for-byte from v38. All sixteen independent figure files are also byte-identical, as are the four poster captions. Changes are confined to the three requested character placements and lower-section copy, typography and dividers. Plotting checks verify bars, box statistics, correlation cells, respondent coordinates and categorical packing against the frozen inputs. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
+The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all eight analytical input files and all eleven statistical tables byte-for-byte from v39. All sixteen independent figure files and four poster captions are also identical. The only changed text objects are Motivation and the colors of the three Key Insight subheadings. All seven character placements and all geometry remain fixed. Plotting checks verify bars, box statistics, correlation cells, respondent coordinates and categorical packing against the frozen inputs. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
 
 Reports: [exact reproduction](validation/recomputed/exact_reproduction.json), [native editability](validation/native_editability.json), [background audit](validation/background_source_audit.json), [final checks](validation/final_delivery_checks.json). Visual review uses LibreOffice and LaTeX PDF rendering, not an interactive Microsoft PowerPoint session.
 

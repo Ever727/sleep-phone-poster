@@ -109,7 +109,7 @@ section('conclusion','Key Insight',748,900)
 
 bullets('Motivation body',[
     '**Background.** Bedtime phone use is linked to **poorer sleep quality** [1]. Its timing and activities may also matter.',
-    '**Question.** In **Tsinghua students**, how do phone–sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?'
+    '**Problem.** In **Tsinghua students**, phone–sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification.'
 ],42,203,282,139,size=41,gap=6,markers=False)
 
 # Questionnaire dimensions lead into four explicit analysis topics.
@@ -263,7 +263,7 @@ for insight_y,key,title,body in [
   'Record time in bed and separate phone use from time asleep.'),
  (1054,'Sleep health extends into the day.','Include daytime sleepiness.',
   'Assess it alongside sleep duration and perceived sleep quality [2].')]:
-    head=item('Insight heading '+key,title,641,insight_y,215,42,True,BLUE,maxh=20)
+    head=item('Insight heading '+key,title,641,insight_y,215,42,True,NAVY,maxh=20)
     para=item('Insight text '+key,body,641,insight_y+head['h']+3,215,40,False,INK,maxh=35)
     assert para['y']+para['h']<=1114,(title,para)
 for i,yy in enumerate([989,1051],1):
@@ -490,7 +490,7 @@ audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pic
              methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 23 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Former Methods poses: laptop at Motivation upper left (68 mm), presenter at Discussion upper left (77 mm), questionnaire at Results upper center (66 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Requested corner/upper-center character positions; expanded Discussion with 40 pt headings and 37 pt prose; Key Insight with 42 pt headings and 40 pt prose across 215 mm; shared subtle row dividers',
+             spacing_revision='Declarative Motivation with Background and Problem; Key Insight bold headings match Discussion navy; all font sizes, geometry, characters and figures retained',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Read/browse','Socialize/chat','Play games'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',

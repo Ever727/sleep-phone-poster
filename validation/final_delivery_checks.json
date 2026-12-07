@@ -1,5 +1,5 @@
 {
-  "version": "v39 Requested character positions, fuller Discussion and larger separated insights",
+  "version": "v40 Declarative Motivation and consistent bold-heading color",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 11,
@@ -54,9 +54,11 @@
         "role": "redistributed"
       }
     ],
-    "other_four_character_positions_unchanged": true,
+    "all_seven_character_positions_unchanged": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true,
+    "bold_subheading_color": "#203B5D",
+    "motivation_questions_replaced_by_statements": true,
     "positive_D_by_quality": {
       "good": [
         36,
@@ -221,28 +223,18 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v38": [
-      "Discussion heading Phone use in context",
-      "Discussion text Phone use in context",
-      "Discussion heading What students did on their phones",
-      "Discussion text What students did on their phones",
-      "Discussion heading Reconstructing the night",
-      "Discussion text Reconstructing the night",
-      "Discussion heading Daytime alertness adds a dimension",
-      "Discussion text Daytime alertness adds a dimension",
+    "changed_visible_text_items_from_v39": [
+      "Motivation body",
       "Insight heading Phone duration alone gives\nan incomplete picture.",
-      "Insight text Phone duration alone gives\nan incomplete picture.",
       "Insight heading Consistent time reports support\nclearer interpretation.",
-      "Insight text Consistent time reports support\nclearer interpretation.",
-      "Insight heading Sleep health extends into the day.",
-      "Insight text Sleep health extends into the day."
+      "Insight heading Sleep health extends into the day."
     ],
     "motivation_revision": {
       "bullets": 0,
       "paragraphs": 2,
       "font_size_pt": 41,
-      "questions_cover_four_dimensions": true,
-      "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Question. In Tsinghua students, how do phone\u2013sleep links vary by study stage? Which activities accompany longer phone use? Do reported and calculated sleep agree? Can good sleepers still feel sleepy by day?"
+      "declarative_problem_covers_four_dimensions": true,
+      "text": "Background. Bedtime phone use is linked to poorer sleep quality [1]. Its timing and activities may also matter. Problem. In Tsinghua students, phone\u2013sleep links across study stages remain unclear. Activities linked to longer use, differences in sleep estimates and daytime sleepiness despite good sleep also need clarification."
     },
     "contact_group1_retained": true,
     "interaction_clause_removed_from_methods": true,
@@ -358,7 +350,7 @@
     "allowed_icon_change": "translation only"
   },
   "content": {
-    "revised_discussion_headings_and_paragraphs": 8,
+    "discussion_headings_and_paragraphs_unchanged": 8,
     "approved_insight_statements": 6,
     "key_insight_capitalized": true,
     "methods_dimensions": 8,
@@ -415,7 +407,7 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": true,
+    "motivation_wording_unchanged": false,
     "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
     "results_caption_wording_unchanged": true,
     "title_unchanged": true,
@@ -427,7 +419,7 @@
       "questionnaire_results_upper_center": 66,
       "laptop_motivation_upper_left": 68
     },
-    "former_methods_characters_redistributed": true,
+    "all_character_positions_unchanged": true,
     "preparation_stage_removed": true
   },
   "print_pdf": {
@@ -654,5 +646,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: final full LaTeX and LibreOffice renders plus lower-section crop inspected; all three requested mascot positions confirmed; Discussion has four lines per paragraph at 37 pt; Insight uses two naturally wrapped lines at 40 pt; separators do not cross text and original panel sizes remain unchanged."
+  "visual_review": "Passed: final LaTeX Motivation/Methods and lower-section crops plus full LibreOffice render inspected. Background and Problem remain at 41 pt in their original frame; Problem uses declarative statements. All Insight subheadings match Discussion navy. No changes to other geometry, characters or scientific figures."
 }
