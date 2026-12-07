@@ -4,17 +4,18 @@
 
 **Tsinghua University**
 
-Contact: **cy-huang22@mails.tsinghua.edu.cn**
+Contact: **cy-huang22@mails.tsinghua.edu.cn** · **Group 1**
 
-Expanded Motivation and a simpler first Methods sentence, 7 December 2026.
+Clearer figure reading and selective emphasis, 7 December 2026.
 
-This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. The current title is **Bedtime Smartphone Use and Sleep Quality**. Methods, Results and Discussion now follow the same reading order: phone use and sleep quality, bedtime activities, sleep-duration estimates, then daytime sleepiness. The two left-hand Methods cards and Results figure-caption units exchange places; the team Discussion already begins with the phone–sleep association. Questionnaire explicitly states **n = 62**. Motivation now contains **Background** and **Question** only. Its text is enlarged from **36 to 40 pt**, uses more of the original region, and explains the established sleep association plus the Tsinghua-specific question about duration, activities and study stage. The redundant Approach bullet is removed. The first Methods sentence now reads **Correlate phone time with sleep quality using Spearman correlation.** The interaction-test clause is removed from that sentence. Other Methods sentences, the formula, 15 icons, official logo, seven characters, figures, caption wording, Discussion and Key Insight remain unchanged.
+This poster presents the **62-response student survey only** on the supplied **900 × 1200 mm** canvas. **Group 1** follows the contact email. Motivation retains the approved Background and Question wording at **40 pt**, with selective bold emphasis. Four Results captions now explain how to read each plot and what it shows. Figure labels clarify activity selection, time windows, correlation direction and reported sleep duration. The scatter's floating 14/42 and percentage annotation is removed; the subgroup count and interval remain in the caption and tables. All plotted data marks, estimates and statistical tables are unchanged. Methods, formula, official logo, seven characters, team Discussion, Key Insight and all section regions are preserved.
 
 ## Deliverables
 
 - [Editable PowerPoint](exports/Sleep_Poster_Editable.pptx)
 - [LaTeX print PDF](delivery/Sleep_Poster_Print.pdf)
 - [Full poster preview](delivery/Sleep_Poster_Preview.png)
+- [Results detail](delivery/Results_Detail.png)
 - [Four independent SVG, PDF and transparent 600 dpi PNG figures](figures/)
 - [中文汇报解读](notes/中文汇报解读.txt)
 - [Values, effect sizes, 95% confidence intervals, p and q](tables/)
@@ -25,11 +26,18 @@ This poster presents the **62-response student survey only** on the supplied **9
 
 ## Motivation wording
 
-**Background.** Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used.
+**Background.** Bedtime phone use has been associated with **poorer sleep quality** [1]. Total duration alone may miss differences in when and how phones are used.
 
-**Question.** Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?
+**Question.** Among **Tsinghua students**, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?
 
 [Motivation and Methods detail](delivery/Motivation_Methods_Detail.png) shows the enlarged text in the original section regions.
+
+## Reading the Results
+
+- **Heatmap:** All day, Before bed and In bed identify the three phone-duration measures. Each cell is a Spearman correlation with the poorer-quality score. Positive values mean longer use accompanies poorer sleep. Overall associations are weak; undergraduate correlations are positive, but none passes its original FDR threshold.
+- **Activity boxes:** Selected activity and Not selected distinguish answers to the multiple-choice activity question. The horizontal axis is total phone time in bed, not time spent on the named activity. Only the video contrast passes FDR. One person can select more than one activity.
+- **Sleep estimates:** D is reported sleep minus the questionnaire-based calculated sleep. Positive bars mean the reported duration is longer. The association with better perceived quality is exploratory and not FDR-significant. Both durations derive from self-reports; neither is an objective measurement of sleep.
+- **Sleepiness scatter:** Each dot is one respondent. Dark dots identify the 14 respondents who report weekly sleepiness despite at least 7 hours of sleep and good self-rated quality. Pale dots are the other 28 respondents meeting both sleep criteria; hollow dots are outside that subgroup. The caption reports 14 of 42 (33%; rounded Wilson 95% CI 21–48%). Floating numeric annotations are removed from the plot. Exact estimates remain in the tables.
 
 ## Findings
 
@@ -38,7 +46,7 @@ This poster presents the **62-response student survey only** on the supplied **9
 3. The derived time-budget difference is positive for 45/62 respondents. Its quality association does not pass FDR and weakens after sleep-duration adjustment. Shared arithmetic components prevent calling it an objective timing error.
 4. Of 42 respondents reporting at least 7 hours and very/fairly good quality, 14 report weekly difficulty staying awake: 33.3%, Wilson 95% CI 21.0–48.4%. All 62 respondents remain visible. Seven hours is a descriptive threshold, not an individual clinical assessment.
 
-Figure filenames retain their original analysis IDs for reproducibility; the poster does not display figure numbers. Higher quality scores mean **poorer** quality: 0 very good to 3 very poor. Actual collected Question 6 does **not** impose a one-hour window, so Figure 3 says **Before bed**. The collected XLSX headers take precedence over the earlier questionnaire draft. See [variable definitions](inputs/Questionnaire_Definitions.txt).
+Figure filenames retain their original analysis IDs for reproducibility; the poster does not display figure numbers. Higher quality scores mean **poorer** quality: 0 very good to 3 very poor. Actual collected Question 6 does **not** impose a one-hour window, so Figure 3 says **Before bed**. The visible labels All day / Before bed / In bed correspond to Daily / Before bed / After going to bed in the unchanged analytical table. The collected XLSX headers take precedence over the earlier questionnaire draft. See [variable definitions](inputs/Questionnaire_Definitions.txt).
 
 ## Editing and print quality
 
@@ -66,7 +74,7 @@ Analysis writes only `validation/recomputed/` and verifies frozen results. Drawi
 
 ## Verification and sources
 
-The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs, statistical tables and all four figures byte-for-byte from v34. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
+The preceding exact recomputation reproduced **84 rows** for n, effects, pointwise 95% CIs, p and q. This revision retains all analytical inputs and statistical tables byte-for-byte from v35. SVG data marks are checked for identical coordinates, sizes, fills and strokes; figure changes are confined to labels and the removal of floating scatter annotations. Checks include full dashed-stroke containment inside a conservative inset of the original template module, independent text-frame overlap, header-icon clearance, and exported glyph and character overlap. The previous 6.19 mm legend-spacing adjustment is retained. The joint interaction and Wilson interval were verified separately. Original seeds and BH-FDR families are retained; selected poster figures are not a new test family. Pointwise CIs are not multiplicity-adjusted.
 
 Reports: [exact reproduction](validation/recomputed/exact_reproduction.json), [native editability](validation/native_editability.json), [background audit](validation/background_source_audit.json), [final checks](validation/final_delivery_checks.json). Visual review uses LibreOffice and LaTeX PDF rendering, not an interactive Microsoft PowerPoint session.
 
@@ -103,4 +111,4 @@ Discussion wording is taken verbatim from [the supplied team member deck](source
 
 ### Two distinct analyses
 
-Spearman correlation estimates the phone-duration/quality association overall and within each study stage, as shown in the heatmap. The supplementary interaction is a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study/work. It asks whether adjusted regression associations differ by stage; it is not a second name for Spearman or a direct equality test of the heatmap coefficients. The joint p is 0.170676. The diagram now names only the Spearman correlation, as requested. The existing supplementary interaction remains documented here, in the statistical table, speaker notes and unchanged Results caption; its numerical result is unchanged.
+Spearman correlation estimates the phone-duration/quality association overall and within each study stage, as shown in the heatmap. The supplementary interaction is a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study/work. It asks whether adjusted regression associations differ by stage; it is not a second name for Spearman or a direct equality test of the heatmap coefficients. The joint p is 0.170676. The diagram now names only the Spearman correlation, as requested. The existing supplementary interaction remains documented here, in the statistical table and speaker notes; its numerical result is unchanged. The Results caption now focuses on how to read the heatmap and the observed pattern.

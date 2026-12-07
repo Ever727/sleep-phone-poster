@@ -106,7 +106,7 @@
     {
       "name": "Contact",
       "size_pt": 32.0,
-      "max_width_mm": 161.8375111111111,
+      "max_width_mm": 217.34180277777776,
       "box_width_mm": 540,
       "height_mm": 14.643555555555556
     },
@@ -379,28 +379,28 @@
     {
       "name": "Figure caption Time-budget mismatch",
       "size_pt": 28.0,
-      "max_width_mm": 335.5156996527778,
+      "max_width_mm": 326.9587659722222,
       "box_width_mm": 350,
-      "height_mm": 24.12622222222222
+      "height_mm": 35.18933333333334
     },
     {
       "name": "Figure caption Bedtime activities",
       "size_pt": 28.0,
-      "max_width_mm": 318.2104503472222,
+      "max_width_mm": 327.8250779513889,
       "box_width_mm": 350,
-      "height_mm": 24.12622222222222
+      "height_mm": 35.18933333333334
     },
     {
       "name": "Figure caption Phone use and sleep quality",
       "size_pt": 28.0,
-      "max_width_mm": 303.9702446180556,
+      "max_width_mm": 325.66184461805557,
       "box_width_mm": 350,
       "height_mm": 35.18933333333334
     },
     {
       "name": "Figure caption Daytime sleepiness",
       "size_pt": 28.0,
-      "max_width_mm": 307.2101557291666,
+      "max_width_mm": 323.7315107638889,
       "box_width_mm": 350,
       "height_mm": 35.18933333333334
     },
@@ -530,7 +530,7 @@
     133,
     126
   ],
-  "spacing_revision": "Remove the interaction-test clause from the first method sentence; expand Motivation into Background and Question only, enlarge it to 40 pt and use the original region without changing its boundaries",
+  "spacing_revision": "Append Group 1, retain 40 pt Motivation with selective emphasis, clarify four plot captions and labels, and remove floating sleepiness counts; preserve all data marks and section regions",
   "study_stage_labels": [
     "overall",
     "undergraduate",

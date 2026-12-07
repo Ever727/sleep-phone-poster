@@ -12,6 +12,8 @@
   "all_marker_extents_within_frequency_category": true,
   "minimum_marker_clearance_pt": 0.3049999999999873,
   "labels_cover_zero_points": true,
+  "floating_count_annotation_removed": true,
+  "subgroup_count_reported_in_caption": true,
   "canvas_inches": [
     7.2,
     2.75

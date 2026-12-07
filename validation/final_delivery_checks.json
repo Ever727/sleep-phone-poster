@@ -1,16 +1,34 @@
 {
-  "version": "v35 Expanded Motivation at 40 pt; interaction-test clause removed",
+  "version": "v36 Group 1, selective emphasis, explanatory labels and captions, clean sleepiness scatter",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
     "data_and_statistics_unchanged": true,
     "figure2_previous_legend_spacing_retained": true,
-    "figures_byte_identical": 16,
-    "figure3_change": "None; all four figures, group labels, values and graphical geometry are unchanged",
+    "figure_data_geometry": {
+      "Figure_1_Time_Budget_transparent.svg": {
+        "data_groups_compared": 66,
+        "data_geometry_and_styles_identical": true
+      },
+      "Figure_2_Activities_transparent.svg": {
+        "data_groups_compared": 72,
+        "data_geometry_and_styles_identical": true
+      },
+      "Figure_3_Correlation_Heatmap_transparent.svg": {
+        "data_groups_compared": 14,
+        "data_geometry_and_styles_identical": true
+      },
+      "Figure_4_Focused_Scatter_transparent.svg": {
+        "data_groups_compared": 9,
+        "data_geometry_and_styles_identical": true
+      }
+    },
+    "figure_labels_revised": true,
+    "figure4_floating_count_removed": true,
     "accepted_formula_content_preserved": true,
     "v30_symbolic_formula_assets_restored": true,
     "formula_equivalence_verified_rows": 62,
-    "results_captions_preserved": true,
+    "results_captions_preserved": false,
     "sample_size_verified": 62,
     "sleepiness_proportion": {
       "n": "42",
@@ -20,17 +38,22 @@
       "ci_high": "0.48447492623166205",
       "CI_method": "Wilson 95%"
     },
-    "changed_visible_text_items_from_v34": [
+    "changed_visible_text_items_from_v35": [
+      "Contact",
       "Motivation body",
-      "Method statistic Phone use and sleep quality"
+      "Figure caption Time-budget mismatch",
+      "Figure caption Bedtime activities",
+      "Figure caption Phone use and sleep quality",
+      "Figure caption Daytime sleepiness"
     ],
     "motivation_revision": {
       "bullets": 2,
       "font_size_pt": 40,
-      "previous_font_size_pt": 36,
-      "approach_removed": true,
+      "wording_preserved": true,
+      "selective_bold_added": true,
       "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
     },
+    "contact_group1_appended": true,
     "interaction_clause_removed_from_methods": true,
     "reading_order": [
       "Phone use and sleep quality",
@@ -201,9 +224,9 @@
     ],
     "multiple_testing_note_location": "Small shared footnote below Questionnaire, inside the original Methods module",
     "sleepiness_criteria_use_words": true,
-    "motivation_wording_unchanged": false,
-    "contact": "cy-huang22@mails.tsinghua.edu.cn",
-    "results_caption_wording_unchanged": true,
+    "motivation_wording_unchanged": true,
+    "contact": "cy-huang22@mails.tsinghua.edu.cn \u00b7 Group 1",
+    "results_caption_wording_unchanged": false,
     "title_unchanged": true,
     "core_question_first": true,
     "questionnaire_n": 62,
@@ -228,20 +251,24 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "BKJIOE+ArialMT",
+      "BWQWKE+ArialMT",
       "BZIVMZ+CMR17",
       "BZIVMZ+TimesNewRomanPSMT",
-      "CBEKKC+ArialMT",
-      "CKPONZ+Arial-BoldMT",
-      "DNEBWY+ArialMT",
+      "CECFXM+ArialMT",
+      "DUDBUB+Arial-BoldMT",
+      "EKKDVS+Arial-BoldMT",
+      "FKNJBF+ArialMT",
+      "FVGEOS+ArialMT",
       "GITJYP+ArialMT",
+      "GLJHLM+Arial-BoldMT",
       "GLJHLM+ArialMT",
-      "GTKQZL+ArialMT",
+      "HJGOEQ+ArialMT",
+      "HJNIEU+Arial-BoldMT",
       "IHAIZV+CMMI12",
       "IHAIZV+TimesNewRomanPS-BoldMT",
       "IXFAWU+CMSY10",
+      "RSMJFW+Arial-BoldMT",
       "TQTHRL+CMEX10",
-      "WWJHQK+Arial-BoldMT",
       "YEUUOC+CMR12"
     ],
     "lossless_original_background": true,
@@ -268,6 +295,12 @@
         "glyph_rectangles": 2,
         "inside_card": true
       }
+    ],
+    "results_captions_inside_assigned_regions": [
+      "Figure caption Time-budget mismatch",
+      "Figure caption Bedtime activities",
+      "Figure caption Phone use and sleep quality",
+      "Figure caption Daytime sleepiness"
     ]
   },
   "native_render": {
@@ -282,32 +315,35 @@
     "methods_glyphs_inside_cards": true,
     "citations_in_footer": 3,
     "embedded_fonts": [
-      "ABAAAA+ArialMT",
+      "ABAAAA+Arial-BoldMT",
       "BAAAAA+TimesNewRomanPS-BoldMT",
+      "BBAAAA+ArialMT",
       "CAAAAA+TimesNewRomanPSMT",
+      "CBAAAA+Arial-BoldMT",
       "DAAAAA+TimesNewRomanPSMT",
+      "DBAAAA+ArialMT",
       "EAAAAA+TimesNewRomanPSMT",
       "FAAAAA+TimesNewRomanPS-BoldMT",
-      "GAAAAA+TimesNewRomanPSMT",
-      "HAAAAA+TimesNewRomanPS-BoldMT",
+      "GAAAAA+TimesNewRomanPS-BoldMT",
+      "HAAAAA+TimesNewRomanPSMT",
       "IAAAAA+TimesNewRomanPS-BoldMT",
-      "JAAAAA+TimesNewRomanPSMT",
+      "JAAAAA+TimesNewRomanPS-BoldMT",
       "KAAAAA+TimesNewRomanPSMT",
-      "LAAAAA+TimesNewRomanPS-BoldMT",
+      "LAAAAA+TimesNewRomanPSMT",
       "MAAAAA+TimesNewRomanPS-BoldMT",
-      "NAAAAA+TimesNewRomanPSMT",
+      "NAAAAA+TimesNewRomanPS-BoldMT",
       "OAAAAA+TimesNewRomanPSMT",
-      "PAAAAA+TimesNewRomanPS-BoldMT",
+      "PAAAAA+TimesNewRomanPSMT",
       "QAAAAA+TimesNewRomanPS-BoldMT",
-      "RAAAAA+TimesNewRomanPSMT",
-      "SAAAAA+TimesNewRomanPS-BoldMT",
-      "TAAAAA+TimesNewRomanPSMT",
-      "UAAAAA+TimesNewRomanPS-BoldMT",
-      "VAAAAA+TimesNewRomanPSMT",
+      "RAAAAA+TimesNewRomanPS-BoldMT",
+      "SAAAAA+TimesNewRomanPSMT",
+      "TAAAAA+TimesNewRomanPS-BoldMT",
+      "UAAAAA+TimesNewRomanPSMT",
+      "VAAAAA+TimesNewRomanPS-BoldMT",
       "WAAAAA+TimesNewRomanPSMT",
-      "XAAAAA+ArialMT",
+      "XAAAAA+TimesNewRomanPSMT",
       "YAAAAA+Arial-BoldMT",
-      "ZAAAAA+Arial-BoldMT"
+      "ZAAAAA+ArialMT"
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
@@ -333,6 +369,12 @@
         "glyph_rectangles": 2,
         "inside_card": true
       }
+    ],
+    "results_captions_inside_assigned_regions": [
+      "Figure caption Time-budget mismatch",
+      "Figure caption Bedtime activities",
+      "Figure caption Phone use and sleep quality",
+      "Figure caption Daytime sleepiness"
     ]
   },
   "package_integrity": {
@@ -350,7 +392,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 194,
+      "checked_text_script_count": 206,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -358,7 +400,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 114
+        "Times New Roman": 126
       },
       "passed": true,
       "performed": true,
@@ -382,5 +424,17 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Passed: full print poster and enlarged Motivation/Methods reviewed; native PPTX rendering reviewed at detail size. Motivation is 40 pt, two bullets, within the original region with no illustration overlap. Approach and the first method interaction clause are removed. All other poster text, geometry, figures and illustrations are unchanged."
+  "visual_review": {
+    "status": "passed",
+    "reviewed": [
+      "LaTeX full poster preview",
+      "LaTeX Results detail",
+      "LibreOffice full native poster preview"
+    ],
+    "findings": "Contact with Group 1 and selective bold render correctly. Four captions fit without clipping. Added plot labels remain clear. Floating scatter count and weekly-sleepiness text are absent. Original section regions, characters, Methods, Discussion and Key Insight are preserved.",
+    "renderers": [
+      "LibreOffice Impress PDF export",
+      "Tectonic LaTeX and Poppler"
+    ]
+  }
 }

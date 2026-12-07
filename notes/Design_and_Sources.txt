@@ -1,11 +1,11 @@
-DESIGN AND SOURCE RECORD — EXPANDED MOTIVATION AND SIMPLIFIED FIRST METHOD, 2026-12-07
+DESIGN AND SOURCE RECORD — GROUP 1 AND CLEARER FIGURE READING, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
 Title: Bedtime Smartphone Use and Sleep Quality
 Authors: Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi
 Affiliation: Tsinghua University
-The contact email is centered below the school. Course project is removed.
+The contact email and Group 1 are centered below the school. Group 1 is bold. Course project is removed.
 
 Template preservation
 The original bed, pillow, phone, seven illustration regions and all 65 native
@@ -39,8 +39,8 @@ Questionnaire explicitly reports n = 62, verified from 62 unique respondent IDs.
 The first card retains the overall / undergraduate / master / doctor branches.
 Its method sentence reads “Correlate phone time with sleep quality using
 Spearman correlation.” The requested interaction-test clause is removed. The
-existing supplementary joint Wald test remains in the table, notes and unchanged
-Results caption; no statistical analysis is added or changed.
+existing supplementary joint Wald test remains in the table and speaker notes;
+no statistical analysis is added or changed. The Results caption now explains the heatmap.
 The activity lists, checkboxes and Selected / Not selected groups are unchanged.
 The combined sentence reads “Compare in-bed phone time by activity using
 Mann–Whitney U tests.” This is total phone time, not minutes spent on one activity.
@@ -70,7 +70,7 @@ PSQI total or completed external-data analysis is claimed.
 Motivation is rewritten as two fuller bullets and enlarged from 36 to 40 pt. Its
 text starts at y = 203 mm and remains above the reader illustration within the
 original module. The line spacing is unchanged and the inter-bullet gap is 9 mm.
-The user-provided contact email replaces the Group 1 line at 32 pt.
+The user-provided contact email is followed by a middle dot and bold Group 1, at 32 pt.
 Results contains four unnumbered plots with continuous short scientific captions,
 each beginning with a bold topic phrase rather than a separate headline.
 Discussion reproduces the four headings and paragraphs from the team member’s
@@ -114,8 +114,8 @@ Discussion and Key Insight directly against the original background.
 Statistical content
 Only the anonymous 62-response survey is shown. No external dataset is
 displayed or pooled. All analytical inputs and statistical tables are unchanged from the verified
-prior edition. All four figures are byte-identical to v30, retaining the 6.1875 mm downward
-legend adjustment in Figure 2. Eighty-four original
+prior edition. All plotted marks retain their coordinates, sizes and styles from v35.
+Figure labels are clearer, while the 6.1875 mm downward legend adjustment in Figure 2 remains. Eighty-four original
 result rows were reproduced exactly. Original seeds and BH families remain.
 Question 6 is labelled Before bed because it has no one-hour restriction.
 The heatmap shows no FDR-significant subgroup effects. Shared arithmetic
@@ -142,3 +142,16 @@ figures, statistical values and all other poster text remain unchanged.
 The factual Background claim retains reference [1], checked against the primary
 article again on 2026-12-07. The observation about total duration and the research
 question are study rationale, not claimed causal or empirical findings.
+
+Current revision v36
+Group 1 follows the contact email. Motivation remains two 40 pt bullets with
+identical wording; poorer sleep quality and Tsinghua students receive bold emphasis.
+Figure axes and selected caption phrases are bold. Captions state how to read the
+plot and its main result, with FDR context retained where necessary. The heatmap
+names Spearman rho and explains its positive direction. The activity legend says
+Selected activity / Not selected. Sleep-estimate labels define D without claiming
+an objective sleep error. The scatter x-axis specifies reported sleep duration;
+14/42 and its percentage appear only in the caption and supporting tables, not
+as floating text over the data. All analytical inputs and all ten tables are
+byte-identical to v35; SVG data-mark geometry and styles are compared directly.
+Methods, Discussion, Key Insight, original template regions and decorations stay exact.

@@ -3,12 +3,30 @@
   "tables_byte_identical": 10,
   "data_and_statistics_unchanged": true,
   "figure2_previous_legend_spacing_retained": true,
-  "figures_byte_identical": 16,
-  "figure3_change": "None; all four figures, group labels, values and graphical geometry are unchanged",
+  "figure_data_geometry": {
+    "Figure_1_Time_Budget_transparent.svg": {
+      "data_groups_compared": 66,
+      "data_geometry_and_styles_identical": true
+    },
+    "Figure_2_Activities_transparent.svg": {
+      "data_groups_compared": 72,
+      "data_geometry_and_styles_identical": true
+    },
+    "Figure_3_Correlation_Heatmap_transparent.svg": {
+      "data_groups_compared": 14,
+      "data_geometry_and_styles_identical": true
+    },
+    "Figure_4_Focused_Scatter_transparent.svg": {
+      "data_groups_compared": 9,
+      "data_geometry_and_styles_identical": true
+    }
+  },
+  "figure_labels_revised": true,
+  "figure4_floating_count_removed": true,
   "accepted_formula_content_preserved": true,
   "v30_symbolic_formula_assets_restored": true,
   "formula_equivalence_verified_rows": 62,
-  "results_captions_preserved": true,
+  "results_captions_preserved": false,
   "sample_size_verified": 62,
   "sleepiness_proportion": {
     "n": "42",
@@ -18,17 +36,22 @@
     "ci_high": "0.48447492623166205",
     "CI_method": "Wilson 95%"
   },
-  "changed_visible_text_items_from_v34": [
+  "changed_visible_text_items_from_v35": [
+    "Contact",
     "Motivation body",
-    "Method statistic Phone use and sleep quality"
+    "Figure caption Time-budget mismatch",
+    "Figure caption Bedtime activities",
+    "Figure caption Phone use and sleep quality",
+    "Figure caption Daytime sleepiness"
   ],
   "motivation_revision": {
     "bullets": 2,
     "font_size_pt": 40,
-    "previous_font_size_pt": 36,
-    "approach_removed": true,
+    "wording_preserved": true,
+    "selective_bold_added": true,
     "text": "Background. Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used. Question. Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?"
   },
+  "contact_group1_appended": true,
   "interaction_clause_removed_from_methods": true,
   "reading_order": [
     "Phone use and sleep quality",

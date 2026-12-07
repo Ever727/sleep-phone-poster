@@ -79,7 +79,7 @@ def section(prefix,title,cx,cy,size=44):
 item('Title',TITLE,75,20,750,80,True,NAVY,'ctr',manual=True)
 item('Authors',AUTHORS,180,68,540,44,False,NAVY,'ctr',manual=True)
 item('Affiliation','Tsinghua University',180,93,540,40,False,NAVY,'ctr',manual=True)
-item('Contact','cy-huang22@mails.tsinghua.edu.cn',180,115,540,32,False,BLUE,'ctr',manual=True)
+item('Contact','cy-huang22@mails.tsinghua.edu.cn  ·  **Group 1**',180,115,540,32,False,BLUE,'ctr',manual=True)
 LOGO=dict(x=700,y=55,w=78)
 MASCOTS=[]
 def mascot(asset,y,w=None,h=None,x=None,cx=None,role='decoration'):
@@ -107,8 +107,8 @@ section('discussion','Discussion',308,900)
 section('conclusion','Key Insight',748,900)
 
 bullets('Motivation body',[
-    '**Background.** Bedtime phone use has been associated with poorer sleep quality [1]. Total duration alone may miss differences in when and how phones are used.',
-    '**Question.** Among Tsinghua students, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?'
+    '**Background.** Bedtime phone use has been associated with **poorer sleep quality** [1]. Total duration alone may miss differences in when and how phones are used.',
+    '**Question.** Among **Tsinghua students**, is longer bedtime phone use linked to poorer sleep quality, and do patterns vary by activity or study stage?'
 ],42,203,282,139,size=40,gap=9)
 
 # Questionnaire dimensions lead into four explicit analysis topics.
@@ -217,13 +217,13 @@ figures=[
  dict(stem='Figure_4_Focused_Scatter',x=478,y=637,w=360)]
 for x,y,name,caption in [
  (72,775,'Time-budget mismatch',
-  '**Time-budget mismatch.** Sleep, latency and in-bed phone time exceeded time in bed in 45/62 reports. The quality association did not pass FDR (ρ = −.26, q = .066).'),
+  '**Sleep duration estimates.** Positive bars mean reported sleep exceeds the questionnaire estimate. Larger differences accompanied better perceived sleep, but the association did not pass FDR.'),
  (478,588,'Bedtime activities',
-  '**Bedtime activities.** Video users reported longer in-bed phone use (median 60 vs 12.5 min, q = .016). Other activity contrasts did not pass FDR.'),
+  '**Bedtime activities.** Boxes compare total phone time in bed for respondents who selected each activity and those who did not. **Video showed the clearest contrast**; only this contrast passed FDR.'),
  (72,588,'Phone use and sleep quality',
-  '**Phone use and sleep quality.** Overall correlations were near zero. Subgroup directions differed, but none passed FDR; the adjusted stage interaction was inconclusive (p = .171).'),
+  '**Phone use and sleep quality.** Cells compare phone–sleep correlations overall and by study stage. **Overall links were weak**; undergraduates showed positive correlations, but none passed FDR.'),
  (478,775,'Daytime sleepiness',
-  '**Daytime sleepiness.** Among 42 students with ≥7 h sleep and very/fairly good quality, 14 reported difficulty staying awake at least weekly: 33.3% (95% CI 21.0–48.4%).')]:
+  '**Daytime sleepiness.** Each dot is a respondent. Dark dots show weekly sleepiness despite at least 7 hours of sleep and good self-rated quality: **14 of 42 respondents** (33%; 95% CI 21–48%).')]:
     item('Figure caption '+name,caption,x+5,y+3,350,28,False,INK,maxh=36)
 # Light/dark paired rules echo the existing phone frame without new card borders.
 line('Results horizontal highlight',73,632,838,632,'#EFF6FC',.9)
@@ -478,7 +478,7 @@ audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pic
              methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Remove the interaction-test clause from the first method sentence; expand Motivation into Background and Question only, enlarge it to 40 pt and use the original region without changing its boundaries',
+             spacing_revision='Append Group 1, retain 40 pt Motivation with selective emphasis, clarify four plot captions and labels, and remove floating sleepiness counts; preserve all data marks and section regions',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Reading/browsing','Social/messaging','Gaming'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',

@@ -1,6 +1,6 @@
 """Compact full-sample scatter with a clearly highlighted 14/42 subgroup.
 
-X is always the measured sleep duration. Vertical packing is confined to
+X is always the reported sleep duration. Vertical packing is confined to
 the original frequency category. It prevents marker overlap using physical
 marker dimensions; no continuous measurement or response code is changed.
 """
@@ -116,17 +116,15 @@ for group,face,edge,z in [('Other respondents','none',GREY,2),
     np.testing.assert_allclose(np.asarray(points.get_offsets())[:,0],g.sleep_hours)
     np.testing.assert_allclose(np.asarray(points.get_offsets())[:,1],g.display_y)
 
-# The count is positioned in genuine empty plot space, rather than over data.
-headline=ax.text(9.10,2.35,'14/42 (33.3%)',ha='center',va='center',size=14,weight='bold',color=BLUE)
-detail=ax.text(9.10,2.00,'Sleepy ≥1/week',ha='center',va='center',size=12.5,color=BLUE)
-fig.text(.025,.52,'Daytime sleepiness',rotation=90,ha='center',va='center',size=12.5)
-fig.text(.57,.062,'Sleep duration (h)',ha='center',va='center',size=12.5)
+# The 14/42 result belongs in the caption; the plot highlights respondents only.
+fig.text(.025,.52,'Daytime sleepiness',rotation=90,ha='center',va='center',size=12.5,weight='bold')
+fig.text(.57,.062,'Reported sleep duration (h)',ha='center',va='center',size=12.5,weight='bold')
 fig.text(.17,.95,'n = 62',ha='left',va='center',size=12.5)
 cohort_handle=(Line2D([],[],ls='none',marker='o',ms=3.6,mfc=PALE_BLUE,mec=PALE_EDGE,mew=.35),
                Line2D([],[],ls='none',marker='o',ms=4.6,mfc=BLUE,mec=INK,mew=.5))
 other_handle=Line2D([],[],ls='none',marker='o',ms=3.6,mfc='none',mec=GREY,mew=.7)
 fig.legend(handles=[cohort_handle,other_handle],
-           labels=['≥7 h and good quality','Other respondents'],
+           labels=['≥7 h and good sleep quality','Other respondents'],
            handler_map={tuple:HandlerTuple(ndivide=None,pad=.25)},
            loc='center right',bbox_to_anchor=(.985,.95),ncol=2,frameon=False,fontsize=12.5,
            handlelength=1.65,handletextpad=.5,columnspacing=1.1,borderaxespad=0)
@@ -136,18 +134,14 @@ for t in fig.findobj(match=matplotlib.text.Text):
     if t.get_visible() and t.get_text():
         b=t.get_window_extent(renderer)
         assert b.x0>=-.5 and b.y0>=-.5 and b.x1<=w+.5 and b.y1<=h+.5,t.get_text()
-# Check that the two result labels do not cover any respondent glyph.
-for t in [headline,detail]:
-    box=t.get_window_extent(renderer)
-    for _,row in d.iterrows():
-        x,y=ax.transData.transform([row.sleep_hours,row.display_y])
-        r=row.radius_pt*fig.dpi/72
-        assert not (box.x0-r<=x<=box.x1+r and box.y0-r<=y<=box.y1+r)
+assert len(ax.texts)==0
 
 stem='Figure_4_Focused_Scatter'
 for ext in ['svg','pdf','png']:
     fig.savefig(ROOT/f'figures/{stem}_transparent.{ext}',dpi=600,transparent=True,
                 facecolor='none',edgecolor='none')
+svg_path=ROOT/f'figures/{stem}_transparent.svg'
+svg_path.write_text('\n'.join(line.rstrip() for line in svg_path.read_text().splitlines())+'\n')
 fig.savefig(ROOT/f'figures/{stem}_preview.png',dpi=180,facecolor='white')
 fig.savefig(ROOT/f'validation/{stem}_background.png',dpi=150,facecolor='#EDF4FA')
 plt.close(fig)
@@ -172,6 +166,7 @@ audit=dict(n=62,highlighted=14,other_in_cohort=28,outside_cohort=20,cohort_n=42,
     no_horizontal_jitter=True,only_categorical_display_packing=True,
     all_marker_extents_within_frequency_category=True,
     minimum_marker_clearance_pt=min(clearances),labels_cover_zero_points=True,
+    floating_count_annotation_removed=True,subgroup_count_reported_in_caption=True,
     canvas_inches=FIGSIZE,old_scatter_canvas_inches=[7.2,4.25],
     old_category_spacing_inches=4.25*.655/(3.4-(-.4)),
     new_category_spacing_inches=FIGSIZE[1]*AXPOS[3]/(YLIM[1]-YLIM[0]),

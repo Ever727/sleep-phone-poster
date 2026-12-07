@@ -50,6 +50,8 @@ def save(fig,name):
     for ext in ['svg','pdf','png']:
         fig.savefig(ROOT/f'figures/{name}_transparent.{ext}',dpi=600,transparent=True,
                     facecolor='none',edgecolor='none')
+    svg_path=ROOT/f'figures/{name}_transparent.svg'
+    svg_path.write_text('\n'.join(line.rstrip() for line in svg_path.read_text().splitlines())+'\n')
     fig.savefig(ROOT/f'figures/{name}_preview.png',dpi=180,facecolor='white')
     fig.savefig(ROOT/f'validation/{name}_background.png',dpi=110,facecolor='#EDF4FA')
     plt.close(fig)
@@ -71,12 +73,14 @@ ax.axhline(0,color=INK,lw=1,zorder=4)
 z=int(np.flatnonzero(ordered.gap_minutes.to_numpy()==0)[0])
 ax.plot(z,0,'o',mfc='none',mec=colors[int(ordered.quality_bad.iloc[z])],mew=1,ms=3.7,zorder=5)
 ax.set(xlim=(-.8,61.8),ylim=(-165,255),xticks=[],yticks=[-120,-60,0,60,120,180,240],
-       xlabel='Respondents, ordered by difference',ylabel='Difference (min)')
+       xlabel='Respondents, ordered by D',ylabel='Difference, D (min)')
+ax.xaxis.label.set_weight('bold');ax.yaxis.label.set_weight('bold')
 ax.xaxis.labelpad=8;ax.yaxis.labelpad=7
 for s in ['top','right','bottom']:ax.spines[s].set_visible(False)
 ax.spines['left'].set_color('#AFBBC3');ax.spines['left'].set_linewidth(.5)
 ax.tick_params(axis='y',length=3,width=.5)
-fig.text(.115,.942,'Sleep quality',size=12.5,color=MUTED,va='center')
+fig.text(.115,.942,'Sleep quality',size=12.5,color=INK,va='center',weight='bold')
+fig.text(.54,.012,'D = reported sleep − calculated sleep',size=11,color=INK,ha='center',va='bottom')
 fig.legend(handles=[Patch(facecolor=c,edgecolor='none',label=l) for c,l in zip(colors,
     ['Very good','Fairly good','Fairly poor','Very poor'])],loc='center left',
     bbox_to_anchor=(.295,.942),ncol=4,frameon=False,fontsize=12.5,handlelength=.85,
@@ -94,13 +98,14 @@ assert points.minutes.max()==240
 fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
 ax=fig.add_axes([.34,.22,.635,.66],facecolor='none')
 ax.set(xlim=(0,252),ylim=(.12,4.48),yticks=[],xticks=[0,60,120,180,240],
-       xlabel='Phone use after going to bed (min)')
+       xlabel='Phone time in bed (min)')
+ax.xaxis.label.set_weight('bold')
 ax.xaxis.labelpad=8
 for s in ['top','right','left']:ax.spines[s].set_visible(False)
 ax.tick_params(axis='x',length=3,width=.65)
 fig.legend(handles=[Patch(facecolor=matplotlib.colors.to_rgba(BLUE,.48),edgecolor=LINE,lw=.7,
-                          label='Reported activity'),
-                    Patch(facecolor=GREY,edgecolor=LINE,lw=.7,label='Not reported')],
+                          label='Selected activity'),
+                    Patch(facecolor=GREY,edgecolor=LINE,lw=.7,label='Not selected')],
            loc='center',bbox_to_anchor=(.65,.920),ncol=2,frameon=False,fontsize=12.5,
            handlelength=1.1,handletextpad=.5,columnspacing=1.3)
 row_labels=[]; n_labels=[]; sizes=[]
@@ -154,11 +159,14 @@ NORM=Normalize(vmin=-1,vmax=1)
 fig=plt.figure(figsize=(7.2,2.75),facecolor='none')
 ax=fig.add_axes([.31,.08,.53,.69],facecolor='none')
 ax.set(xlim=(0,3),ylim=(4,0),xticks=[.5,1.5,2.5],yticks=[.5,1.5,2.5,3.5],
-       xticklabels=['Daily','Before bed','After going\nto bed'],
+       xticklabels=['All day','Before bed','In bed'],
        yticklabels=['overall (n = 62)','undergraduate (n = 12)','master (n = 13)','doctor (n = 37)'])
 ax.xaxis.tick_top();ax.tick_params(axis='both',length=0,pad=8,labelsize=12.5)
 for spine in ax.spines.values():spine.set_visible(False)
 ax.get_yticklabels()[0].set_weight('bold')
+for label in ax.get_xticklabels():label.set_weight('bold')
+fig.text(.575,.98,'Phone use duration',ha='center',va='top',size=12.5,weight='bold')
+fig.text(.31,.008,'Positive ρ = longer use with poorer sleep',ha='left',va='bottom',size=11)
 rows=[]
 for i,stage in enumerate([None,'Undergraduate','Master','Doctoral']):
     g=d if stage is None else d.loc[d.stage.eq(stage)]
@@ -192,7 +200,7 @@ cb.solids.set_rasterized(False)
 cb.solids.set_edgecolor('face')
 cb.outline.set_visible(False);cax.tick_params(length=2,width=.5,pad=3,labelsize=12.5)
 cax.set_yticklabels(['-1','-0.5','0','+0.5','+1'])
-cax.set_title('ρ',fontsize=12.5,pad=8)
+cax.set_title('Spearman ρ',fontsize=11,pad=8,weight='bold')
 assert len(rows)==12 and all(r['q_bh']>.05 for r in rows)
 save(fig,'Figure_3_Correlation_Heatmap')
 pd.DataFrame(rows).to_csv(ROOT/'tables/Figure_3_Heatmap_Statistics.csv',index=False)
