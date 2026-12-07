@@ -9,33 +9,46 @@
   "v30_symbolic_formula_assets_restored": true,
   "formula_equivalence_verified_rows": 62,
   "results_captions_preserved": true,
-  "changed_visible_text_items_from_v30": [
+  "sample_size_verified": 62,
+  "changed_visible_text_items_from_v32": [
+    "Title",
+    "Method step Questionnaire",
+    "Method analysis heading Phone use and sleep quality",
+    "Method analysis heading Sleep duration estimates",
     "Method formula label T",
     "Method formula label L",
     "Method formula label P",
-    "Method activity comparison",
-    "Method sleepiness count",
-    "Method statistic Sleep duration estimates",
-    "Method statistic Bedtime activities",
+    "Method association group overall",
+    "Method association group undergraduate",
+    "Method association group master",
+    "Method association group doctor",
     "Method statistic Phone use and sleep quality",
-    "Method statistic Daytime sleepiness"
+    "Method statistic Sleep duration estimates",
+    "Figure caption Time-budget mismatch",
+    "Figure caption Phone use and sleep quality"
   ],
-  "v30_diagram_structure_restored": true,
-  "original_formula_icons_restored_at_original_size": 3,
-  "interaction_retained_in_notes": true,
+  "reading_order": [
+    "Phone use and sleep quality",
+    "Bedtime activities",
+    "Sleep duration estimates",
+    "Daytime sleepiness"
+  ],
+  "original_formula_icons_preserved_at_original_size": 3,
+  "interaction_method_named_explicitly": true,
+  "unrelated_text_and_geometry_unchanged": true,
   "method_text_frame_overlaps": [],
   "header_icon_clearances": [
     {
-      "card": "Sleep duration estimates",
-      "icon_to_body_gap_mm": 3.4
+      "card": "Phone use and sleep quality",
+      "icon_to_body_gap_mm": 4.1
     },
     {
       "card": "Bedtime activities",
       "icon_to_body_gap_mm": 2.4
     },
     {
-      "card": "Phone use and sleep quality",
-      "icon_to_body_gap_mm": 4.1
+      "card": "Sleep duration estimates",
+      "icon_to_body_gap_mm": 2.1
     },
     {
       "card": "Daytime sleepiness",

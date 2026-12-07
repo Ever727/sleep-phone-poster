@@ -1,369 +1,462 @@
 {
-  "version": "v32 Restore v30 diagrams and clarify only short labels",
-  "files": {
-    ".gitignore": {
+  "version": "v33",
+  "title": "Bedtime Smartphone Use and Sleep Quality",
+  "file_count": 92,
+  "files": [
+    {
+      "path": ".gitignore",
       "size_bytes": 165,
       "sha256": "d5fa5aa477ce4f4228816424e5470257130e6f49add8c8a0dcbbd709b1fb3d2f"
     },
-    "README.md": {
-      "size_bytes": 12790,
-      "sha256": "eb15af2dddb7c70df1350b6150bc9ce7a9dd9171043c405c912c8ccd8648257b"
+    {
+      "path": "README.md",
+      "size_bytes": 12926,
+      "sha256": "a5ede45a2bf89c7fae15606231ad70cba14cdaa0732b85930215f5af6d2104d6"
     },
-    "assets/Methods_Sleep_Formula.pdf": {
+    {
+      "path": "assets/Methods_Sleep_Formula.pdf",
       "size_bytes": 9545,
       "sha256": "8452c8a3fa93f8b22762377b15290e217a17ff1720048e04f01951bcc7fb05b2"
     },
-    "assets/Methods_Sleep_Formula.svg": {
+    {
+      "path": "assets/Methods_Sleep_Formula.svg",
       "size_bytes": 25911,
       "sha256": "25cbcfa14ce6912682ee2fcad3e6de2edb40bc55618d1c5025bb6eccc6511ecd"
     },
-    "assets/logo_provenance.json": {
+    {
+      "path": "assets/logo_provenance.json",
       "size_bytes": 821,
       "sha256": "621f4b72d5df3cd84976f37b73780387490e3522b22e4bcc9f98677d1d87d545"
     },
-    "assets/template_background_original.png": {
+    {
+      "path": "assets/template_background_original.png",
       "size_bytes": 1559743,
       "sha256": "e10a36cc0d89279c341a2c5220452b23345015fd9595c76d301484e6233e11e8"
     },
-    "assets/template_decorations_lossless.pdf": {
+    {
+      "path": "assets/template_decorations_lossless.pdf",
       "size_bytes": 1920762,
-      "sha256": "53980ef28015dcbf3b81d8fc9dc05db63d10631bb8df2ff9760ad989da7aae55"
+      "sha256": "6f10e9cec836f8e485231d5df202b55ca0e0180516d730f19a4851f5868d46d9"
     },
-    "assets/tsinghua_official_logo_source_excerpt.pdf": {
+    {
+      "path": "assets/tsinghua_official_logo_source_excerpt.pdf",
       "size_bytes": 172767,
       "sha256": "e563ae0817e3b52cff7357d5e7cda659906805d9eea2bd5bb127761ee72db0d2"
     },
-    "assets/tsinghua_official_transparent.png": {
+    {
+      "path": "assets/tsinghua_official_transparent.png",
       "size_bytes": 368236,
       "sha256": "28a724f3ead740d24aa1a3e41b157f674ed68d30861a02c876bde1fbe874eb08"
     },
-    "assets/tsinghua_official_transparent.svg": {
+    {
+      "path": "assets/tsinghua_official_transparent.svg",
       "size_bytes": 427128,
       "sha256": "357a33cfe24720fa59c5283d7f075b2d79ae9091f55ba228531f9c960288fc4c"
     },
-    "assets/whale_girl_analysis.png": {
+    {
+      "path": "assets/whale_girl_analysis.png",
       "size_bytes": 1432801,
       "sha256": "f1fdd878b2cfb14a673915c7c3089d2963e4d5618080535d8a15077374f8b146"
     },
-    "assets/whale_girl_data.png": {
+    {
+      "path": "assets/whale_girl_data.png",
       "size_bytes": 1714882,
       "sha256": "f7d43748c863aedfb6a394ac5fae7806b9ff98ef1115393c52d3cdee51e34da1"
     },
-    "assets/whale_girl_insight.png": {
+    {
+      "path": "assets/whale_girl_insight.png",
       "size_bytes": 1540790,
       "sha256": "7f6461ba99f27b6aa96ef0db706e0314cdf845d195fc656c914b8e920b3116fb"
     },
-    "assets/whale_girl_phone.png": {
+    {
+      "path": "assets/whale_girl_phone.png",
       "size_bytes": 1617220,
       "sha256": "1388facc18b55ffeeabb32c0e47ba1492ef747aa7cba3a8be17c4e7e8533a465"
     },
-    "assets/whale_girl_questionnaire.png": {
+    {
+      "path": "assets/whale_girl_questionnaire.png",
       "size_bytes": 1581181,
       "sha256": "0068cd3516e79c9b212bb766f9665a78e948aa6bf18008a9b226253dc5852ced"
     },
-    "assets/whale_girl_reader.png": {
+    {
+      "path": "assets/whale_girl_reader.png",
       "size_bytes": 1550034,
       "sha256": "817121d64fe82b862ce43322d33857a2cebb3cb04182896405d2dd638a2b2631"
     },
-    "assets/whale_girl_sleep.png": {
+    {
+      "path": "assets/whale_girl_sleep.png",
       "size_bytes": 1687349,
       "sha256": "92141ad87e10234b474073a0f068de7c2fba311bbcff583474b106b385458b53"
     },
-    "code/build_poster.py": {
-      "size_bytes": 35159,
-      "sha256": "4808150a789e4c2f28f54174499df157227dfa9830a9008683c54497661b9885"
+    {
+      "path": "code/build_poster.py",
+      "size_bytes": 35501,
+      "sha256": "ba21a4e36762f35cc55f02e8c5997e0679b23cc671de4faea99983ea89964804"
     },
-    "code/cartoon_icons.py": {
+    {
+      "path": "code/cartoon_icons.py",
       "size_bytes": 5217,
       "sha256": "7d4bf2e5b8cbf19bd594c7e0b8afbbd058e3b7da31d846d8afabc00939253a32"
     },
-    "code/draw_figure4.py": {
+    {
+      "path": "code/draw_figure4.py",
       "size_bytes": 9709,
       "sha256": "87c304739acdd1bcf880c1ea6780496193a2486db290ec2ff459b4e249292140"
     },
-    "code/draw_figures_1_2_3.py": {
+    {
+      "path": "code/draw_figures_1_2_3.py",
       "size_bytes": 11690,
       "sha256": "8511b00548fd6d874959898d9eecfcb2bd6354cd5ba8341d5a70a368e06433b9"
     },
-    "code/export_poster.py": {
+    {
+      "path": "code/export_poster.py",
       "size_bytes": 2442,
       "sha256": "5ba04a9b49eff1a94b92ea0b28c3ccd52f1f3f5cd9198ea3eebd36323c09888e"
     },
-    "code/native_utils.py": {
+    {
+      "path": "code/native_utils.py",
       "size_bytes": 8601,
       "sha256": "5e2f4e0eda4798172818a1b375841d1bf1aa477c8708ea56fd624c33e70236b9"
     },
-    "code/palette.json": {
+    {
+      "path": "code/palette.json",
       "size_bytes": 204,
       "sha256": "38a9823a1283d2523ec9af8e47e9a57758b50a2092a7a5c85a2f8edecf4c64c5"
     },
-    "code/recompute_statistics.py": {
+    {
+      "path": "code/recompute_statistics.py",
       "size_bytes": 12145,
       "sha256": "546e0b9ebbec0c74f22515cc00b6b82f3dad977a318cd9c9f18aefe0c3483309"
     },
-    "code/render_methods_formula.py": {
+    {
+      "path": "code/render_methods_formula.py",
       "size_bytes": 2344,
       "sha256": "805d7f26c6c429b9c7d37536a0ad73cdf6a749631b3c9cdfd5e509d0f6cdc115"
     },
-    "delivery/Discussion_Insight_Detail.png": {
+    {
+      "path": "delivery/Discussion_Insight_Detail.png",
       "size_bytes": 749054,
       "sha256": "cf192b2251ec03493da55db4b17db1bc6ba1cf95715bbc3ecdc69cf252dc4583"
     },
-    "delivery/Footer_Detail.png": {
+    {
+      "path": "delivery/Footer_Detail.png",
       "size_bytes": 123999,
       "sha256": "05594de666e193bfe7dfd15237cd898a2763841dca515d28a10737d9fbf12a52"
     },
-    "delivery/Insight_Detail.png": {
+    {
+      "path": "delivery/Insight_Detail.png",
       "size_bytes": 694574,
       "sha256": "c478469a3e325a0a48d515fccc73e1e37350d98798be8a344211e9e2c56a1479"
     },
-    "delivery/Methods_Detail.png": {
-      "size_bytes": 709291,
-      "sha256": "54b51d6d1c431fdb35573ed40a188ffe6590362b2b09e62a4cadf294b42a0f70"
+    {
+      "path": "delivery/Methods_Detail.png",
+      "size_bytes": 721007,
+      "sha256": "4db8188823721d317d30ff161dfe1201710c4abd2928fbcd3dc5830322fbfff8"
     },
-    "delivery/Sleep_Poster_Preview.png": {
-      "size_bytes": 1894843,
-      "sha256": "29326113f6c120d7714d6c0ccdccb879310745e58cc00d55b4aeef318ecc9452"
+    {
+      "path": "delivery/Sleep_Poster_Preview.png",
+      "size_bytes": 1897252,
+      "sha256": "c46070e8fac02316f8858a259043d5bb6d047ba41a08befb040d3476cf703f04"
     },
-    "delivery/Sleep_Poster_Print.pdf": {
-      "size_bytes": 12041119,
-      "sha256": "184f5420ed45fbbbf029ae7efb84c98cbf01a99e6def1ede9c241fd1f5946451"
+    {
+      "path": "delivery/Sleep_Poster_Print.pdf",
+      "size_bytes": 12041495,
+      "sha256": "bc09273c15123cfef3c43fd212f121e06abca95031eab2d81c0b879d3e4bda7a"
     },
-    "exports/Sleep_Poster_Editable.pptx": {
-      "size_bytes": 20046943,
-      "sha256": "fffc1e9db940d1ee8ecfe0a995bf6fc662ced8d1f2d9f1a2e68b926ba655e732"
+    {
+      "path": "exports/Sleep_Poster_Editable.pptx",
+      "size_bytes": 20046914,
+      "sha256": "b6bdb7229b4c8cb258f59f3791d59bdbb7001023a565aea54fe8426b1100722b"
     },
-    "figures/Figure_1_Time_Budget_preview.png": {
+    {
+      "path": "figures/Figure_1_Time_Budget_preview.png",
       "size_bytes": 40698,
       "sha256": "f0ebe0776f35caf2963e851a7a98490f03d6d0a5b498e77b2e1a9d46353ca4ab"
     },
-    "figures/Figure_1_Time_Budget_transparent.pdf": {
+    {
+      "path": "figures/Figure_1_Time_Budget_transparent.pdf",
       "size_bytes": 23284,
       "sha256": "0f52c8e90668e0047568349b5c5a3014b4bc71bfb8ff06fe348eaefe0df6272e"
     },
-    "figures/Figure_1_Time_Budget_transparent.png": {
+    {
+      "path": "figures/Figure_1_Time_Budget_transparent.png",
       "size_bytes": 127847,
       "sha256": "8a97837e30eb5719769112f1aa76e8dc9d7c6d606b807573659f4563bda07232"
     },
-    "figures/Figure_1_Time_Budget_transparent.svg": {
+    {
+      "path": "figures/Figure_1_Time_Budget_transparent.svg",
       "size_bytes": 19829,
       "sha256": "a52e54a6e150ea079c90503b7cc259398d378a04d72d90bc040ae1d352e62cc2"
     },
-    "figures/Figure_2_Activities_preview.png": {
+    {
+      "path": "figures/Figure_2_Activities_preview.png",
       "size_bytes": 76915,
       "sha256": "812312d6e3c6c8ada100b8f33c1449da24acd24b3ffe694f4cd10c73b34c5e24"
     },
-    "figures/Figure_2_Activities_transparent.pdf": {
+    {
+      "path": "figures/Figure_2_Activities_transparent.pdf",
       "size_bytes": 31926,
       "sha256": "521268812232206393034db2a58604dd983b917b01e03048c4761614dd2b4b1e"
     },
-    "figures/Figure_2_Activities_transparent.png": {
+    {
+      "path": "figures/Figure_2_Activities_transparent.png",
       "size_bytes": 256747,
       "sha256": "7d875842532369c0572ff36f2fde13fe552c3b82177c02cbd166057328bb5602"
     },
-    "figures/Figure_2_Activities_transparent.svg": {
+    {
+      "path": "figures/Figure_2_Activities_transparent.svg",
       "size_bytes": 61202,
       "sha256": "05ad82cc57582e5d82fc0bf3fd8aa75fbcb63d0f1b4998aac2d7ab8fb0dd6b34"
     },
-    "figures/Figure_3_Correlation_Heatmap_preview.png": {
+    {
+      "path": "figures/Figure_3_Correlation_Heatmap_preview.png",
       "size_bytes": 59250,
       "sha256": "ce497ed521acf6559dd40dc88bc30432b0c517dda5d78f199a70ce57e644ac67"
     },
-    "figures/Figure_3_Correlation_Heatmap_transparent.pdf": {
+    {
+      "path": "figures/Figure_3_Correlation_Heatmap_transparent.pdf",
       "size_bytes": 52731,
       "sha256": "d255383cfed854e3cb18a12f6da67afbc72de9c36c4cb5a85bf69a1be9399b19"
     },
-    "figures/Figure_3_Correlation_Heatmap_transparent.png": {
+    {
+      "path": "figures/Figure_3_Correlation_Heatmap_transparent.png",
       "size_bytes": 197532,
       "sha256": "35d2eaf64f42ae37b104580f07300af18de10f8a3b9f5ff05fa98da8a4d98c6e"
     },
-    "figures/Figure_3_Correlation_Heatmap_transparent.svg": {
+    {
+      "path": "figures/Figure_3_Correlation_Heatmap_transparent.svg",
       "size_bytes": 60866,
       "sha256": "93467b306a7c7c7a5754fbeefba5b44d082aae06a8348064bba371ec1963a34d"
     },
-    "figures/Figure_4_Focused_Scatter_preview.png": {
+    {
+      "path": "figures/Figure_4_Focused_Scatter_preview.png",
       "size_bytes": 75902,
       "sha256": "6e368f33c0bd166b4581618479f885114674056b9d9b2a8aaca4e43526f9e335"
     },
-    "figures/Figure_4_Focused_Scatter_transparent.pdf": {
+    {
+      "path": "figures/Figure_4_Focused_Scatter_transparent.pdf",
       "size_bytes": 50924,
       "sha256": "b57625418479cfd641dfb9c3bd35184db1250c6462a5c0c26ca75175dcc8da04"
     },
-    "figures/Figure_4_Focused_Scatter_transparent.png": {
+    {
+      "path": "figures/Figure_4_Focused_Scatter_transparent.png",
       "size_bytes": 265062,
       "sha256": "bd24a3231a9eddb4d0e00d7f37ded1ebd6450a016e8cb35d45c23145fb03cbfd"
     },
-    "figures/Figure_4_Focused_Scatter_transparent.svg": {
+    {
+      "path": "figures/Figure_4_Focused_Scatter_transparent.svg",
       "size_bytes": 52321,
       "sha256": "ff3ea77d38575e4432d21b73d58c9d092c51adc8dbb53f763b3dfa3c1d7c1645"
     },
-    "inputs/Question_19_Coding.txt": {
+    {
+      "path": "inputs/Question_19_Coding.txt",
       "size_bytes": 232,
       "sha256": "5583423f74de417d20759b4f96a492a1305d50eda83e4b372caa5384c926406a"
     },
-    "inputs/Questionnaire_Definitions.txt": {
+    {
+      "path": "inputs/Questionnaire_Definitions.txt",
       "size_bytes": 2237,
       "sha256": "74e45ce099adeb440d077c351e4ad2f8f16dd49b60d9cdfeefac915581619af0"
     },
-    "inputs/activity_display_values.csv": {
+    {
+      "path": "inputs/activity_display_values.csv",
       "size_bytes": 12448,
       "sha256": "4b510093acbcb158c465822592d25a466d444dcea97229211b3d0df51b218a6c"
     },
-    "inputs/activity_group_descriptives.csv": {
+    {
+      "path": "inputs/activity_group_descriptives.csv",
       "size_bytes": 706,
       "sha256": "4a460a33a2f8d8bb0f6791d8fc53e2ec18fd2c97c28a29f7a755277eac332eca"
     },
-    "inputs/activity_statistics.csv": {
+    {
+      "path": "inputs/activity_statistics.csv",
       "size_bytes": 3451,
       "sha256": "c3263d3e721afbff1acea1457456f3e6fb8e5cb9f1dce28d02e1bb91e7e78aa0"
     },
-    "inputs/own62.csv": {
+    {
+      "path": "inputs/own62.csv",
       "size_bytes": 8614,
       "sha256": "d521cd3f77840e486a42b18e8d314f6421599d0c56a9e6ee2f3b95d9073d88ed"
     },
-    "inputs/own_results_frozen.csv": {
+    {
+      "path": "inputs/own_results_frozen.csv",
       "size_bytes": 24429,
       "sha256": "8f0a7b7bcf263c195389813d5d3978de6050ea9113af48f31c5056b2aac86aa6"
     },
-    "inputs/reference_scatter_values.csv": {
+    {
+      "path": "inputs/reference_scatter_values.csv",
       "size_bytes": 2543,
       "sha256": "369bf5b9d8822a2e027d2540f5bd7274f82bcadae43371e1165ad6baad0e2d9b"
     },
-    "latex/Methods_Sleep_Formula.tex": {
+    {
+      "path": "latex/Methods_Sleep_Formula.tex",
       "size_bytes": 393,
       "sha256": "3eaa7c0075bc1f8d82b0b63434460e69aea34e28d9446563dbf07809007ecb66"
     },
-    "latex/poster.tex": {
-      "size_bytes": 67885,
-      "sha256": "162b3d172818332d8e25130a243d0fb78524f8e900c66d5c9ea117878b171a8c"
+    {
+      "path": "latex/poster.tex",
+      "size_bytes": 67927,
+      "sha256": "343c15f5647eda9bc89ac99c8357ce4d2c7efdeae1f6b8a22d6ebeb3de87c91e"
     },
-    "notes/Design_and_Sources.txt": {
-      "size_bytes": 9077,
-      "sha256": "90f16259e92e9d7080c164591ec597b71ef33a3f9cf33a831f861e032869b09b"
+    {
+      "path": "notes/Design_and_Sources.txt",
+      "size_bytes": 9173,
+      "sha256": "67f7769149daec309f83ff1b8c444ea70a49f9bf4fb2ac8fe0e693d6d64cda66"
     },
-    "notes/Illustration_Provenance.txt": {
+    {
+      "path": "notes/Illustration_Provenance.txt",
       "size_bytes": 4096,
       "sha256": "3b7521ca1cdeb40bd9a87cd1793f09f86c894a47a1176e65af4893c2d1f351be"
     },
-    "notes/Insight_Illustration_Provenance.json": {
+    {
+      "path": "notes/Insight_Illustration_Provenance.json",
       "size_bytes": 1667,
       "sha256": "694738ac5ab1cfbb960b517264533fa4c2c160c3367cf30757e67ac294c05fb6"
     },
-    "notes/New_Illustration_Provenance.json": {
+    {
+      "path": "notes/New_Illustration_Provenance.json",
       "size_bytes": 5945,
       "sha256": "dc21c54f2abf4ecc2cf6a7fd5e3ec41516990de12cccfaf54ec4d66b32cc6930"
     },
-    "notes/References.txt": {
+    {
+      "path": "notes/References.txt",
       "size_bytes": 1767,
       "sha256": "ddbe85bf2e8c4fcdc4cd4cd5f6181ef43142eae081a9bcb575c8a21ac0ad9a53"
     },
-    "notes/中文汇报解读.txt": {
-      "size_bytes": 19882,
-      "sha256": "893e0e4e0406104668bc75784178ea81933f1d177ddba52d577589f8bc93c566"
+    {
+      "path": "notes/中文汇报解读.txt",
+      "size_bytes": 21278,
+      "sha256": "0a2fc1d845e0e060cb53d28cfecdc6836d74491585f1d354ba21572593b1e7fa"
     },
-    "requirements.txt": {
+    {
+      "path": "requirements.txt",
       "size_bytes": 129,
       "sha256": "86f86b6a492f588caf088febdf9cc24feefb953608e43502b39dc69482bb447a"
     },
-    "sources/Smartphone_Use_and_Sleep_Method.pdf": {
+    {
+      "path": "sources/Smartphone_Use_and_Sleep_Method.pdf",
       "size_bytes": 79737,
       "sha256": "1148bab72d9280fc9c98a495921b1e0989af748565b57450dd6c69912a324b55"
     },
-    "sources/Team_Member_Sleep_Poster_Revised.pptx": {
+    {
+      "path": "sources/Team_Member_Sleep_Poster_Revised.pptx",
       "size_bytes": 5074380,
       "sha256": "de9aad783a3e95d3f0ab60ea750378416ed5bd7ec6aaad86a1fd53f8eca9010f"
     },
-    "sources/sleep_phone_poster_editable (1).pptx": {
+    {
+      "path": "sources/sleep_phone_poster_editable (1).pptx",
       "size_bytes": 9195841,
       "sha256": "42c4d132e75ea64fa7f69a46e95f77242e17747d09971ff97f73b81902a0067a"
     },
-    "sources/sleep_phone_poster_editable.svg": {
+    {
+      "path": "sources/sleep_phone_poster_editable.svg",
       "size_bytes": 2118820,
       "sha256": "40a814ec9ac2423c69a7fe673d795767ef0cb22f2f9383da776789079282a055"
     },
-    "sources/sleep_phone_poster_preview.pdf": {
+    {
+      "path": "sources/sleep_phone_poster_preview.pdf",
       "size_bytes": 13110293,
       "sha256": "426b6eeb549efa5a7e7c04e4656675538f041006cc6194e78e63947165e6dffb"
     },
-    "tables/Figure_1_Statistics.csv": {
+    {
+      "path": "tables/Figure_1_Statistics.csv",
       "size_bytes": 1953,
       "sha256": "82c1a1cc3dbfc9c37e77a4a8f9a51f404f5eed1634e95baa8107af7af52421ca"
     },
-    "tables/Figure_1_Values.csv": {
+    {
+      "path": "tables/Figure_1_Values.csv",
       "size_bytes": 669,
       "sha256": "9b8b90f7de09762f673d3760e58ecb189b46b6c54199f3ce622c8d467c1dc636"
     },
-    "tables/Figure_2_Descriptives.csv": {
+    {
+      "path": "tables/Figure_2_Descriptives.csv",
       "size_bytes": 706,
       "sha256": "4a460a33a2f8d8bb0f6791d8fc53e2ec18fd2c97c28a29f7a755277eac332eca"
     },
-    "tables/Figure_2_Statistics.csv": {
+    {
+      "path": "tables/Figure_2_Statistics.csv",
       "size_bytes": 3451,
       "sha256": "c3263d3e721afbff1acea1457456f3e6fb8e5cb9f1dce28d02e1bb91e7e78aa0"
     },
-    "tables/Figure_2_Values.csv": {
+    {
+      "path": "tables/Figure_2_Values.csv",
       "size_bytes": 12509,
       "sha256": "4453d486c0d6bb6290c7a56e968b7cac325e0380ee769be23e7f3a3653319103"
     },
-    "tables/Figure_3_Heatmap_Statistics.csv": {
+    {
+      "path": "tables/Figure_3_Heatmap_Statistics.csv",
       "size_bytes": 4282,
       "sha256": "83e911de63c9d58c0c94408e4734183d945d961f492bafe5eb6326907ab0cc06"
     },
-    "tables/Figure_3_Interaction_Test.csv": {
+    {
+      "path": "tables/Figure_3_Interaction_Test.csv",
       "size_bytes": 403,
       "sha256": "261df9d075c757628e81a0ff7b6fbd51a075ed3ae58e0cf8efd93132a59fe62d"
     },
-    "tables/Figure_4_Observed_Values.csv": {
+    {
+      "path": "tables/Figure_4_Observed_Values.csv",
       "size_bytes": 5636,
       "sha256": "25fde46ee0240960ac0890d48c6ce912da831f6f749cfb0b5ed7b55c394b434e"
     },
-    "tables/Figure_4_Original_Associations.csv": {
+    {
+      "path": "tables/Figure_4_Original_Associations.csv",
       "size_bytes": 844,
       "sha256": "ba35f8616548be47dbb0086276e6f22ca48d914e614c994b1d9b46731a05a859"
     },
-    "tables/Figure_4_Proportions.csv": {
+    {
+      "path": "tables/Figure_4_Proportions.csv",
       "size_bytes": 324,
       "sha256": "af194cc1c5776dfe90a9db73f34ba4fceac42fed547a13274ad8e378a8af2e4e"
     },
-    "validation/background_source_audit.json": {
+    {
+      "path": "validation/background_source_audit.json",
       "size_bytes": 2323,
       "sha256": "d7f77e52ec8fcfd97ce705b119b04979a535a44a7cad57d203cab0ad0672c2ab"
     },
-    "validation/change_scope.json": {
-      "size_bytes": 2096,
-      "sha256": "066e11198286648b755cdab3a0d3604de0b9f3a6e6748391694a160ecff4bebf"
+    {
+      "path": "validation/change_scope.json",
+      "size_bytes": 2551,
+      "sha256": "9abc73745ea024a3d069b6f0272947530cb341785648961e44867c6f19ad6149"
     },
-    "validation/figure_4_checks.json": {
+    {
+      "path": "validation/figure_4_checks.json",
       "size_bytes": 776,
       "sha256": "69b53c93b3948175394f58b5ab012e0050a3c03b80ca20cd28f15c12a05ec46f"
     },
-    "validation/final_delivery_checks.json": {
-      "size_bytes": 9303,
-      "sha256": "cd63c0cd848134300bad11b648651d3a5c45f81f5f27885508c3c71a1afa0a2a"
+    {
+      "path": "validation/final_delivery_checks.json",
+      "size_bytes": 9828,
+      "sha256": "7a8a9021c430a1f9fecefd568afa2001bb17f50cb30c2cff575ed16e1228c15b"
     },
-    "validation/layout_geometry_check.json": {
+    {
+      "path": "validation/layout_geometry_check.json",
       "size_bytes": 759,
-      "sha256": "3f29d38e5bf6c596ecc29439bbbb83604a1ba538d0b791428034be1cda856800"
+      "sha256": "e95bb75a288c8ba2e67d75b5b75705c784fb57f5b72193be9b37631523e48361"
     },
-    "validation/methods_equation.json": {
+    {
+      "path": "validation/methods_equation.json",
       "size_bytes": 438,
       "sha256": "db1f5c9988fdba7634aaf86900b83f5a040a41c497b189bfe248f6615bf2c19a"
     },
-    "validation/native_editability.json": {
-      "size_bytes": 15293,
-      "sha256": "37c3706293c0f26fc44cbdebb9b1146802789b143f2fa33dd77708d82f34b35d"
+    {
+      "path": "validation/native_editability.json",
+      "size_bytes": 15390,
+      "sha256": "f85b33f9b723d7f11b977846556e3f3e36ce3c78167dbf7ba348a128f245de2f"
     },
-    "validation/package_integrity.json": {
+    {
+      "path": "validation/package_integrity.json",
       "size_bytes": 312,
       "sha256": "d7336f5179b16decf84b27f1d0c8687f43fc1e964b5eace1247fd966a68e7aee"
     },
-    "validation/recomputed/exact_reproduction.json": {
+    {
+      "path": "validation/recomputed/exact_reproduction.json",
       "size_bytes": 765,
       "sha256": "876111ee3f6d00ede1aa9a88d4565d3024ed340bb51ebc9af4dc8371d572603c"
     },
-    "validation/recomputed/survey_statistics.csv": {
+    {
+      "path": "validation/recomputed/survey_statistics.csv",
       "size_bytes": 18072,
       "sha256": "58fbf34d053bf62bb79d3bb8e69061f9152b6e2caa891311610d6f6c79996887"
     }
-  }
+  ]
 }

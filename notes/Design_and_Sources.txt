@@ -1,8 +1,8 @@
-DESIGN AND SOURCE RECORD — RESTORED DIAGRAMS AND LOCAL LABEL CLARIFICATIONS, 2026-12-07
+DESIGN AND SOURCE RECORD — CORE QUESTION FIRST AND EXPLICIT METHODS, 2026-12-07
 
 Canvas and identity
 900 × 1200 mm (3:4), verified from the original supplied PPTX.
-Title: Smartphone Use Before Bedtime and Sleep Quality
+Title: Bedtime Smartphone Use and Sleep Quality
 Authors: Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi
 Affiliation: Tsinghua University
 The contact email is centered below the school. Course project is removed.
@@ -19,7 +19,7 @@ Times New Roman for poster title, section headings and prose; Arial for
 scientific plots. Title 80 pt; authors 44 pt; school 40 pt; contact email 32 pt;
 section headings 44 pt; body 30–31 pt; continuous captions 28 pt with bold topic
 leads; Methods questionnaire heading 34 pt; analysis headings 27 pt; diagram
-labels 21.5–23 pt; common bottom method labels 22 pt; LaTeX vector formula 100 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
+labels 21.5–23 pt; common bottom method labels 22 pt; LaTeX vector formula 90 mm wide; questionnaire icon labels 22.5 pt; BH-FDR note 20 pt. The former Methods footer is removed.
 References are 16 pt in three full-width lines, with no References heading.
 Main prose is regular weight in #243B50; headings use #203B5D or #355C7D.
 The four figures retain their unified blue, neutral and muted tan palette.
@@ -32,23 +32,26 @@ four colored rounded sections inside the latter. One bold right arrow connects
 the questionnaire to the analysis topics. The original outer module is preserved.
 The 15 cartoon pictograms, prose labels, cards and connectors are native
 editable shapes. The LaTeX equation is grouped vector outlines in PowerPoint,
-with an editable LaTeX source; the print PDF retains its original vector PDF. The four topics cover sleep-duration estimates, bedtime
-activities, phone use and sleep quality, and daytime sleepiness.
-The first section retains the v30 equation D = S_reported - (T - L - P),
-including its underbrace and the three original bed, clock and phone icons.
-Two-line keys define T as Time in bed, L as Time to fall asleep and P as Phone
-time in bed. Icons retain their original size, moving 2.8 mm upward to make room.
-The formula retains its exact v30 vector assets and width, moving 1 mm upward.
-Upper analysis cards are 154 by 72 mm; lower cards are 154 by 67 mm. Method
-labels share a centered 22 pt, 8.5 mm high slot starting 10 mm above each card
-bottom. The Questionnaire frame remains 133 by 126 mm, with eight 28-mm icon
-backgrounds and a shared 20 pt BH-FDR footnote below it.
-The activity lists, checkboxes and Selected / Not selected groups are restored
-from v30. Only the sentence beneath them changes to “Compare total in-bed phone
-time by activity”, specifying the measured outcome and activity comparison.
-The third restores the v30 overall / undergraduate / master / doctor diagram.
-Its method line now reads “Spearman correlation”. Supplementary interaction
-analysis remains in the Results caption and full methods/speaker notes.
+with an editable LaTeX source; the print PDF retains its original vector PDF.
+The reading order is phone use and sleep quality, bedtime activities, sleep-duration
+estimates, and daytime sleepiness. This matches Results and Discussion.
+Questionnaire explicitly reports n = 62, verified from 62 unique respondent IDs.
+The first card retains the overall / undergraduate / master / doctor branches.
+Its method lines read “Spearman: phone time and sleep quality” and “Interaction
+test by study stage”, naming two distinct analyses. The latter is the existing
+adjusted joint Wald test; no statistical analysis is added or changed.
+The activity lists, checkboxes and Selected / Not selected groups are unchanged.
+“Compare total in-bed phone time by activity” identifies the outcome, which is
+not the duration of the individual activity.
+The sleep-estimate card retains D = S_reported - (T - L - P), the underbrace,
+and all three original bed, clock and phone icons. T means Time in bed, L means
+Time to fall asleep and P means Phone time in bed. The vector asset is unchanged;
+it is displayed at 90 mm wide to fit the shorter lower card. The original-size
+cartoon keys and text remain, with internal spacing adjusted to the new location.
+Upper analysis cards remain 154 by 72 mm and lower cards 154 by 67 mm. All
+method labels are 22 pt and have 1.5 mm bottom padding; the first has two lines.
+The Questionnaire frame remains 133 by 126 mm, with eight 28-mm icon backgrounds
+and a shared 20 pt BH-FDR footnote below it.
 The fourth retains both sleep criteria and its original connector. Its right-hand
 box keeps the requested simpler phrase “Sleepy at least once a week”. The
 proportion and pointwise Wilson 95% confidence interval are unchanged.
@@ -125,11 +128,10 @@ The user explicitly confirmed making Ever727/sleep-phone-poster public and
 authorized uploading the complete materials. Repository visibility is preserved.
 
 Revision scope
-v32 uses v30 as the visual baseline, reversing the v31 diagram redesign. All
-original formula assets, 15 cartoon pictograms, activity controls and stage
-branches are restored. The only visible wording changes from v30 are the three
-time keys, the activity-comparison sentence, the third statistical-method label
-and the simpler weekly-sleepiness phrase. Small internal spacing changes fit the
-two-line keys while keeping all four method labels aligned. The existing dashed
-insets, module sizes, seven characters, four scientific figures, numbers, Results
-captions, Discussion, Key Insight and original artwork are unchanged.
+v33 updates the title, states the Questionnaire sample size and the Spearman
+variable pair, and names the distinct interaction method. The two left Methods
+cards and Results figure-caption units exchange positions to lead with the core
+phone–sleep question. Discussion already starts with this topic and is retained
+verbatim. All data, statistics and independent figure assets remain byte-identical
+to v32. The formula assets, icon sizes, module sizes, seven characters and all
+other approved text remain. Formula display spacing adapts to the lower card.

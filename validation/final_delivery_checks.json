@@ -1,5 +1,5 @@
 {
-  "version": "v32 Restore v30 diagrams and clarify only short labels",
+  "version": "v33 Core phone\u2013sleep question first, revised title and explicit Methods labels",
   "change_scope": {
     "inputs_byte_identical": 8,
     "tables_byte_identical": 10,
@@ -11,33 +11,46 @@
     "v30_symbolic_formula_assets_restored": true,
     "formula_equivalence_verified_rows": 62,
     "results_captions_preserved": true,
-    "changed_visible_text_items_from_v30": [
+    "sample_size_verified": 62,
+    "changed_visible_text_items_from_v32": [
+      "Title",
+      "Method step Questionnaire",
+      "Method analysis heading Phone use and sleep quality",
+      "Method analysis heading Sleep duration estimates",
       "Method formula label T",
       "Method formula label L",
       "Method formula label P",
-      "Method activity comparison",
-      "Method sleepiness count",
-      "Method statistic Sleep duration estimates",
-      "Method statistic Bedtime activities",
+      "Method association group overall",
+      "Method association group undergraduate",
+      "Method association group master",
+      "Method association group doctor",
       "Method statistic Phone use and sleep quality",
-      "Method statistic Daytime sleepiness"
+      "Method statistic Sleep duration estimates",
+      "Figure caption Time-budget mismatch",
+      "Figure caption Phone use and sleep quality"
     ],
-    "v30_diagram_structure_restored": true,
-    "original_formula_icons_restored_at_original_size": 3,
-    "interaction_retained_in_notes": true,
+    "reading_order": [
+      "Phone use and sleep quality",
+      "Bedtime activities",
+      "Sleep duration estimates",
+      "Daytime sleepiness"
+    ],
+    "original_formula_icons_preserved_at_original_size": 3,
+    "interaction_method_named_explicitly": true,
+    "unrelated_text_and_geometry_unchanged": true,
     "method_text_frame_overlaps": [],
     "header_icon_clearances": [
       {
-        "card": "Sleep duration estimates",
-        "icon_to_body_gap_mm": 3.4
+        "card": "Phone use and sleep quality",
+        "icon_to_body_gap_mm": 4.1
       },
       {
         "card": "Bedtime activities",
         "icon_to_body_gap_mm": 2.4
       },
       {
-        "card": "Phone use and sleep quality",
-        "icon_to_body_gap_mm": 4.1
+        "card": "Sleep duration estimates",
+        "icon_to_body_gap_mm": 2.1
       },
       {
         "card": "Daytime sleepiness",
@@ -151,7 +164,7 @@
     "proportion_uncertainty": "Wilson 95% CI",
     "multiple_testing": "BH-FDR",
     "aligned_method_label_size_pt": 22,
-    "method_label_offsets_from_card_bottom_mm": 10,
+    "method_label_bottom_padding_mm": 1.5,
     "card_sizes_mm": [
       [
         154,
@@ -181,8 +194,10 @@
     "sleepiness_criteria_use_words": true,
     "motivation_wording_unchanged": true,
     "contact": "cy-huang22@mails.tsinghua.edu.cn",
-    "results_captions_unchanged": true,
-    "original_title_unchanged": true,
+    "results_caption_wording_unchanged": true,
+    "title_updated": true,
+    "core_question_first": true,
+    "questionnaire_n": 62,
     "methods_mascot_heights_mm": {
       "presenter_lower_left": 60,
       "questionnaire_lower_middle": 56,
@@ -221,7 +236,7 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 46
+    "methods_prose_spans_checked": 47
   },
   "native_render": {
     "canvas_mm": [
@@ -265,7 +280,7 @@
     ],
     "lossless_original_background": true,
     "methods_prose_glyph_overlaps": [],
-    "methods_prose_spans_checked": 46
+    "methods_prose_spans_checked": 47
   },
   "package_integrity": {
     "chart_count": 0,
@@ -282,7 +297,7 @@
     "findings": [],
     "font_policy": {
       "chart_workbook_text_uses": {},
-      "checked_text_script_count": 192,
+      "checked_text_script_count": 193,
       "native_font_rendering_verified": false,
       "observed_font_families": [
         "Arial",
@@ -290,7 +305,7 @@
       ],
       "observed_font_use_counts": {
         "Arial": 80,
-        "Times New Roman": 112
+        "Times New Roman": 113
       },
       "passed": true,
       "performed": true,
@@ -314,5 +329,5 @@
     "warning_count": 0,
     "warnings": []
   },
-  "visual_review": "Inspected the final full print poster and enlarged Methods in both print and native renders. The v30 symbolic formula and three same-size cartoon keys are restored. Two-line definitions, original activity controls, revised activity sentence and original study-stage branches fit without overlap. All four figures and other poster content remain unchanged."
+  "visual_review": "Passed: full poster and Methods detail inspected in LaTeX print rendering and the LibreOffice rendering of the native editable PPTX. Correct title, n = 62, explicit Spearman variables and the shared phone\u2013sleep-first reading order; formula retained; no clipping, overlapping prose or character/text collisions observed."
 }

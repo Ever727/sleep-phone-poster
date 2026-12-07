@@ -68,7 +68,7 @@
   "font_basis": "User-supplied academic poster reference: serif prose with sans-serif scientific plots",
   "optional_illustration": "Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge",
   "methods_cartoon_icons": "15 native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams",
-  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical 10 mm bottom offsets",
+  "methods_grouping": "Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding",
   "methods_mascot_placement": "Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)",
   "insight_mascot_change": "Preserved v24 placement and size",
   "motivation_font_size_pt": 36,
@@ -85,7 +85,7 @@
     {
       "name": "Title",
       "size_pt": 80.0,
-      "max_width_mm": 616.1678402777777,
+      "max_width_mm": 529.1948888888888,
       "box_width_mm": 750,
       "height_mm": 33.60888888888889
     },
@@ -155,7 +155,7 @@
     {
       "name": "Method step Questionnaire",
       "size_pt": 34.0,
-      "max_width_mm": 72.63498211805555,
+      "max_width_mm": 115.11930434027778,
       "box_width_mm": 121,
       "height_mm": 15.433777777777777
     },
@@ -223,9 +223,9 @@
       "height_mm": 9
     },
     {
-      "name": "Method analysis heading Sleep duration estimates",
+      "name": "Method analysis heading Phone use and sleep quality",
       "size_pt": 27.0,
-      "max_width_mm": 99.47909999999999,
+      "max_width_mm": 112.2045,
       "box_width_mm": 124,
       "height_mm": 13
     },
@@ -237,9 +237,9 @@
       "height_mm": 13
     },
     {
-      "name": "Method analysis heading Phone use and sleep quality",
+      "name": "Method analysis heading Sleep duration estimates",
       "size_pt": 27.0,
-      "max_width_mm": 112.2045,
+      "max_width_mm": 99.47909999999999,
       "box_width_mm": 124,
       "height_mm": 13
     },
@@ -356,11 +356,11 @@
       "height_mm": 36
     },
     {
-      "name": "Method statistic Sleep duration estimates",
+      "name": "Method statistic Phone use and sleep quality",
       "size_pt": 22.0,
-      "max_width_mm": 132.7981894097222,
+      "max_width_mm": 133.46006666666665,
       "box_width_mm": 142,
-      "height_mm": 8.5
+      "height_mm": 17.5
     },
     {
       "name": "Method statistic Bedtime activities",
@@ -370,9 +370,9 @@
       "height_mm": 8.5
     },
     {
-      "name": "Method statistic Phone use and sleep quality",
+      "name": "Method statistic Sleep duration estimates",
       "size_pt": 22.0,
-      "max_width_mm": 72.6418171875,
+      "max_width_mm": 132.7981894097222,
       "box_width_mm": 142,
       "height_mm": 8.5
     },
@@ -537,7 +537,7 @@
     133,
     126
   ],
-  "spacing_revision": "Restore v30 diagram structure, symbolic formula and all three original formula icons; clarify short time labels and activity comparison with minimal internal spacing changes",
+  "spacing_revision": "Swap the two left Methods cards and Results units to lead with phone\u2013sleep associations; retain all formula symbols and icons, fit the formula at 90 mm in its lower card, state Spearman variables and interaction, and add Questionnaire (n = 62)",
   "study_stage_labels": [
     "overall",
     "undergraduate",

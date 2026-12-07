@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 for name in ['analysis','validation','build','exports','latex','delivery','assets']:
     (ROOT/name).mkdir(exist_ok=True,parents=True)
 SRC=ROOT/'sources/sleep_phone_poster_editable (1).pptx'
-TITLE='Smartphone Use Before Bedtime and Sleep Quality'
+TITLE='Bedtime Smartphone Use and Sleep Quality'
 AUTHORS='Huang Chenyu, Qin Tieying, Luo Shichen, Cai Zixi'
 BLUE='#355C7D';NAVY='#203B5D';INK='#243B50';LIGHT='#F4F8FC';LINE='#91ADC4'
 BODY_FONT='Times New Roman'
@@ -116,7 +116,7 @@ bullets('Motivation body',[
 for x,w,h,title in [(374,133,126,'Questionnaire'),(527,333,152,'Research dimensions')]:
     geom('Method stage frame '+title,'roundRect',x,208,w,h,
          None,BLUE,1.05,dash='dash',radius=11)
-item('Method step Questionnaire','Questionnaire',380,213,121,34,True,NAVY,'ctr',manual=True)
+item('Method step Questionnaire','Questionnaire (n = 62)',380,213,121,34,True,NAVY,'ctr',manual=True)
 arrow_path=[('M',0,30),('L',58,30),('L',58,0),('L',100,50),
             ('L',58,100),('L',58,70),('L',0,70),('Z',)]
 geom('Methods workflow arrow 1','path',510,274,14,13,BLUE,None,0,path=arrow_path)
@@ -139,25 +139,25 @@ for cx,cy,kind,label,background in [
 # A shared footnote explains the q values without taking a banner-sized row.
 item('Method multiple testing','Multiple-testing correction: BH-FDR [3]',379.5,340,122,20,False,BLUE,'ctr',manual=True,h=9,vcenter=True)
 panels=[
- (535,212,154,72,'Sleep duration estimates','clock','#E8F1FB','#6C91B8'),
+ (535,212,154,72,'Phone use and sleep quality','context','#F7EDE1','#BD986B'),
  (697,212,154,72,'Bedtime activities','activity','#E5F3EE','#6D9F8F'),
- (535,289,154,67,'Phone use and sleep quality','context','#F7EDE1','#BD986B'),
+ (535,289,154,67,'Sleep duration estimates','clock','#E8F1FB','#6C91B8'),
  (697,289,154,67,'Daytime sleepiness','sleepiness','#EEE9F6','#9A87B6')]
 for x,y,w,h,title,kind,fc,sc in panels:
     geom('Method analysis panel '+title,'roundRect',x,y,w,h,fc,sc,.45,.93,radius=6)
-    cartoon('analysis '+title,kind,x+11,y+9,.70)
+    cartoon('analysis '+title,kind,x+11,y+(7.8 if title=='Sleep duration estimates' else 9),.70)
     item('Method analysis heading '+title,title,x+24,y+2,w-30,27,True,NAVY,manual=True,h=13,vcenter=True)
 
 # The equation is compiled with LaTeX and imported as vector paths in PowerPoint.
 # Its semantic source remains editable in latex/Methods_Sleep_Formula.tex.
 formula_info=json.loads((ROOT/'validation/methods_equation.json').read_text())
-METHOD_FORMULA=dict(stem='Methods_Sleep_Formula',x=562,y=230,w=100,
-                    h=100*formula_info['height_mm']/formula_info['width_mm'])
+METHOD_FORMULA=dict(stem='Methods_Sleep_Formula',x=567,y=304.5,w=90,
+                    h=90*formula_info['height_mm']/formula_info['width_mm'])
 for cx,kind,var,label,x,w in [(563,'bed','T','Time\nin bed',541,46),
                               (612,'clock','L','Time to\nfall asleep',592,39),
                               (661,'phone','P','Phone time\nin bed',633,54)]:
-    cartoon('formula '+var,kind,cx,252.7,.45)
-    item('Method formula label '+var,'**'+var+':** '+label,x,256.5,w,21.5,False,INK,'ctr',manual=True,h=17,vcenter=True)
+    cartoon('formula '+var,kind,cx,324.7,.45)
+    item('Method formula label '+var,'**'+var+':** '+label,x,328.5,w,21.5,False,INK,'ctr',manual=True,h=17,vcenter=True)
 
 # Each of the five actual multi-select answers defines a separate comparison
 # of total in-bed phone time, not time spent on that activity.
@@ -178,14 +178,14 @@ item('Method activity comparison','Compare total in-bed phone time by activity',
 
 # Explicit strata say who contributes to each correlation. No unlabelled
 # person-to-moon arrow is needed to explain the association being calculated.
-geom('Method association stratum overall','roundRect',541,307,142,11,'#E6EDF4','#C3A482',.3,radius=2.5)
-item('Method association group overall','overall',542,307,140,22,False,INK,'ctr',manual=True,h=11,vcenter=True)
-line('Method association overall stem',612,318,612,321,'#BD986B',.45)
-line('Method association stage branch',568,321,663,321,'#BD986B',.45)
+geom('Method association stratum overall','roundRect',541,230,142,11,'#E6EDF4','#C3A482',.3,radius=2.5)
+item('Method association group overall','overall',542,230,140,22,False,INK,'ctr',manual=True,h=11,vcenter=True)
+line('Method association overall stem',612,241,612,244,'#BD986B',.45)
+line('Method association stage branch',568,244,663,244,'#BD986B',.45)
 for x,w,label in [(541,54,'undergraduate'),(599,40,'master'),(643,40,'doctor')]:
-    line('Method association link '+label.replace('\n',' '),x+w/2,321,x+w/2,323,'#BD986B',.45)
-    geom('Method association stratum '+label.replace('\n',' '),'roundRect',x,323,w,16,'#F2E2CC','#C3A482',.3,radius=2.5)
-    item('Method association group '+label.replace('\n',' '),label,x+1,323,w-2,21.5,False,INK,'ctr',manual=True,h=16,vcenter=True)
+    line('Method association link '+label.replace('\n',' '),x+w/2,244,x+w/2,246,'#BD986B',.45)
+    geom('Method association stratum '+label.replace('\n',' '),'roundRect',x,246,w,16,'#F2E2CC','#C3A482',.3,radius=2.5)
+    item('Method association group '+label.replace('\n',' '),label,x+1,246,w-2,21.5,False,INK,'ctr',manual=True,h=16,vcenter=True)
 
 # The denominator is defined first. The next operation counts weekly sleepiness
 # inside that group; this is a descriptive workflow rather than a causal arrow.
@@ -199,27 +199,28 @@ geom('Method sleepiness count arrow','path',798,321,3,6,'#9A87B6',None,0,path=ar
 geom('Method sleepiness count box','roundRect',802,306,43,36,'#F5F1FA','#B5A4CA',.35,radius=3)
 item('Method sleepiness count','Sleepy\nat least once\na week',803,306,41,21.5,True,INK,'ctr',manual=True,h=36,vcenter=True)
 
-# A common footer slot makes the statistical method easy to find in every card.
+# Statistical method labels share the same bottom padding in every card.
 METHOD_LABELS=[]
 for panel,method in zip(panels,[
-    'Spearman correlation with sleep quality','Mann–Whitney U test',
-    'Spearman correlation','Proportion (Wilson 95% CI)']):
+    'Spearman: phone time and sleep quality\nInteraction test by study stage','Mann–Whitney U test',
+    'Spearman correlation with sleep quality','Proportion (Wilson 95% CI)']):
     x,y,w,h,title,*_=panel
-    v=item('Method statistic '+title,method,x+6,y+h-10,w-12,22,True,INK,'ctr',manual=True,h=8.5,vcenter=True)
+    label_h=17.5 if '\n' in method else 8.5
+    v=item('Method statistic '+title,method,x+6,y+h-label_h-1.5,w-12,22,True,INK,'ctr',manual=True,h=label_h,vcenter=True)
     METHOD_LABELS.append(v['name'])
 
 # Four unnumbered figure + caption units within the original phone.
 figures=[
- dict(stem='Figure_1_Time_Budget',x=72,y=450,w=360),
+ dict(stem='Figure_3_Correlation_Heatmap',x=72,y=450,w=360),
  dict(stem='Figure_2_Activities',x=478,y=450,w=360),
- dict(stem='Figure_3_Correlation_Heatmap',x=72,y=637,w=360),
+ dict(stem='Figure_1_Time_Budget',x=72,y=637,w=360),
  dict(stem='Figure_4_Focused_Scatter',x=478,y=637,w=360)]
 for x,y,name,caption in [
- (72,588,'Time-budget mismatch',
+ (72,775,'Time-budget mismatch',
   '**Time-budget mismatch.** Sleep, latency and in-bed phone time exceeded time in bed in 45/62 reports. The quality association did not pass FDR (ρ = −.26, q = .066).'),
  (478,588,'Bedtime activities',
   '**Bedtime activities.** Video users reported longer in-bed phone use (median 60 vs 12.5 min, q = .016). Other activity contrasts did not pass FDR.'),
- (72,775,'Phone use and sleep quality',
+ (72,588,'Phone use and sleep quality',
   '**Phone use and sleep quality.** Overall correlations were near zero. Subgroup directions differed, but none passed FDR; the adjusted stage interaction was inconclusive (p = .171).'),
  (478,775,'Daytime sleepiness',
   '**Daytime sleepiness.** Among 42 students with ≥7 h sleep and very/fairly good quality, 14 reported difficulty staying awake at least weekly: 33.3% (95% CI 21.0–48.4%).')]:
@@ -382,7 +383,7 @@ for k,val in [('title',TITLE),('creator',AUTHORS)]:
     n=core.find('{'+dc+'}'+k)
     if n is not None:n.text=val
 files['docProps/core.xml']=E.tostring(core,encoding='utf-8',xml_declaration=True)
-notes_text='Group 1. This exploratory cross-sectional student survey uses 62 responses. The four plots retain the previously verified data, tests and original multiplicity families. Quality is an ordinal score from very good to very poor. Before-bed use has no one-hour restriction in the collected questionnaire. A positive time-budget difference indicates a self-report inconsistency with shared arithmetic components, not a validated estimation error. The adjusted study-stage interaction is inconclusive. It remains documented here as a supplementary analysis: a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study or work. The joint p is 0.170676. The Methods diagram highlights the Spearman correlations shown in the heatmap. The interaction asks whether adjusted regression associations differ by stage; it is a distinct analysis, not a second name for Spearman. T means the interval from bedtime to getting up, L the time needed to fall asleep after stopping phone use and other activities, and P total phone time in bed. Fourteen of forty-two students reporting at least seven hours and good quality report weekly difficulty staying awake. References: Christensen et al. 2016, doi:10.1371/journal.pone.0165331; Buysse 2014, doi:10.5665/sleep.3298; Benjamini and Hochberg 1995, doi:10.1111/j.2517-6161.1995.tb02031.x. Logo: Tsinghua official VIS manual, page 5. The whale-girl decorations are newly generated from the user-requested community reference, not official university mascots. Original illustration pixels are preserved without resampling. Original source artwork is 1086 by 1448 pixels, not an infinitely scalable vector illustration.'
+notes_text='Group 1. This exploratory cross-sectional student survey uses 62 responses. The four plots retain the previously verified data, tests and original multiplicity families. Quality is an ordinal score from very good to very poor. Before-bed use has no one-hour restriction in the collected questionnaire. A positive time-budget difference indicates a self-report inconsistency with shared arithmetic components, not a validated estimation error. The adjusted study-stage interaction is inconclusive. It remains documented here as a supplementary analysis: a joint Wald test of two in-bed-phone-time-by-stage coefficients in an OLS model adjusting for stress, evening caffeine and late study or work. The joint p is 0.170676. The Methods diagram first names the Spearman correlations between phone-use duration and sleep quality shown in the heatmap, and then names the distinct study-stage interaction test. The interaction asks whether adjusted regression associations differ by stage; it is a distinct analysis, not a second name for Spearman. T means the interval from bedtime to getting up, L the time needed to fall asleep after stopping phone use and other activities, and P total phone time in bed. Fourteen of forty-two students reporting at least seven hours and good quality report weekly difficulty staying awake. References: Christensen et al. 2016, doi:10.1371/journal.pone.0165331; Buysse 2014, doi:10.5665/sleep.3298; Benjamini and Hochberg 1995, doi:10.1111/j.2517-6161.1995.tb02031.x. Logo: Tsinghua official VIS manual, page 5. The whale-girl decorations are newly generated from the user-requested community reference, not official university mascots. Original illustration pixels are preserved without resampling. Original source artwork is 1086 by 1448 pixels, not an infinitely scalable vector illustration.'
 if 'ppt/notesSlides/notesSlide1.xml' in files:
     notes=E.fromstring(files['ppt/notesSlides/notesSlide1.xml'])
     for j,n in enumerate(notes.findall('.//a:t',NS)):n.text=notes_text if j==0 else ''
@@ -474,10 +475,10 @@ audit=dict(canvas_mm=[W,H],source_sha256=hashlib.sha256(SRC.read_bytes()).hexdig
  body_font=dict(family=BODY_FONT,size_pt=30,bold=False,color=INK),chart_font='Arial',font_basis='User-supplied academic poster reference: serif prose with sans-serif scientific plots',optional_illustration='Seven generated whale-girl transparent cutouts: three workflow actions, three original frame decorations and a magnifying-glass pose at the Key Insight edge',methods_cartoon_icons='Twelve native editable cartoon pictograms: eight questionnaire dimensions and four analysis topics',methods_grouping='Questionnaire panel plus four analysis panels; explicit time-difference formula, activity-selection comparisons, stage correlations and adjusted interaction, and daytime-sleepiness proportions',methods_mascot_placement='Questionnaire lower-left; laptop upper-right; presenter lower-middle of the analysis panel',insight_mascot_change='Preserved v24 placement and size',motivation_font_size_pt=36,contact='cy-huang22@mails.tsinghua.edu.cn',references_heading_removed=True,reference_entries_retained=3,background_lossless_export_required=True,shape_counts=COUNT,text_fit=checks)
 audit.update(methods_cartoon_icons=f'{len(CARTOONS)} native editable cartoon pictograms: questionnaire dimensions, topic headers and analytical diagrams',
              methods_formula='LaTeX vector outlines grouped in PPTX; vector PDF in print export; edit the LaTeX source to change the equation',
-             methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; 22 pt centered method labels aligned within each row with identical 10 mm bottom offsets',
+             methods_grouping='Two 154 by 72 mm cards above two 154 by 67 mm cards; phone-use and sleep-quality association first; 22 pt centered method labels share 1.5 mm bottom padding',
              methods_mascot_placement='Presenter lower-left (60 mm); laptop upper-right (50 mm); questionnaire lower-middle (56 mm)',
              questionnaire_icon_backgrounds=8,questionnaire_frame_mm=[133,126],
-             spacing_revision='Restore v30 diagram structure, symbolic formula and all three original formula icons; clarify short time labels and activity comparison with minimal internal spacing changes',
+             spacing_revision='Swap the two left Methods cards and Results units to lead with phone–sleep associations; retain all formula symbols and icons, fit the formula at 90 mm in its lower card, state Spearman variables and interaction, and add Questionnaire (n = 62)',
              study_stage_labels=['overall','undergraduate','master','doctor'],
              bedtime_activity_labels=['Video','Study/work','Reading/browsing','Social/messaging','Gaming'],
              multiple_testing_note='Small shared Methods footnote below the Questionnaire; q values refer to the original correlation and activity test families',
